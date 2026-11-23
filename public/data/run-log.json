@@ -1,19 +1,19 @@
 {
  "last": {
-  "runAt": "2026-11-16T01:14:20.117Z",
-  "durationSec": 512,
+  "runAt": "2026-11-23T01:50:58.970Z",
+  "durationSec": 205,
   "sources": [
    {
     "id": "wikidata",
     "ok": true,
-    "count": 327,
+    "count": 328,
     "sec": 1
    },
    {
     "id": "off",
     "ok": true,
-    "count": 684,
-    "sec": 510
+    "count": 689,
+    "sec": 203
    },
    {
     "id": "iowa",
@@ -24,22 +24,62 @@
   ],
   "quality": {
    "dex": {
-    "total": 376,
+    "total": 798,
     "noFlavor": 0,
     "noAbv": 0,
     "noCountry": 0,
-    "gradeC": 376
+    "gradeC": 798
    },
    "catalog": {
-    "total": 3053,
-    "noFlavor": 3053,
-    "noAbv": 364,
+    "total": 2966,
+    "noFlavor": 2966,
+    "noAbv": 353,
     "noCountry": 1,
-    "gradeC": 3053
+    "gradeC": 2966
    }
   }
  },
  "history": [
+  {
+   "runAt": "2026-11-23T01:50:58.970Z",
+   "durationSec": 205,
+   "sources": [
+    {
+     "id": "wikidata",
+     "ok": true,
+     "count": 328,
+     "sec": 1
+    },
+    {
+     "id": "off",
+     "ok": true,
+     "count": 689,
+     "sec": 203
+    },
+    {
+     "id": "iowa",
+     "ok": true,
+     "count": 3173,
+     "sec": 1
+    }
+   ],
+   "quality": {
+    "dex": {
+     "total": 798,
+     "noFlavor": 0,
+     "noAbv": 0,
+     "noCountry": 0,
+     "gradeC": 798
+    },
+    "catalog": {
+     "total": 2966,
+     "noFlavor": 2966,
+     "noAbv": 353,
+     "noCountry": 1,
+     "gradeC": 2966
+    }
+   }
+  },
   {
    "runAt": "2026-11-16T01:14:20.117Z",
    "durationSec": 512,

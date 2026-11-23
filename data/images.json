@@ -697,6 +697,30 @@
    "h": 1000,
    "at": "2026-11-18",
    "hq": true
+  },
+  "seed-johnnie-walker-red": {
+   "file": "img/w/johnnie-walker-red.jpg",
+   "source": "https://images.openfoodfacts.org/images/products/500/026/701/4609/front_es.10.400.jpg",
+   "product": "https://world.openfoodfacts.org/product/5000267014609",
+   "credit": "Open Food Facts 기여자",
+   "license": "CC BY-SA 3.0",
+   "at": "2026-11-23"
+  },
+  "seed-four-roses-small-batch": {
+   "file": "img/w/four-roses-small-batch.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Four_Roses_Bourbon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Four_Roses_Bourbon.jpg",
+   "credit": "King4120, 위키미디어 공용",
+   "license": "CC BY-SA 4.0",
+   "at": "2026-11-23"
+  },
+  "seed-glenfiddich-21-gran-reserva": {
+   "file": "img/w/glenfiddich-21-gran-reserva.jpg",
+   "source": "https://images.openfoodfacts.org/images/products/501/032/732/4081/front_de.3.400.jpg",
+   "product": "https://world.openfoodfacts.org/product/5010327324081",
+   "credit": "Open Food Facts 기여자",
+   "license": "CC BY-SA 3.0",
+   "at": "2026-11-23"
   }
  },
  "misses": {
@@ -727,7 +751,13 @@
   "seed-eagle-rare-10": "2026-11-16",
   "seed-rittenhouse-rye": "2026-11-16",
   "seed-redbreast-12": "2026-11-16",
-  "seed-hakushu-dr": "2026-11-16"
+  "seed-hakushu-dr": "2026-11-16",
+  "seed-tamdhu-12": "2026-11-23",
+  "seed-knob-creek-9": "2026-11-23",
+  "seed-kavalan-solist-sherry": "2026-11-23",
+  "seed-crown-royal": "2026-11-23",
+  "seed-glenfiddich-14-bourbon-barrel": "2026-11-23",
+  "seed-glenfiddich-fire-and-cane": "2026-11-23"
  },
  "hq": {
   "misses": {
