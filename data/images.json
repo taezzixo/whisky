@@ -495,12 +495,16 @@
    "at": "2026-11-16"
   },
   "seed-clynelish-14": {
-   "file": "img/w/clynelish-14.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Clynelish_Single_Malt_Scotch_Whisky_14_jaar_oud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:Clynelish_Single_Malt_Scotch_Whisky_14_jaar_oud.jpg",
-   "credit": "Original uploader was P. Brundel at nl.wikipedia, 위키미디어 공용",
+   "file": "img/w/clynelish-14.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Clynelish_Single_Malt_Scotch_Whisky_14_Years.jpg/1280px-Clynelish_Single_Malt_Scotch_Whisky_14_Years.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Clynelish_Single_Malt_Scotch_Whisky_14_Years.jpg",
+   "credit": "Michael Kramer, 위키미디어 공용, 배경 제거",
    "license": "CC BY-SA 3.0",
-   "at": "2026-11-16"
+   "cutout": true,
+   "hq": true,
+   "w": 241,
+   "h": 1000,
+   "at": "2026-11-27"
   },
   "seed-highland-park-12": {
    "file": "img/w/highland-park-12.jpg",
@@ -535,12 +539,16 @@
    "at": "2026-11-16"
   },
   "seed-ardbeg-10": {
-   "file": "img/w/ardbeg-10.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/2/24/Ardbeg_Single_Islay_Malt_Scotch_Whisky_10_years_old.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:Ardbeg_Single_Islay_Malt_Scotch_Whisky_10_years_old.jpg",
-   "credit": "P. Brundel at nl.wikipedia, 위키미디어 공용",
-   "license": "CC BY-SA 3.0",
-   "at": "2026-11-16"
+   "file": "img/w/ardbeg-10.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Ardbeg_10_Jahre_Flasche.jpg/1280px-Ardbeg_10_Jahre_Flasche.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Ardbeg_10_Jahre_Flasche.jpg",
+   "credit": "DYVER, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "cutout": true,
+   "hq": true,
+   "w": 297,
+   "h": 1000,
+   "at": "2026-11-27"
   },
   "seed-caol-ila-12": {
    "file": "img/w/caol-ila-12.jpg",
@@ -699,12 +707,16 @@
    "hq": true
   },
   "seed-johnnie-walker-red": {
-   "file": "img/w/johnnie-walker-red.jpg",
-   "source": "https://images.openfoodfacts.org/images/products/500/026/701/4609/front_es.10.400.jpg",
-   "product": "https://world.openfoodfacts.org/product/5000267014609",
-   "credit": "Open Food Facts 기여자",
-   "license": "CC BY-SA 3.0",
-   "at": "2026-11-23"
+   "file": "img/w/johnnie-walker-red.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Johnnie_Walker_Red_Label_2.jpg/1280px-Johnnie_Walker_Red_Label_2.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Red_Label_2.jpg",
+   "credit": "Kimjon12, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "cutout": true,
+   "hq": true,
+   "w": 277,
+   "h": 1000,
+   "at": "2026-11-27"
   },
   "seed-four-roses-small-batch": {
    "file": "img/w/four-roses-small-batch.jpg",
@@ -801,7 +813,25 @@
    "seed-glenfiddich-12": "2026-11-18",
    "seed-aberlour-12": "2026-11-18",
    "seed-auchentoshan-american-oak": "2026-11-18",
-   "seed-highland-park-12": "2026-11-18"
+   "seed-highland-park-12": "2026-11-18",
+   "seed-aberlour-abunadh": "2026-11-27",
+   "seed-jack-daniels-single-barrel": "2026-11-27",
+   "seed-blue-spot-7": "2026-11-27",
+   "seed-bushmills-21": "2026-11-27",
+   "seed-glenlivet-15": "2026-11-27",
+   "seed-oban-14": "2026-11-27",
+   "seed-talisker-10": "2026-11-27",
+   "seed-laphroaig-10": "2026-11-27",
+   "seed-laphroaig-quarter-cask": "2026-11-27",
+   "seed-caol-ila-12": "2026-11-27",
+   "seed-bunnahabhain-12": "2026-11-27",
+   "seed-kilchoman-machir-bay": "2026-11-27",
+   "seed-bruichladdich-classic-laddie": "2026-11-27",
+   "seed-johnnie-walker-black-12": "2026-11-27",
+   "seed-johnnie-walker-double-black": "2026-11-27",
+   "seed-chivas-regal-12": "2026-11-27",
+   "seed-ballantines-finest": "2026-11-27",
+   "seed-dewars-white-label": "2026-11-27"
   },
   "reject": []
  }
