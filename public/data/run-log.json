@@ -1,19 +1,20 @@
 {
  "last": {
-  "runAt": "2026-11-23T01:50:58.970Z",
-  "durationSec": 205,
+  "runAt": "2026-11-30T02:47:21.720Z",
+  "durationSec": 145,
   "sources": [
    {
     "id": "wikidata",
     "ok": true,
-    "count": 328,
+    "count": 329,
     "sec": 1
    },
    {
     "id": "off",
-    "ok": true,
+    "ok": false,
     "count": 689,
-    "sec": 203
+    "error": "HTTP 503 https://world.openfoodfacts.org/api/v2/search?categories_tags_en=whisky&fields=code,product_name,brands,countries_tags,c",
+    "sec": 143
    },
    {
     "id": "iowa",
@@ -40,6 +41,47 @@
   }
  },
  "history": [
+  {
+   "runAt": "2026-11-30T02:47:21.720Z",
+   "durationSec": 145,
+   "sources": [
+    {
+     "id": "wikidata",
+     "ok": true,
+     "count": 329,
+     "sec": 1
+    },
+    {
+     "id": "off",
+     "ok": false,
+     "count": 689,
+     "error": "HTTP 503 https://world.openfoodfacts.org/api/v2/search?categories_tags_en=whisky&fields=code,product_name,brands,countries_tags,c",
+     "sec": 143
+    },
+    {
+     "id": "iowa",
+     "ok": true,
+     "count": 3173,
+     "sec": 1
+    }
+   ],
+   "quality": {
+    "dex": {
+     "total": 798,
+     "noFlavor": 0,
+     "noAbv": 0,
+     "noCountry": 0,
+     "gradeC": 798
+    },
+    "catalog": {
+     "total": 2966,
+     "noFlavor": 2966,
+     "noAbv": 353,
+     "noCountry": 1,
+     "gradeC": 2966
+    }
+   }
+  },
   {
    "runAt": "2026-11-23T01:50:58.970Z",
    "durationSec": 205,

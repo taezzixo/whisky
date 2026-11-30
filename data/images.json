@@ -857,6 +857,62 @@
    "w": 276,
    "h": 1000,
    "at": "2026-11-29"
+  },
+  "seed-ardbeg-an-oa": {
+   "file": "img/w/ardbeg-an-oa.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Ardbeg._The_Ultimate_Islay_Single_Malt_Scotch_Whisky._Ten_Years_Old.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Ardbeg._The_Ultimate_Islay_Single_Malt_Scotch_Whisky._Ten_Years_Old.jpg",
+   "credit": "Polonoid, 위키미디어 공용",
+   "license": "CC BY-SA 4.0",
+   "at": "2026-11-30"
+  },
+  "seed-bowmore-12": {
+   "file": "img/w/bowmore-12.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Bowmore_Single_Malt_Scotch_Whisky_12_years_old.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Bowmore_Single_Malt_Scotch_Whisky_12_years_old.jpg",
+   "credit": "P. Brundel, 위키미디어 공용",
+   "license": "CC BY-SA 3.0",
+   "at": "2026-11-30"
+  },
+  "seed-glen-scotia-double-cask": {
+   "file": "img/w/glen-scotia-double-cask.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Glen_Scotia_Victoriana_Single_Malt_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Glen_Scotia_Victoriana_Single_Malt_.jpg",
+   "credit": "Abbieclements, 위키미디어 공용",
+   "license": "CC BY-SA 4.0",
+   "at": "2026-11-30"
+  },
+  "seed-johnnie-walker-gold": {
+   "file": "img/w/johnnie-walker-gold.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Johnnie_Walker_-_White_Walker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_-_White_Walker.jpg",
+   "credit": "Gråbergs Gråa Sång, 위키미디어 공용",
+   "license": "CC BY-SA 4.0",
+   "at": "2026-11-30"
+  },
+  "seed-johnnie-walker-blue": {
+   "file": "img/w/johnnie-walker-blue.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Johnnie_Walker_-_White_Walker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_-_White_Walker.jpg",
+   "credit": "Gråbergs Gråa Sång, 위키미디어 공용",
+   "license": "CC BY-SA 4.0",
+   "at": "2026-11-30"
+  },
+  "seed-jack-daniels-old-no7": {
+   "file": "img/w/jack-daniels-old-no7.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/b/b1/70cl_Jack_Daniel%27s_PL.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:70cl_Jack_Daniel%27s_PL.JPG",
+   "credit": "Beemwej, 위키미디어 공용",
+   "license": "CC BY-SA 3.0",
+   "at": "2026-11-30"
+  },
+  "seed-blantons-original": {
+   "file": "img/w/blantons-original.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/1/12/Blantons_100101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "product": "https://commons.wikimedia.org/wiki/File:Blantons_100101.jpg",
+   "credit": "DixieLiquor, 위키미디어 공용",
+   "license": "CC BY-SA 4.0",
+   "at": "2026-11-30"
   }
  },
  "misses": {
