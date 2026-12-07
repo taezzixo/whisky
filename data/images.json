@@ -1009,6 +1009,182 @@
    "w": 587,
    "h": 1000,
    "at": "2026-12-05"
+  },
+  "seed-nikka-yoichi": {
+   "file": "img/w/nikka-yoichi.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/0/09/Nikka_coffey_grain_whisky_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Nikka_coffey_grain_whisky_2015.jpg",
+   "credit": "Kentin, 위키미디어 공용",
+   "license": "CC BY-SA 4.0",
+   "at": "2026-12-07"
+  },
+  "seed-the-chita": {
+   "file": "img/w/the-chita.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Suntory_whisky_white_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Suntory_whisky_white_2014.jpg",
+   "credit": "Kentin, 위키미디어 공용",
+   "license": "CC BY-SA 4.0",
+   "at": "2026-12-07"
+  },
+  "seed-starward-nova": {
+   "file": "img/w/starward-nova.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/9/98/STARWARD_NOVA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:STARWARD_NOVA.jpg",
+   "credit": "Keeezawa, 위키미디어 공용",
+   "license": "CC BY-SA 4.0",
+   "at": "2026-12-07"
+  },
+  "seed-glenlivet-founders-reserve": {
+   "file": "img/w/glenlivet-founders-reserve.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/That_Boutique-y_Whisky_Company_-_Braes_o%27_Glenlivet_Batch_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:That_Boutique-y_Whisky_Company_-_Braes_o%27_Glenlivet_Batch_1.jpg",
+   "credit": "Atom Supplies LTD, trading as That Boutique-y Whisky Company, 위키미디어 공용",
+   "license": "CC BY-SA 2.0",
+   "at": "2026-12-07"
+  },
+  "seed-glenlivet-nadurra-oloroso": {
+   "file": "img/w/glenlivet-nadurra-oloroso.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/That_Boutique-y_Whisky_Company_-_Braes_o%27_Glenlivet_Batch_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:That_Boutique-y_Whisky_Company_-_Braes_o%27_Glenlivet_Batch_1.jpg",
+   "credit": "Atom Supplies LTD, trading as That Boutique-y Whisky Company, 위키미디어 공용",
+   "license": "CC BY-SA 2.0",
+   "at": "2026-12-07"
+  },
+  "seed-macallan-rare-cask": {
+   "file": "img/w/macallan-rare-cask.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/CRW_4088_Macallan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:CRW_4088_Macallan.jpg",
+   "credit": "Karin Langner-Bahmann, 위키미디어 공용",
+   "license": "CC BY-SA 3.0",
+   "at": "2026-12-07"
+  },
+  "seed-glenfarclas-105": {
+   "file": "img/w/glenfarclas-105.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Glenfarclas_105_miniature.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Glenfarclas_105_miniature.jpg",
+   "credit": "Andy Mabbett, 위키미디어 공용",
+   "license": "CC BY-SA 3.0",
+   "at": "2026-12-07"
+  },
+  "seed-aberlour-casg-annamh": {
+   "file": "img/w/aberlour-casg-annamh.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Aberlour_Abunadh_Highland_Single_Malt_Whisky_Cask_Strength_%2814596952096%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Aberlour_Abunadh_Highland_Single_Malt_Whisky_Cask_Strength_(14596952096).jpg",
+   "credit": "Dominic Lockyer, 위키미디어 공용",
+   "license": "CC BY 2.0",
+   "at": "2026-12-07"
+  },
+  "seed-craigellachie-13": {
+   "file": "img/w/craigellachie-13.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Craigellachie_13_years.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "product": "https://commons.wikimedia.org/wiki/File:Craigellachie_13_years.jpg",
+   "credit": "Thomon, 위키미디어 공용",
+   "license": "CC BY-SA 4.0",
+   "at": "2026-12-07"
+  },
+  "seed-dalmore-port-wood": {
+   "file": "img/w/dalmore-port-wood.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/4/40/The_Dalmore_Port_Wood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:The_Dalmore_Port_Wood.jpg",
+   "credit": "Thomon, 위키미디어 공용",
+   "license": "CC BY-SA 4.0",
+   "at": "2026-12-07"
+  },
+  "seed-dalmore-cigar-malt": {
+   "file": "img/w/dalmore-cigar-malt.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/4/40/The_Dalmore_Port_Wood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:The_Dalmore_Port_Wood.jpg",
+   "credit": "Thomon, 위키미디어 공용",
+   "license": "CC BY-SA 4.0",
+   "at": "2026-12-07"
+  },
+  "seed-glenmorangie-signet": {
+   "file": "img/w/glenmorangie-signet.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Glenmorangie_Bottle_and_Box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Glenmorangie_Bottle_and_Box.jpg",
+   "credit": "Grap, 위키미디어 공용",
+   "license": "CC BY-SA 3.0",
+   "at": "2026-12-07"
+  },
+  "seed-old-pulteney-12": {
+   "file": "img/w/old-pulteney-12.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Bottle_of_Old_Pulteney_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Bottle_of_Old_Pulteney_12.jpg",
+   "credit": "Numitr0n, 위키미디어 공용",
+   "license": "CC BY-SA 4.0",
+   "at": "2026-12-07"
+  },
+  "seed-oban-little-bay": {
+   "file": "img/w/oban-little-bay.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Oban_west_highland_single_malt_scotch_whisky_1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Oban_west_highland_single_malt_scotch_whisky_1992.jpg",
+   "credit": "Look Sharp!, 위키미디어 공용",
+   "license": "CC BY-SA 3.0",
+   "at": "2026-12-07"
+  },
+  "seed-tomatin-cu-bocan": {
+   "file": "img/w/tomatin-cu-bocan.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Whisky_Tomatin_Can_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "product": "https://commons.wikimedia.org/wiki/File:Whisky_Tomatin_Can_Stepro.jpg",
+   "credit": "Steffen Prößdorf, 위키미디어 공용",
+   "license": "CC BY-SA 3.0 de",
+   "at": "2026-12-07"
+  },
+  "seed-edradour-10": {
+   "file": "img/w/edradour-10.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/7/77/Edradour_10_Years_Old_Single_Malt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Edradour_10_Years_Old_Single_Malt.JPG",
+   "credit": "Datenralfi, 위키미디어 공용",
+   "license": "CC BY-SA 3.0",
+   "at": "2026-12-07"
+  },
+  "seed-royal-lochnagar-12": {
+   "file": "img/w/royal-lochnagar-12.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/0/03/Royal_Lochnagar_12yrs._Whisky_Bottle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "product": "https://commons.wikimedia.org/wiki/File:Royal_Lochnagar_12yrs._Whisky_Bottle.jpg",
+   "credit": "Iwoelbern, 위키미디어 공용",
+   "license": "CC BY-SA 4.0",
+   "at": "2026-12-07"
+  },
+  "seed-springbank-15": {
+   "file": "img/w/springbank-15.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/5/57/Springbank15yo_s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "product": "https://commons.wikimedia.org/wiki/File:Springbank15yo_s.jpg",
+   "credit": "BjörnR, 위키미디어 공용",
+   "license": "CC BY-SA 3.0",
+   "at": "2026-12-07"
+  },
+  "seed-scapa-skiren": {
+   "file": "img/w/scapa-skiren.jpg",
+   "source": "https://images.openfoodfacts.org/images/products/500/029/960/7091/front_fr.6.400.jpg",
+   "product": "https://world.openfoodfacts.org/product/5000299607091",
+   "credit": "Open Food Facts 기여자",
+   "license": "CC BY-SA 3.0",
+   "at": "2026-12-07"
+  },
+  "seed-talisker-storm": {
+   "file": "img/w/talisker-storm.jpg",
+   "source": "https://images.openfoodfacts.org/images/products/500/028/103/2733/front_en.3.400.jpg",
+   "product": "https://world.openfoodfacts.org/product/5000281032733",
+   "credit": "Open Food Facts 기여자",
+   "license": "CC BY-SA 3.0",
+   "at": "2026-12-07"
+  },
+  "seed-talisker-skye": {
+   "file": "img/w/talisker-skye.jpg",
+   "source": "https://images.openfoodfacts.org/images/products/500/028/103/8094/front_en.5.400.jpg",
+   "product": "https://world.openfoodfacts.org/product/5000281038094",
+   "credit": "Open Food Facts 기여자",
+   "license": "CC BY-SA 3.0",
+   "at": "2026-12-07"
+  },
+  "seed-ardbeg-corryvreckan": {
+   "file": "img/w/ardbeg-corryvreckan.jpg",
+   "source": "https://images.openfoodfacts.org/images/products/501/049/429/6280/front_en.8.400.jpg",
+   "product": "https://world.openfoodfacts.org/product/5010494296280",
+   "credit": "Open Food Facts 기여자",
+   "license": "CC BY-SA 3.0",
+   "at": "2026-12-07"
   }
  },
  "misses": {
@@ -1044,7 +1220,79 @@
   "seed-kavalan-solist-sherry": "2026-11-23",
   "seed-crown-royal": "2026-11-23",
   "seed-glenfiddich-14-bourbon-barrel": "2026-11-23",
-  "seed-glenfiddich-fire-and-cane": "2026-11-23"
+  "seed-glenfiddich-fire-and-cane": "2026-11-23",
+  "seed-kavalan-classic": "2026-12-07",
+  "seed-glenlivet-18": "2026-12-07",
+  "seed-macallan-15-double-cask": "2026-12-07",
+  "seed-macallan-18-double-cask": "2026-12-07",
+  "seed-macallan-12-triple-cask": "2026-12-07",
+  "seed-balvenie-14-week-of-peat": "2026-12-07",
+  "seed-balvenie-17-doublewood": "2026-12-07",
+  "seed-balvenie-21-portwood": "2026-12-07",
+  "seed-aberlour-16": "2026-12-07",
+  "seed-mortlach-12": "2026-12-07",
+  "seed-cardhu-12": "2026-12-07",
+  "seed-cragganmore-12": "2026-12-07",
+  "seed-knockando-12": "2026-12-07",
+  "seed-glen-moray-12": "2026-12-07",
+  "seed-speyburn-10": "2026-12-07",
+  "seed-benriach-the-original-ten": "2026-12-07",
+  "seed-strathisla-12": "2026-12-07",
+  "seed-glenrothes-12": "2026-12-07",
+  "seed-glenrothes-18": "2026-12-07",
+  "seed-singleton-glen-ord-12": "2026-12-07",
+  "seed-glen-grant-12": "2026-12-07",
+  "seed-glen-grant-18": "2026-12-07",
+  "seed-tomintoul-16": "2026-12-07",
+  "seed-tamnavulin-double-cask": "2026-12-07",
+  "seed-glenallachie-15": "2026-12-07",
+  "seed-glenallachie-10-cs": "2026-12-07",
+  "seed-glendronach-21": "2026-12-07",
+  "seed-dalmore-15": "2026-12-07",
+  "seed-dalmore-18": "2026-12-07",
+  "seed-glenmorangie-nectar-dor": "2026-12-07",
+  "seed-glenmorangie-quinta-ruban": "2026-12-07",
+  "seed-glengoyne-10": "2026-12-07",
+  "seed-glengoyne-12": "2026-12-07",
+  "seed-glengoyne-18": "2026-12-07",
+  "seed-deanston-12": "2026-12-07",
+  "seed-aberfeldy-12": "2026-12-07",
+  "seed-royal-brackla-12": "2026-12-07",
+  "seed-old-pulteney-15": "2026-12-07",
+  "seed-ardmore-legacy": "2026-12-07",
+  "seed-tomatin-12": "2026-12-07",
+  "seed-tomatin-18": "2026-12-07",
+  "seed-glen-garioch-12": "2026-12-07",
+  "seed-loch-lomond-12": "2026-12-07",
+  "seed-fettercairn-12": "2026-12-07",
+  "seed-glencadam-10": "2026-12-07",
+  "seed-balblair-12": "2026-12-07",
+  "seed-ancnoc-12": "2026-12-07",
+  "seed-clynelish-distillers-edition": "2026-12-07",
+  "seed-glen-scotia-15": "2026-12-07",
+  "seed-springbank-12-cs": "2026-12-07",
+  "seed-longrow-peated": "2026-12-07",
+  "seed-hazelburn-10": "2026-12-07",
+  "seed-kilkerran-12": "2026-12-07",
+  "seed-highland-park-15": "2026-12-07",
+  "seed-talisker-distillers-edition": "2026-12-07",
+  "seed-talisker-port-ruighe": "2026-12-07",
+  "seed-ledaig-10": "2026-12-07",
+  "seed-tobermory-12": "2026-12-07",
+  "seed-arran-quarter-cask": "2026-12-07",
+  "seed-arran-sherry-cask": "2026-12-07",
+  "seed-arran-machrie-moor": "2026-12-07",
+  "seed-isle-of-raasay": "2026-12-07",
+  "seed-laphroaig-10-cs": "2026-12-07",
+  "seed-lagavulin-distillers-edition": "2026-12-07",
+  "seed-lagavulin-12-cs": "2026-12-07",
+  "seed-bowmore-15": "2026-12-07",
+  "seed-bowmore-18": "2026-12-07",
+  "seed-caol-ila-distillers-edition": "2026-12-07",
+  "seed-bunnahabhain-toiteach-a-dha": "2026-12-07",
+  "seed-bunnahabhain-18": "2026-12-07",
+  "seed-bunnahabhain-stiuireadair": "2026-12-07",
+  "seed-kilchoman-sanaig": "2026-12-07"
  },
  "hq": {
   "misses": {
