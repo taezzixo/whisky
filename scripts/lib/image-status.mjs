@@ -48,15 +48,30 @@ export function imageStatus(w, db, review = {}) {
  * 사용 허락을 요청할 후보: 사진이 없거나 사용권이 불명인 위스키 중 국내 판매·면세 제품을 앞에.
  * 순서: 국내가+면세가 → 국내가 → 면세가 → 가격 정보 있음, 같은 순위 안에서는 시드 순서(주요 병이 앞).
  */
+/** 판매처 순위: 0 국내가+면세가, 1 국내가, 2 면세가, 3 가격 정보만, 9 없음 */
+export function saleRank(w) {
+  const kr = w.prices?.some((p) => p.where === 'kr');
+  const df = w.dutyFree || w.prices?.some((p) => p.where === 'dutyfree');
+  if (kr && df) return 0;
+  if (kr) return 1;
+  if (df) return 2;
+  return w.price ? 3 : 9;
+}
+
+/**
+ * 사진을 새로 찾을 대상(2026-12-25 사용자 요청 「사진 없음 제품 사진상태 업데이트」):
+ * 사진 없음·다른 제품이라 내림 중 검수 대기에 없는 것, 판매처 순위(국내·면세 먼저) → 시드 순서.
+ */
+export function missingTargets(seed, db, review = {}) {
+  return seed
+    .map((w, i) => ({ w, i, r: saleRank(w), st: imageStatus(w, db).key }))
+    .filter((x) => (x.st === 'none' || x.st === 'removed') && !review.pending?.[x.w.id])
+    .sort((a, b) => a.r - b.r || a.i - b.i)
+    .map((x) => x.w);
+}
+
 export function permissionCandidates(seed, db, n = 50) {
-  const rank = (w) => {
-    const kr = w.prices?.some((p) => p.where === 'kr');
-    const df = w.dutyFree || w.prices?.some((p) => p.where === 'dutyfree');
-    if (kr && df) return 0;
-    if (kr) return 1;
-    if (df) return 2;
-    return w.price ? 3 : 9;
-  };
+  const rank = saleRank;
   return seed
     .map((w, i) => ({ w, i, r: rank(w), st: imageStatus(w, db).key }))
     .filter((x) => ['none', 'removed', 'unknown'].includes(x.st) && x.r < 9)

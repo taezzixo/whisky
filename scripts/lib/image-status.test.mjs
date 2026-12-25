@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { imageStatus, permissionCandidates, STATUS } from './image-status.mjs';
+import { imageStatus, missingTargets, permissionCandidates, STATUS } from './image-status.mjs';
 
 const db = {
   noteKinds: { box: '상자만 나옴' },
@@ -33,4 +33,17 @@ test('허락 요청 후보: 사진 없음·사용권 불명 중 국내·면세 �
     { id: 'seed-c' }, // 가격 정보 없음 → 빠짐
   ];
   assert.deepEqual(permissionCandidates(seed, db).map((x) => x.w.id), ['seed-b', 'seed-cap', 'seed-a']);
+});
+
+test('사진 찾을 대상: 사진 없음·내림만, 국내·면세 먼저, 검수 대기는 빼고, 가격 없는 것도 맨 뒤에 넣음', () => {
+  const seed = [
+    { id: 'seed-ok', price: 5, dutyFree: true },
+    { id: 'seed-c' },
+    { id: 'seed-none', price: 5 },
+    { id: 'seed-r', prices: [{ where: 'kr' }] },
+    { id: 'seed-cap', dutyFree: true },
+    { id: 'seed-p', prices: [{ where: 'kr' }, { where: 'dutyfree' }] },
+  ];
+  const review = { pending: { 'seed-p': { title: 'File:P.jpg' } } };
+  assert.deepEqual(missingTargets(seed, db, review).map((w) => w.id), ['seed-r', 'seed-none', 'seed-c']);
 });

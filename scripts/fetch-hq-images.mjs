@@ -22,6 +22,7 @@ import { getBuffer, getJson, UA } from './sources/http.mjs';
 import { rejectKeysFor, stripHtml } from './lib/images.mjs';
 import { hqCandidates, hqDownloadUrl, hqQuality, hqQueries, hqQueue } from './lib/hq.mjs';
 import { buildMatchIndex } from './lib/match.mjs';
+import { missingTargets } from './lib/image-status.mjs';
 import { addPending, emptyReview, REVIEW_DIR, reviewFile } from './lib/review.mjs';
 
 const DAILY = Number(process.env.HQ_DAILY ?? 10);
@@ -71,7 +72,15 @@ async function main() {
   await mkdir(REVIEW_DIR, { recursive: true });
 
   const only = (process.env.HQ_ONLY ?? '').split(',').map((x) => x.trim()).filter(Boolean);
-  const queue = only.length ? seed.filter((w) => only.includes(w.id)) : hqQueue(seed, db, Date.now(), review.pending ?? {}).slice(0, MAX_WHISKIES);
+  // HQ_ONLY: 적은 순서대로 / HQ_TARGET=missing: 사진 없음·내림 전체를 국내·면세 먼저(30일 재시도 대기 무시) / 기본: 하루 순서
+  const target = process.env.HQ_TARGET ?? '';
+  const queue = only.length
+    ? only.map((id) => seed.find((w) => w.id === id)).filter(Boolean)
+    : target === 'missing'
+      ? missingTargets(seed, db, review)
+      : hqQueue(seed, db, Date.now(), review.pending ?? {}).slice(0, MAX_WHISKIES);
+  console.log(`[hq] 이번 대상 ${queue.length}종${target ? ` (${target})` : ''}, 목표 ${DAILY}종, 시간 예산 ${process.env.HQ_MINUTES ?? 30}분`);
+  let looked = 0;
   const cutter = startCutter();
   const added = [];
   const skipped = [];
@@ -79,6 +88,7 @@ async function main() {
 
   for (const w of queue) {
     if (added.length >= DAILY || Date.now() > DEADLINE) break;
+    looked++;
     try {
       const seen = new Set();
       const cands = [];
@@ -165,6 +175,8 @@ async function main() {
     ...skipped.map((s) => `- 건너뜀: ${s.id}: ${s.why.slice(0, 2).join(' / ')}`),
   ].join('\n');
   console.log(summary);
+  // 이번 회차 기록(못 찾은 이유 포함) — 사람에게 보고할 때 쓴다
+  await writeFile('data/hq-last-run.json', `${JSON.stringify({ at: new Date().toISOString(), target: target || (only.length ? 'ids' : 'daily'), queued: queue.length, looked, added, skipped, failures, notReached: queue.slice(looked).map((w) => w.id) }, null, 1)}\n`);
   if (process.env.GITHUB_STEP_SUMMARY) await writeFile(process.env.GITHUB_STEP_SUMMARY, `${summary}\n`, { flag: 'a' });
   if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `added=${added.length}\n`, { flag: 'a' });
 }
