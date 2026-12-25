@@ -1,6 +1,8 @@
-// 실제 위스키 사진 — Open Food Facts 제품 사진(CC BY-SA 3.0, 사용자 기여)만 쓴다. 쇼핑몰 이미지는 쓰지 않는다.
-// 순수 함수만 둔다(테스트 대상).
+// 실제 위스키 사진 — Open Food Facts 제품 사진(CC BY-SA 3.0, 사용자 기여)과 위키미디어 공용 자유 라이선스 사진만 쓴다.
+// 쇼핑몰·리뷰 사이트·허락 없는 공식 홈페이지 사진은 쓰지 않는다.
+// 순수 함수만 둔다(테스트 대상). 제품이 맞는지는 match.mjs 의 matchImage 가 판단한다(2026-12-25 강화).
 import { normName } from './normalize.mjs';
+import { buildMatchIndex, matchImage } from './match.mjs';
 
 export const IMAGE_LICENSE = 'CC BY-SA 3.0';
 export const IMAGE_CREDIT = 'Open Food Facts 기여자';
@@ -8,7 +10,7 @@ export const IMAGE_CREDIT = 'Open Food Facts 기여자';
 const firstToken = (s = '') => normName(s).split(' ').find((t) => t.length >= 3) ?? '';
 
 /**
- * 사진의 제품이 시드 위스키와 같은지 보수적으로 판단한다(잘못된 사진보다 사진 없음이 낫다).
+ * (기초 검사) 브랜드·숙성연수만 본다. 수집기는 이것 대신 match.mjs 의 matchImage 를 쓴다.
  * - 브랜드(또는 이름 첫 단어)가 제품명·브랜드에 들어 있어야 한다
  * - 시드에 숙성 연수가 있으면 제품명에도 같은 숫자가 있어야 하고, 다른 연수가 적혀 있으면 안 된다
  */
@@ -47,11 +49,52 @@ export function freeLicense(name = '') {
   return /^cc[ -]by|^cc0|public domain|^pd/.test(n);
 }
 
+/** 위키미디어 공용 검색 결과 한 장의 판단 근거: 파일 제목 + 분류 + 설명 (extmetadata Categories·ImageDescription·ObjectName) */
+export function commonsEvidence(page) {
+  const m = page.imageinfo?.[0]?.extmetadata ?? {};
+  const cats = [...(page.categories ?? []).map((c) => c.title ?? c), ...String(m.Categories?.value ?? '').split('|')].map((c) => String(c).replace(/^Category:/, '')).filter(Boolean);
+  return { title: page.title, categories: cats, description: stripHtml(`${m.ImageDescription?.value ?? ''} ${m.ObjectName?.value ?? ''}`) };
+}
+
+/** Open Food Facts 제품의 판단 근거: 제품명 + 브랜드 + 분류, 바코드로 찾았는지 */
+export function offEvidence(product, barcode = false) {
+  return {
+    title: `${product.product_name ?? ''} ${product.brands ?? ''}`.trim(),
+    categories: [...(product.categories_tags ?? []), product.categories ?? ''].filter(Boolean),
+    description: product.generic_name ?? '',
+    barcode,
+  };
+}
+
+/**
+ * 수동 제외 목록(images.json 의 reject, hq.reject)에서 위스키 id에 해당하는 열쇠(위키미디어 파일 제목·제품 주소).
+ * 문자열 항목은 모든 위스키에서 제외(위스키가 아닌 사진), { id, key } 항목은 그 위스키에서만 제외
+ * (다른 제품 사진 — 그 사진이 맞는 다른 위스키가 있을 수 있다).
+ */
+export function rejectKeysFor(db, id) {
+  return [...(db?.reject ?? []), ...(db?.hq?.reject ?? [])].flatMap((r) => (typeof r === 'string' ? [r] : r?.id === id ? [r.key] : []));
+}
+
+/** 비교용 열쇠: 파일 설명 주소·밑줄 제목·공백 제목을 같은 꼴로 ("https://commons…/wiki/File:A_b.jpg" → "File:A b.jpg") */
+export function rejectKey(k = '') {
+  let s = String(k);
+  try { s = decodeURIComponent(s); } catch { /* 그대로 */ }
+  return s.replace(/^https?:\/\/commons\.wikimedia\.org\/wiki\//, '').replace(/_/g, ' ').trim();
+}
+
+/** 제외 열쇠 목록 안에 keys 중 하나가 있는지 */
+export const inRejectList = (list = [], ...keys) => {
+  const set = new Set(list.map(rejectKey));
+  return keys.some((k) => k && set.has(rejectKey(k)));
+};
+
+export const isRejected = (db, id, ...keys) => inRejectList(rejectKeysFor(db, id), ...keys);
+
 /** 위키미디어 공용 검색 결과에서 가장 알맞은 사진 1장 (세로로 긴 병 사진 우선) */
-export function pickCommons(w, pages = []) {
+export function pickCommons(w, pages = [], index = buildMatchIndex([w]), db = null) {
   const cand = pages
     .map((p) => ({ p, ii: p.imageinfo?.[0] }))
-    .filter(({ p, ii }) => ii && /^image\/(jpeg|png|webp)$/.test(ii.mime) && freeLicense(ii.extmetadata?.LicenseShortName?.value) && imageMatches(w, { product_name: commonsTitleText(p.title), brands: '' }))
+    .filter(({ p, ii }) => ii && /^image\/(jpeg|png|webp)$/.test(ii.mime) && freeLicense(ii.extmetadata?.LicenseShortName?.value) && !isRejected(db, w.id, p.title, ii.descriptionurl) && matchImage(w, commonsEvidence(p), index).ok)
     .sort((a, b) => b.ii.height / b.ii.width - a.ii.height / a.ii.width);
   return cand[0] ?? null;
 }

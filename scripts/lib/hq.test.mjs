@@ -46,14 +46,16 @@ test('hqCandidates: 자유 라이선스·세로 고해상도·제외 목록', ()
   const page = (title, w, h, lic = 'CC BY-SA 3.0', mime = 'image/jpeg') => ({ title, imageinfo: [{ width: w, height: h, mime, url: 'u', extmetadata: { LicenseShortName: { value: lic } } }] });
   const pages = [
     page('File:Dalwhinnie 15 years old.jpg', 921, 1978),
-    page('File:Dalwhinnie 15 big.jpg', 2000, 4000),
-    page('File:Dalwhinnie 15 small.jpg', 300, 900), // 너무 작음
-    page('File:Dalwhinnie 15 wide.jpg', 2000, 2200), // 가로로 넓음
-    page('File:Dalwhinnie 15 nc.jpg', 900, 2000, 'CC BY-NC 2.0'), // 비상업 제한
-    page('File:Dalwhinnie 15 rejected.jpg', 900, 2000),
+    page('File:Dalwhinnie 15 years old big.jpg', 2000, 4000),
+    page('File:Dalwhinnie 15 years old small.jpg', 300, 900), // 너무 작음
+    page('File:Dalwhinnie 15 years old wide.jpg', 2000, 2200), // 가로로 넓음
+    page('File:Dalwhinnie 15 years old nc.jpg', 900, 2000, 'CC BY-NC 2.0'), // 비상업 제한
+    page('File:Dalwhinnie 15 years old rejected.jpg', 900, 2000),
   ];
-  const got = hqCandidates(dal, pages, ['File:Dalwhinnie 15 rejected.jpg']).map((c) => c.title);
-  assert.deepEqual(got, ['File:Dalwhinnie 15 big.jpg', 'File:Dalwhinnie 15 years old.jpg']);
+  const got = hqCandidates(dal, pages, ['File:Dalwhinnie 15 years old rejected.jpg']).map((c) => c.title);
+  assert.deepEqual(got, ['File:Dalwhinnie 15 years old big.jpg', 'File:Dalwhinnie 15 years old.jpg']);
+  // 브랜드+숫자뿐인 제목은 고유 낱말 없는 위스키에서 통과하지 않는다 (2026-12-25 강화)
+  assert.deepEqual(hqCandidates(dal, [page('File:Dalwhinnie 15 big.jpg', 2000, 4000)]), []);
 });
 
 test('hqDownloadUrl: 1280px보다 크면 표준 1280px 판', () => {

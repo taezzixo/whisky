@@ -3,22 +3,26 @@
 //  1) 순서: 사용자 제공 캡처 → 배경 있는 사진 → 사진 없음 (scripts/lib/hq.mjs 의 hqQueue)
 //  2) 위키미디어 공용에서 자유 라이선스(CC BY·BY-SA·CC0·PD) 원본만 찾는다. 쇼핑몰·리뷰 사이트 이미지는 쓰지 않는다.
 //  3) scripts/hq/cutout.py(rembg isnet)로 배경을 지우고 품질 검사(hqQuality)를 통과한 것만 저장.
-//  4) data/images.json 에 작성자·라이선스·원본 주소를 남기고(hq: true), public/data/whiskies.json 에도 바로 반영.
+//  4) 사이트에 바로 넣지 않고 검수 대기 목록(data/image-review.json, 파일은 data/review-img/)에 작성자·라이선스·원본 주소와 함께 넣는다
+//     (2026-12-25 사용자 요청). 승인한 것만 scripts/review-images.mjs 가 images.json(hq: true)·whiskies.json 에 반영한다.
+//  제품이 맞는지는 scripts/lib/match.mjs 의 matchImage(주간 수집과 같은 기준) + 고화질 전용 금지어(hq.mjs NEGATIVE).
 // 못 찾은 위스키는 images.json 의 hq.misses 에 날짜를 남기고 30일 뒤 다시 본다.
 // 잘못 고른 사진은 images.json 의 hq.reject 에 위키미디어 파일 제목("File:…")을 넣으면 다시 고르지 않는다.
 //
 // 환경 변수: HQ_DAILY(하루 목표, 기본 10) · HQ_MAX_WHISKIES(한 번에 살펴볼 위스키 수, 기본 100)
 //           HQ_ONLY(쉼표로 나눈 위스키 id — 이것만 처리, 순서·30일 대기 무시)
 //           HQ_MINUTES(시간 예산, 기본 30) · HQ_PYTHON(파이썬, 기본 python3)
-import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { spawn } from 'node:child_process';
 import { createInterface } from 'node:readline';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { getBuffer, getJson, UA } from './sources/http.mjs';
-import { attachImages, imageFile, stripHtml } from './lib/images.mjs';
+import { rejectKeysFor, stripHtml } from './lib/images.mjs';
 import { hqCandidates, hqDownloadUrl, hqQuality, hqQueries, hqQueue } from './lib/hq.mjs';
+import { buildMatchIndex } from './lib/match.mjs';
+import { addPending, emptyReview, REVIEW_DIR, reviewFile } from './lib/review.mjs';
 
 const DAILY = Number(process.env.HQ_DAILY ?? 10);
 const MAX_WHISKIES = Number(process.env.HQ_MAX_WHISKIES ?? 100);
@@ -47,7 +51,7 @@ function startCutter() {
 async function search(q) {
   const api =
     'https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20' +
-    `&gsrsearch=${encodeURIComponent(q)}&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiextmetadatafilter=LicenseShortName|Artist`;
+    `&gsrsearch=${encodeURIComponent(q)}&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription|ObjectName|Categories`;
   // 위키미디어는 몰아서 부르면 429 → 3초 간격, 429면 20·40초 기다렸다 다시
   const r = await getJson(api, { tries: 3, baseDelayMs: 20000, headers: { 'User-Agent': UA } });
   await sleep(3000);
@@ -60,12 +64,14 @@ async function main() {
   db.hq ??= { misses: {}, reject: [] };
   db.hq.misses ??= {};
   db.hq.reject ??= [];
+  const review = await readJson('data/image-review.json', emptyReview());
+  const index = buildMatchIndex(seed);
   const tmp = join(tmpdir(), 'whisky-hq');
   await mkdir(tmp, { recursive: true });
-  await mkdir('public/img/w', { recursive: true });
+  await mkdir(REVIEW_DIR, { recursive: true });
 
   const only = (process.env.HQ_ONLY ?? '').split(',').map((x) => x.trim()).filter(Boolean);
-  const queue = only.length ? seed.filter((w) => only.includes(w.id)) : hqQueue(seed, db).slice(0, MAX_WHISKIES);
+  const queue = only.length ? seed.filter((w) => only.includes(w.id)) : hqQueue(seed, db, Date.now(), review.pending ?? {}).slice(0, MAX_WHISKIES);
   const cutter = startCutter();
   const added = [];
   const skipped = [];
@@ -77,7 +83,7 @@ async function main() {
       const seen = new Set();
       const cands = [];
       for (const q of hqQueries(w)) {
-        for (const c of hqCandidates(w, await search(q), db.hq.reject)) {
+        for (const c of hqCandidates(w, await search(q), rejectKeysFor(db, w.id), 3, index)) {
           if (seen.has(c.title)) continue;
           seen.add(c.title);
           cands.push(c);
@@ -101,16 +107,19 @@ async function main() {
         }
         if (buf.length < 5000 || !(buf[0] === 0xff || buf[0] === 0x89)) { why.push(`${c.title}: 이미지 아님`); continue; }
         await writeFile(src, buf);
-        const file = imageFile(w.id, 'webp');
+        const file = reviewFile(w.id, 'webp');
         const out = join(tmp, `${w.id}.webp`);
         const m = await cutter.cut(src, out);
         const q = m.ok ? hqQuality(m) : { ok: false, why: [m.error] };
         if (!q.ok) { why.push(`${c.title}: ${q.why.join(', ')}`); continue; }
-        await writeFile(`public/${file}`, await readFile(out));
+        await writeFile(file, await readFile(out));
         const old = db.images[w.id]?.file;
         const meta = c.ii.extmetadata ?? {};
-        db.images[w.id] = {
+        addPending(review, w.id, {
           file,
+          kind: 'hq',
+          title: c.title,
+          replaces: old,
           source: hqDownloadUrl(c.ii),
           product: c.ii.descriptionurl,
           credit: `${stripHtml(meta.Artist?.value) || '작성자 미상'}, 위키미디어 공용, 배경 제거`,
@@ -120,11 +129,9 @@ async function main() {
           w: m.w,
           h: m.h,
           at: today(),
-        };
-        if (old && old !== file && !Object.values(db.images).some((x) => x.file === old)) await rm(`public/${old}`, { force: true });
-        delete db.misses?.[w.id];
+        });
         delete db.hq.misses[w.id];
-        added.push({ id: w.id, name: w.name, title: c.title, license: db.images[w.id].license, sheen: m.sheen, srcH: m.srcH });
+        added.push({ id: w.id, name: w.name, title: c.title, license: review.pending[w.id].license, sheen: m.sheen, srcH: m.srcH });
         console.log(`[hq] + ${w.id} ← ${c.title} (병 ${m.srcH}px, 날아간 부분 ${m.glare}%, 반사 얼룩 ${m.sheen}%)`);
         done = true;
         break;
@@ -146,15 +153,15 @@ async function main() {
   cutter.close();
 
   await writeFile('data/images.json', JSON.stringify(db, null, 1));
-  const file = await readJson('public/data/whiskies.json', null);
-  if (file?.whiskies) await writeFile('public/data/whiskies.json', JSON.stringify({ ...file, whiskies: attachImages(file.whiskies.map(({ image, ...w }) => w), db) }));
+  await writeFile('data/image-review.json', `${JSON.stringify(review, null, 1)}\n`);
+  // 사이트(public/img/w·whiskies.json)는 바꾸지 않는다 — 승인은 scripts/review-images.mjs
 
   const hqTotal = Object.values(db.images).filter((x) => x.hq).length;
   const summary = [
-    `## 고화질 병 사진 ${today()}`,
-    `이번에 ${added.length}종 추가 (목표 ${DAILY}), 고화질 누적 ${hqTotal}/${seed.length}종, 못 찾음 ${skipped.length}, 오류 ${failures}`,
+    `## 고화질 병 사진 후보 ${today()}`,
+    `이번에 ${added.length}종 검수 대기에 추가 (목표 ${DAILY}), 대기 ${Object.keys(review.pending).length}장, 사이트 고화질 ${hqTotal}/${seed.length}종, 못 찾음 ${skipped.length}, 오류 ${failures}`,
     '',
-    ...added.map((a) => `- 추가: ${a.name} ← ${a.title} (${a.license}, 병 ${a.srcH}px, 반사 얼룩 ${a.sheen}%)`),
+    ...added.map((a) => `- 후보: ${a.name} ← ${a.title} (${a.license}, 병 ${a.srcH}px, 반사 얼룩 ${a.sheen}%)`),
     ...skipped.map((s) => `- 건너뜀: ${s.id}: ${s.why.slice(0, 2).join(' / ')}`),
   ].join('\n');
   console.log(summary);

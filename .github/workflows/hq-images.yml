@@ -1,8 +1,9 @@
 name: 고화질 병 사진 (하루 10종)
 
-# 2026-11-18 사용자 요청: 하루 일정량(기본 10종)씩 고화질 병 사진을 모아 사이트에 바로 반영한다.
-# 위키미디어 공용의 자유 라이선스 원본만 받아 배경을 지우고(rembg), 품질 검사를 통과한 사진만 커밋한다.
-# main 에 커밋되면 Cloudflare 가 자동 배포한다. Claude 토큰은 쓰지 않는다.
+# 2026-11-18 사용자 요청: 하루 일정량(기본 10종)씩 고화질 병 사진을 모은다.
+# 위키미디어 공용의 자유 라이선스 원본만 받아 배경을 지우고(rembg), 품질 검사를 통과한 사진만 남긴다.
+# 2026-12-25 사용자 요청: 찾은 사진은 사이트에 바로 넣지 않고 검수 대기 목록(data/image-review.json, data/review-img/)에만 커밋한다.
+# 사이트 반영은 사람이 승인한 것만 — 「사진 검수 반영」 워크플로(image-review.yml) 또는 scripts/review-images.mjs. Claude 토큰은 쓰지 않는다.
 # 기준·순서: scripts/lib/hq.mjs, 본체: scripts/fetch-hq-images.mjs, 배경 제거: scripts/hq/cutout.py
 
 on:
@@ -57,12 +58,12 @@ jobs:
         id: hq
         run: node scripts/fetch-hq-images.mjs
       - run: npm test
-      - name: 커밋 (Cloudflare가 자동 배포)
+      - name: 커밋 (검수 대기 목록만 — 사이트 사진은 바뀌지 않음)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A public/img/w data/images.json public/data/whiskies.json
+          git add -A data/review-img data/image-review.json data/images.json
           git diff --cached --quiet && echo "변경 없음" && exit 0
-          git commit -m "data: 고화질 병 사진 ${{ steps.hq.outputs.added }}종 $(TZ=Asia/Seoul date +%F)"
+          git commit -m "data: 고화질 병 사진 후보 ${{ steps.hq.outputs.added }}종 (검수 대기) $(TZ=Asia/Seoul date +%F)"
           git pull --rebase
           git push

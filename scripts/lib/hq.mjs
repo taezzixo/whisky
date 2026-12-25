@@ -1,7 +1,7 @@
 // 고화질 병 사진(배경 제거) 하루 일정량 수집 — 순수 함수만 둔다(테스트 대상).
 // 기준(2026-11-18 사용자 요청): 햇빛·반사·그을림 없는 선명한 사진, 병 1개만, 자유 라이선스 원본.
-import { commonsTitleText, freeLicense, imageMatches } from './images.mjs';
-import { normName } from './normalize.mjs';
+import { commonsEvidence, commonsTitleText, freeLicense, inRejectList } from './images.mjs';
+import { buildMatchIndex, matchImage, productTokens } from './match.mjs';
 
 export const HQ_RETRY_DAYS = 30;
 
@@ -9,29 +9,19 @@ export const HQ_RETRY_DAYS = 30;
 const NEGATIVE =
   /\b(distiller(y|ies)|stills?|warehouse|glass(es)?|dram|box(ed)?|gift|tube|set|collection|bottles|shelf|shelves|bar|map|logo|advert|poster|sign|label only|cork|cap|tasting|flight|miniatures?|empty|leer|tour|visitor|building|bay|statue|marker)\b/i;
 
-/** 제품 구분에 쓰지 않는 흔한 낱말 */
-const GENERIC = new Set(['year', 'years', 'old', 'aged', 'whisky', 'whiskey', 'scotch', 'bourbon', 'straight', 'kentucky', 'tennessee', 'annual', 'release', 'edition', 'select', 'bottled', 'the']);
-
-/** 연수 없는 위스키를 같은 브랜드의 다른 병과 가르는 낱말 (예: Ardbeg Uigeadail → uigeadail) */
-export function expressionTokens(w) {
-  const brand = new Set(normName(w.brand ?? '').split(' '));
-  return normName(w.name)
-    .split(' ')
-    .filter((t) => t.length >= 3 && !brand.has(t) && !GENERIC.has(t) && !/^\d+$/.test(t));
-}
+/** 제품 낱말 (예: Ardbeg Uigeadail → uigeadail). 기준은 match.mjs 의 productTokens */
+export const expressionTokens = (w) => productTokens(w);
 
 /**
- * 제목이 이 위스키의 단독 병 사진처럼 보이는지.
- *  - 금지어(증류소·잔·상자·여러 병 등)가 없고, 브랜드·연수가 맞아야 한다(imageMatches)
- *  - 연수가 없는 위스키는 제품 고유 낱말도 모두 있어야 한다(브랜드만 같은 다른 병을 거른다)
+ * 이 위스키의 단독 병 사진처럼 보이는지 (2026-12-25 강화: 두 수집기 공통 기준 match.mjs 의 matchImage).
+ *  - 금지어(증류소·잔·상자·여러 병 등)가 없어야 한다 (고화질 수집만의 추가 조건)
+ *  - 브랜드·숙성연수, 위스키 사진이라는 근거, 다른 제품명 없음, 제품 고유 낱말 (matchImage)
+ * @param ev 파일 제목(문자열) 또는 { title, categories, description }
  */
-export function hqTitleOk(w, title) {
-  const text = commonsTitleText(title);
-  if (NEGATIVE.test(text)) return false;
-  if (!imageMatches(w, { product_name: text, brands: '' })) return false;
-  if (w.age) return true;
-  const compact = normName(text).replace(/ /g, '');
-  return expressionTokens(w).every((t) => compact.includes(t));
+export function hqTitleOk(w, ev, index = buildMatchIndex([w])) {
+  const e = typeof ev === 'string' ? { title: ev } : ev;
+  if (NEGATIVE.test(commonsTitleText(e.title))) return false;
+  return matchImage(w, e, index).ok;
 }
 
 /**
@@ -40,9 +30,9 @@ export function hqTitleOk(w, title) {
  *  2순위: 배경이 있는 일반 사진(작고 배경이 섞임)
  *  3순위: 사진 없음
  * 같은 순위 안에서는 국내 판매·면세 가격이 있는 위스키(많이 찾는 병)를 앞에.
- * 이미 고화질(hq)인 것과 30일 안에 못 찾은 것은 뺀다.
+ * 이미 고화질(hq)인 것, 30일 안에 못 찾은 것, 검수 대기 중인 것(pending)은 뺀다.
  */
-export function hqQueue(seed, db, now = Date.now()) {
+export function hqQueue(seed, db, now = Date.now(), pending = {}) {
   const images = db?.images ?? {};
   const misses = db?.hq?.misses ?? {};
   const rank = (w) => {
@@ -55,7 +45,7 @@ export function hqQueue(seed, db, now = Date.now()) {
   };
   return seed
     .map((w, i) => ({ w, i, r: rank(w), popular: w.prices?.length || w.price ? 0 : 1 }))
-    .filter((x) => x.r > 0 && !(misses[x.w.id] && now - Date.parse(misses[x.w.id]) < HQ_RETRY_DAYS * 864e5))
+    .filter((x) => x.r > 0 && !pending[x.w.id] && !(misses[x.w.id] && now - Date.parse(misses[x.w.id]) < HQ_RETRY_DAYS * 864e5))
     .sort((a, b) => a.r - b.r || a.popular - b.popular || a.i - b.i)
     .map((x) => x.w);
 }
@@ -67,18 +57,18 @@ export function hqQueries(w) {
   return w.age ? [...new Set([`${brand} ${w.age}`, name])] : [name]; // 연수가 없으면 브랜드만으로는 찾지 않는다
 }
 
-/** 검색 결과 → 후보(최대 n장): 자유 라이선스, 세로로 긴 고해상도, 제목 일치, 수동 제외 목록 밖 */
-export function hqCandidates(w, pages = [], reject = [], n = 3) {
+/** 검색 결과 → 후보(최대 n장): 자유 라이선스, 세로로 긴 고해상도, 제품 일치(제목·분류·설명), 수동 제외 목록 밖 */
+export function hqCandidates(w, pages = [], reject = [], n = 3, index = buildMatchIndex([w])) {
   return pages
-    .map((p) => ({ title: p.title, ii: p.imageinfo?.[0] }))
-    .filter(({ title, ii }) =>
+    .map((p) => ({ title: p.title, ii: p.imageinfo?.[0], ev: commonsEvidence(p) }))
+    .filter(({ title, ii, ev }) =>
       ii &&
       /^image\/(jpeg|png)$/.test(ii.mime) &&
       freeLicense(ii.extmetadata?.LicenseShortName?.value) &&
       ii.height >= 1200 &&
       ii.height >= ii.width * 1.4 &&
-      !reject.includes(title) &&
-      hqTitleOk(w, title),
+      !inRejectList(reject, title, ii.descriptionurl) &&
+      hqTitleOk(w, ev, index),
     )
     .sort((a, b) => b.ii.height - a.ii.height)
     .slice(0, n);

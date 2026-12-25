@@ -1,0 +1,50 @@
+name: 사진 검수 반영
+
+# 2026-12-25 사용자 요청: 수집기가 찾은 새 사진은 검수 대기 목록(data/image-review.json, data/review-img/)에 쌓이고,
+# 사람이 승인한 것만 사이트에 반영한다. 이 워크플로는 승인·거절할 위스키 id를 받아 반영하고 main 에 커밋한다(→ Cloudflare 자동 배포).
+# 대기 목록 보기: 저장소의 data/image-review.json 과 data/review-img/ 폴더, 또는 `node scripts/review-images.mjs`.
+
+on:
+  workflow_dispatch:
+    inputs:
+      approve:
+        description: '승인할 위스키 id (쉼표로 나눔, 예: seed-ardbeg-an-oa,seed-jura-12)'
+        default: ''
+      reject:
+        description: '거절할 위스키 id (쉼표로 나눔). 거절한 사진은 그 위스키에서 다시 고르지 않음'
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hq-images # 매일 수집과 겹치지 않게 같은 묶음
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    env:
+      REVIEW_APPROVE: ${{ inputs.approve }}
+      REVIEW_REJECT: ${{ inputs.reject }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: 승인·거절 반영
+        id: review
+        run: node scripts/review-images.mjs
+      - run: npm test
+      - run: npm run build
+      - name: 커밋 (Cloudflare가 자동 배포)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A public/img/w public/data/whiskies.json data/images.json data/image-review.json data/review-img
+          git diff --cached --quiet && echo "변경 없음" && exit 0
+          git commit -m "data: 사진 검수 반영 (승인 ${{ steps.review.outputs.approved }}, 거절 ${{ steps.review.outputs.rejected }}) $(TZ=Asia/Seoul date +%F)"
+          git pull --rebase
+          git push

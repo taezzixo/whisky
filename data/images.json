@@ -638,14 +638,6 @@
    "license": "CC BY-SA 3.0",
    "at": "2026-11-16"
   },
-  "seed-bulleit-rye": {
-   "file": "img/w/bulleit-rye.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Bulleit_Bourbon_Frontier_Whiskey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "product": "https://commons.wikimedia.org/wiki/File:Bulleit_Bourbon_Frontier_Whiskey.jpg",
-   "credit": "Ethan Prater, 위키미디어 공용",
-   "license": "CC BY 2.0",
-   "at": "2026-11-16"
-  },
   "seed-jameson": {
    "file": "img/w/jameson.webp",
    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Jameson_Irish_Whiskey.JPG/1280px-Jameson_Irish_Whiskey.JPG",
@@ -722,14 +714,6 @@
    "h": 1000,
    "at": "2026-11-27"
   },
-  "seed-four-roses-small-batch": {
-   "file": "img/w/four-roses-small-batch.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Four_Roses_Bourbon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:Four_Roses_Bourbon.jpg",
-   "credit": "King4120, 위키미디어 공용",
-   "license": "CC BY-SA 4.0",
-   "at": "2026-11-23"
-  },
   "seed-glenfiddich-21-gran-reserva": {
    "file": "img/w/glenfiddich-21-gran-reserva.jpg",
    "source": "https://images.openfoodfacts.org/images/products/501/032/732/4081/front_de.3.400.jpg",
@@ -750,18 +734,6 @@
    "h": 1000,
    "at": "2026-11-28"
   },
-  "seed-makers-mark": {
-   "file": "img/w/makers-mark.webp",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Maker%27s_Mark_Bourbon_Whisky.jpg/1280px-Maker%27s_Mark_Bourbon_Whisky.jpg",
-   "product": "https://commons.wikimedia.org/wiki/File:Maker%27s_Mark_Bourbon_Whisky.jpg",
-   "credit": "Amitbalani, 위키미디어 공용, 배경 제거",
-   "license": "CC0",
-   "cutout": true,
-   "hq": true,
-   "w": 458,
-   "h": 1000,
-   "at": "2026-11-28"
-  },
   "seed-suntory-kakubin": {
    "file": "img/w/suntory-kakubin.webp",
    "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Suntory_Kakubin.jpg",
@@ -771,18 +743,6 @@
    "cutout": true,
    "hq": true,
    "w": 352,
-   "h": 1000,
-   "at": "2026-11-28"
-  },
-  "seed-balvenie-12-american-oak": {
-   "file": "img/w/balvenie-12-american-oak.webp",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Balvenie_Whisky_Doublewood_12_years_old.jpg",
-   "product": "https://commons.wikimedia.org/wiki/File:Balvenie_Whisky_Doublewood_12_years_old.jpg",
-   "credit": "Pbrundel at Dutch Wikipedia, 위키미디어 공용, 배경 제거",
-   "license": "CC BY-SA 3.0",
-   "cutout": true,
-   "hq": true,
-   "w": 347,
    "h": 1000,
    "at": "2026-11-28"
   },
@@ -807,18 +767,6 @@
    "cutout": true,
    "hq": true,
    "w": 345,
-   "h": 1000,
-   "at": "2026-11-28"
-  },
-  "seed-jura-12": {
-   "file": "img/w/jura-12.webp",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Monument_morts_Poligny_Jura_12.jpg/1280px-Monument_morts_Poligny_Jura_12.jpg",
-   "product": "https://commons.wikimedia.org/wiki/File:Monument_morts_Poligny_Jura_12.jpg",
-   "credit": "Chabe01, 위키미디어 공용, 배경 제거",
-   "license": "CC BY-SA 4.0",
-   "cutout": true,
-   "hq": true,
-   "w": 425,
    "h": 1000,
    "at": "2026-11-28"
   },
@@ -858,44 +806,12 @@
    "h": 1000,
    "at": "2026-11-29"
   },
-  "seed-ardbeg-an-oa": {
-   "file": "img/w/ardbeg-an-oa.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Ardbeg._The_Ultimate_Islay_Single_Malt_Scotch_Whisky._Ten_Years_Old.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:Ardbeg._The_Ultimate_Islay_Single_Malt_Scotch_Whisky._Ten_Years_Old.jpg",
-   "credit": "Polonoid, 위키미디어 공용",
-   "license": "CC BY-SA 4.0",
-   "at": "2026-11-30"
-  },
   "seed-bowmore-12": {
    "file": "img/w/bowmore-12.jpg",
    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Bowmore_Single_Malt_Scotch_Whisky_12_years_old.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "product": "https://commons.wikimedia.org/wiki/File:Bowmore_Single_Malt_Scotch_Whisky_12_years_old.jpg",
    "credit": "P. Brundel, 위키미디어 공용",
    "license": "CC BY-SA 3.0",
-   "at": "2026-11-30"
-  },
-  "seed-glen-scotia-double-cask": {
-   "file": "img/w/glen-scotia-double-cask.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Glen_Scotia_Victoriana_Single_Malt_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:Glen_Scotia_Victoriana_Single_Malt_.jpg",
-   "credit": "Abbieclements, 위키미디어 공용",
-   "license": "CC BY-SA 4.0",
-   "at": "2026-11-30"
-  },
-  "seed-johnnie-walker-gold": {
-   "file": "img/w/johnnie-walker-gold.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Johnnie_Walker_-_White_Walker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_-_White_Walker.jpg",
-   "credit": "Gråbergs Gråa Sång, 위키미디어 공용",
-   "license": "CC BY-SA 4.0",
-   "at": "2026-11-30"
-  },
-  "seed-johnnie-walker-blue": {
-   "file": "img/w/johnnie-walker-blue.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Johnnie_Walker_-_White_Walker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_-_White_Walker.jpg",
-   "credit": "Gråbergs Gråa Sång, 위키미디어 공용",
-   "license": "CC BY-SA 4.0",
    "at": "2026-11-30"
   },
   "seed-jack-daniels-old-no7": {
@@ -938,54 +854,6 @@
    "h": 1000,
    "at": "2026-12-01"
   },
-  "seed-balvenie-12-single-barrel": {
-   "file": "img/w/balvenie-12-single-barrel.webp",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Balvenie_Whisky_Doublewood_12_years_old.jpg",
-   "product": "https://commons.wikimedia.org/wiki/File:Balvenie_Whisky_Doublewood_12_years_old.jpg",
-   "credit": "Pbrundel at Dutch Wikipedia, 위키미디어 공용, 배경 제거",
-   "license": "CC BY-SA 3.0",
-   "cutout": true,
-   "hq": true,
-   "w": 347,
-   "h": 1000,
-   "at": "2026-12-01"
-  },
-  "seed-jura-18": {
-   "file": "img/w/jura-18.webp",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Int%C3%A9rieur_de_l%27%C3%A9glise_Sainte-Madeleine_de_Frontenay_%28Jura%29_18.jpg/1280px-Int%C3%A9rieur_de_l%27%C3%A9glise_Sainte-Madeleine_de_Frontenay_%28Jura%29_18.jpg",
-   "product": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_de_l%27%C3%A9glise_Sainte-Madeleine_de_Frontenay_(Jura)_18.jpg",
-   "credit": "Jean de l'Auxois, 위키미디어 공용, 배경 제거",
-   "license": "CC BY-SA 4.0",
-   "cutout": true,
-   "hq": true,
-   "w": 373,
-   "h": 1000,
-   "at": "2026-12-02"
-  },
-  "seed-buchanans-18": {
-   "file": "img/w/buchanans-18.webp",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Tajon_Buchanan_Canada_v_Qatar_18_June_2026-109.jpg/1280px-Tajon_Buchanan_Canada_v_Qatar_18_June_2026-109.jpg",
-   "product": "https://commons.wikimedia.org/wiki/File:Tajon_Buchanan_Canada_v_Qatar_18_June_2026-109.jpg",
-   "credit": "Bryan Berlin, 위키미디어 공용, 배경 제거",
-   "license": "CC BY-SA 4.0",
-   "cutout": true,
-   "hq": true,
-   "w": 336,
-   "h": 1000,
-   "at": "2026-12-02"
-  },
-  "seed-stagg": {
-   "file": "img/w/stagg.webp",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Amos_Alonzo_Stagg_1944.jpg/1280px-Amos_Alonzo_Stagg_1944.jpg",
-   "product": "https://commons.wikimedia.org/wiki/File:Amos_Alonzo_Stagg_1944.jpg",
-   "credit": "Unknown authorUnknown author, 위키미디어 공용, 배경 제거",
-   "license": "Public domain",
-   "cutout": true,
-   "hq": true,
-   "w": 618,
-   "h": 1000,
-   "at": "2026-12-03"
-  },
   "seed-suntory-royal": {
    "file": "img/w/suntory-royal.webp",
    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Suntory_whisky_royal_2014-2.jpg/1280px-Suntory_whisky_royal_2014-2.jpg",
@@ -1010,22 +878,6 @@
    "h": 1000,
    "at": "2026-12-05"
   },
-  "seed-nikka-yoichi": {
-   "file": "img/w/nikka-yoichi.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/0/09/Nikka_coffey_grain_whisky_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:Nikka_coffey_grain_whisky_2015.jpg",
-   "credit": "Kentin, 위키미디어 공용",
-   "license": "CC BY-SA 4.0",
-   "at": "2026-12-07"
-  },
-  "seed-the-chita": {
-   "file": "img/w/the-chita.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Suntory_whisky_white_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:Suntory_whisky_white_2014.jpg",
-   "credit": "Kentin, 위키미디어 공용",
-   "license": "CC BY-SA 4.0",
-   "at": "2026-12-07"
-  },
   "seed-starward-nova": {
    "file": "img/w/starward-nova.jpg",
    "source": "https://upload.wikimedia.org/wikipedia/commons/9/98/STARWARD_NOVA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1034,44 +886,12 @@
    "license": "CC BY-SA 4.0",
    "at": "2026-12-07"
   },
-  "seed-glenlivet-founders-reserve": {
-   "file": "img/w/glenlivet-founders-reserve.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/That_Boutique-y_Whisky_Company_-_Braes_o%27_Glenlivet_Batch_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:That_Boutique-y_Whisky_Company_-_Braes_o%27_Glenlivet_Batch_1.jpg",
-   "credit": "Atom Supplies LTD, trading as That Boutique-y Whisky Company, 위키미디어 공용",
-   "license": "CC BY-SA 2.0",
-   "at": "2026-12-07"
-  },
-  "seed-glenlivet-nadurra-oloroso": {
-   "file": "img/w/glenlivet-nadurra-oloroso.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/That_Boutique-y_Whisky_Company_-_Braes_o%27_Glenlivet_Batch_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:That_Boutique-y_Whisky_Company_-_Braes_o%27_Glenlivet_Batch_1.jpg",
-   "credit": "Atom Supplies LTD, trading as That Boutique-y Whisky Company, 위키미디어 공용",
-   "license": "CC BY-SA 2.0",
-   "at": "2026-12-07"
-  },
-  "seed-macallan-rare-cask": {
-   "file": "img/w/macallan-rare-cask.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/CRW_4088_Macallan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:CRW_4088_Macallan.jpg",
-   "credit": "Karin Langner-Bahmann, 위키미디어 공용",
-   "license": "CC BY-SA 3.0",
-   "at": "2026-12-07"
-  },
   "seed-glenfarclas-105": {
    "file": "img/w/glenfarclas-105.jpg",
    "source": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Glenfarclas_105_miniature.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "product": "https://commons.wikimedia.org/wiki/File:Glenfarclas_105_miniature.jpg",
    "credit": "Andy Mabbett, 위키미디어 공용",
    "license": "CC BY-SA 3.0",
-   "at": "2026-12-07"
-  },
-  "seed-aberlour-casg-annamh": {
-   "file": "img/w/aberlour-casg-annamh.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Aberlour_Abunadh_Highland_Single_Malt_Whisky_Cask_Strength_%2814596952096%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:Aberlour_Abunadh_Highland_Single_Malt_Whisky_Cask_Strength_(14596952096).jpg",
-   "credit": "Dominic Lockyer, 위키미디어 공용",
-   "license": "CC BY 2.0",
    "at": "2026-12-07"
   },
   "seed-craigellachie-13": {
@@ -1090,44 +910,12 @@
    "license": "CC BY-SA 4.0",
    "at": "2026-12-07"
   },
-  "seed-dalmore-cigar-malt": {
-   "file": "img/w/dalmore-cigar-malt.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/4/40/The_Dalmore_Port_Wood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:The_Dalmore_Port_Wood.jpg",
-   "credit": "Thomon, 위키미디어 공용",
-   "license": "CC BY-SA 4.0",
-   "at": "2026-12-07"
-  },
-  "seed-glenmorangie-signet": {
-   "file": "img/w/glenmorangie-signet.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Glenmorangie_Bottle_and_Box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:Glenmorangie_Bottle_and_Box.jpg",
-   "credit": "Grap, 위키미디어 공용",
-   "license": "CC BY-SA 3.0",
-   "at": "2026-12-07"
-  },
   "seed-old-pulteney-12": {
    "file": "img/w/old-pulteney-12.jpg",
    "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Bottle_of_Old_Pulteney_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "product": "https://commons.wikimedia.org/wiki/File:Bottle_of_Old_Pulteney_12.jpg",
    "credit": "Numitr0n, 위키미디어 공용",
    "license": "CC BY-SA 4.0",
-   "at": "2026-12-07"
-  },
-  "seed-oban-little-bay": {
-   "file": "img/w/oban-little-bay.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Oban_west_highland_single_malt_scotch_whisky_1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:Oban_west_highland_single_malt_scotch_whisky_1992.jpg",
-   "credit": "Look Sharp!, 위키미디어 공용",
-   "license": "CC BY-SA 3.0",
-   "at": "2026-12-07"
-  },
-  "seed-tomatin-cu-bocan": {
-   "file": "img/w/tomatin-cu-bocan.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Whisky_Tomatin_Can_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "product": "https://commons.wikimedia.org/wiki/File:Whisky_Tomatin_Can_Stepro.jpg",
-   "credit": "Steffen Prößdorf, 위키미디어 공용",
-   "license": "CC BY-SA 3.0 de",
    "at": "2026-12-07"
   },
   "seed-edradour-10": {
@@ -2070,5 +1858,87 @@
    "seed-ardbeg-smoketrails": "2026-12-05"
   },
   "reject": []
- }
+ },
+ "reject": [
+  "File:Monument_morts_Poligny_Jura_12.jpg",
+  "File:Intérieur_de_l'église_Sainte-Madeleine_de_Frontenay_(Jura)_18.jpg",
+  "File:Tajon_Buchanan_Canada_v_Qatar_18_June_2026-109.jpg",
+  "File:Amos_Alonzo_Stagg_1944.jpg",
+  {
+   "id": "seed-balvenie-12-american-oak",
+   "key": "File:Balvenie_Whisky_Doublewood_12_years_old.jpg"
+  },
+  {
+   "id": "seed-balvenie-12-single-barrel",
+   "key": "File:Balvenie_Whisky_Doublewood_12_years_old.jpg"
+  },
+  {
+   "id": "seed-makers-mark",
+   "key": "File:Maker's_Mark_Bourbon_Whisky.jpg"
+  },
+  {
+   "id": "seed-bulleit-rye",
+   "key": "File:Bulleit_Bourbon_Frontier_Whiskey.jpg"
+  },
+  {
+   "id": "seed-four-roses-small-batch",
+   "key": "File:Four_Roses_Bourbon.jpg"
+  },
+  {
+   "id": "seed-ardbeg-an-oa",
+   "key": "File:Ardbeg._The_Ultimate_Islay_Single_Malt_Scotch_Whisky._Ten_Years_Old.jpg"
+  },
+  {
+   "id": "seed-glen-scotia-double-cask",
+   "key": "File:Glen_Scotia_Victoriana_Single_Malt_.jpg"
+  },
+  {
+   "id": "seed-johnnie-walker-gold",
+   "key": "File:Johnnie_Walker_-_White_Walker.jpg"
+  },
+  {
+   "id": "seed-johnnie-walker-blue",
+   "key": "File:Johnnie_Walker_-_White_Walker.jpg"
+  },
+  {
+   "id": "seed-nikka-yoichi",
+   "key": "File:Nikka_coffey_grain_whisky_2015.jpg"
+  },
+  {
+   "id": "seed-the-chita",
+   "key": "File:Suntory_whisky_white_2014.jpg"
+  },
+  {
+   "id": "seed-glenlivet-founders-reserve",
+   "key": "File:That_Boutique-y_Whisky_Company_-_Braes_o'_Glenlivet_Batch_1.jpg"
+  },
+  {
+   "id": "seed-glenlivet-nadurra-oloroso",
+   "key": "File:That_Boutique-y_Whisky_Company_-_Braes_o'_Glenlivet_Batch_1.jpg"
+  },
+  {
+   "id": "seed-macallan-rare-cask",
+   "key": "File:CRW_4088_Macallan.jpg"
+  },
+  {
+   "id": "seed-aberlour-casg-annamh",
+   "key": "File:Aberlour_Abunadh_Highland_Single_Malt_Whisky_Cask_Strength_(14596952096).jpg"
+  },
+  {
+   "id": "seed-dalmore-cigar-malt",
+   "key": "File:The_Dalmore_Port_Wood.jpg"
+  },
+  {
+   "id": "seed-glenmorangie-signet",
+   "key": "File:Glenmorangie_Bottle_and_Box.jpg"
+  },
+  {
+   "id": "seed-oban-little-bay",
+   "key": "File:Oban_west_highland_single_malt_scotch_whisky_1992.jpg"
+  },
+  {
+   "id": "seed-tomatin-cu-bocan",
+   "key": "File:Whisky_Tomatin_Can_Stepro.jpg"
+  }
+ ]
 }
