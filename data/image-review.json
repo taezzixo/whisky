@@ -12,22 +12,9 @@
    "hq": true,
    "w": 524,
    "h": 1000,
-   "at": "2026-12-25"
-  },
-  "seed-singleton-dufftown-12": {
-   "file": "data/review-img/singleton-dufftown-12.webp",
-   "kind": "hq",
-   "title": "File:Singleton of Dufftown Tailfire Single Malt Whisky.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Singleton_of_Dufftown_Tailfire_Single_Malt_Whisky.jpg/1280px-Singleton_of_Dufftown_Tailfire_Single_Malt_Whisky.jpg",
-   "product": "https://commons.wikimedia.org/wiki/File:Singleton_of_Dufftown_Tailfire_Single_Malt_Whisky.jpg",
-   "credit": "Iwoelbern, 위키미디어 공용, 배경 제거",
-   "license": "CC0",
-   "cutout": true,
-   "hq": true,
-   "labelCheck": true,
-   "w": 335,
-   "h": 1000,
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "note": "with-box",
+   "checked": "2026-12-26 Claude가 라벨 확인: Knockando Season 12 years — 맞는 제품, 원통 상자가 같이 찍혀 승인하면 품질 낮음"
   },
   "seed-gentleman-jack": {
    "file": "data/review-img/gentleman-jack.webp",
@@ -41,36 +28,8 @@
    "hq": true,
    "w": 528,
    "h": 1000,
-   "at": "2026-12-25"
-  },
-  "seed-singleton-dufftown-15": {
-   "file": "data/review-img/singleton-dufftown-15.webp",
-   "kind": "hq",
-   "title": "File:Singleton of Dufftown Tailfire Single Malt Whisky.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Singleton_of_Dufftown_Tailfire_Single_Malt_Whisky.jpg/1280px-Singleton_of_Dufftown_Tailfire_Single_Malt_Whisky.jpg",
-   "product": "https://commons.wikimedia.org/wiki/File:Singleton_of_Dufftown_Tailfire_Single_Malt_Whisky.jpg",
-   "credit": "Iwoelbern, 위키미디어 공용, 배경 제거",
-   "license": "CC0",
-   "cutout": true,
-   "hq": true,
-   "labelCheck": true,
-   "w": 335,
-   "h": 1000,
-   "at": "2026-12-25"
-  },
-  "seed-black-and-white": {
-   "file": "data/review-img/black-and-white.webp",
-   "kind": "hq",
-   "title": "File:\"Black & White\" scotch whisky \"James Buchanan & Co., Ltd.\" 1908 ad from the United States - The World almanac and encyclopedia (IA worldalmanacency1908newy) (page 1004 crop).jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%22Black_%26_White%22_scotch_whisky_%22James_Buchanan_%26_Co.%2C_Ltd.%22_1908_ad_from_the_United_States_-_The_World_almanac_and_encyclopedia_%28IA_worldalmanacency1908newy%29_%28page_1004_crop%29.jpg",
-   "product": "https://commons.wikimedia.org/wiki/File:%22Black_%26_White%22_scotch_whisky_%22James_Buchanan_%26_Co.,_Ltd.%22_1908_ad_from_the_United_States_-_The_World_almanac_and_encyclopedia_(IA_worldalmanacency1908newy)_(page_1004_crop).jpg",
-   "credit": "작성자 미상, 위키미디어 공용, 배경 제거",
-   "license": "Public domain",
-   "cutout": true,
-   "hq": true,
-   "w": 266,
-   "h": 1000,
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "checked": "2026-12-26 Claude가 라벨 확인: Jack Daniel's Gentleman Jack — 맞는 제품, 병 하나"
   }
  },
  "decided": [
@@ -79,6 +38,27 @@
    "decision": "rejected",
    "title": "File:Glenmorangie Quinta Ruban und Lasanta.jpg",
    "at": "2026-12-25"
+  },
+  {
+   "id": "seed-singleton-dufftown-12",
+   "decision": "rejected",
+   "title": "File:Singleton of Dufftown Tailfire Single Malt Whisky.jpg",
+   "at": "2026-12-25",
+   "why": "라벨이 테일파이어(숙성연수 없는 다른 제품)"
+  },
+  {
+   "id": "seed-singleton-dufftown-15",
+   "decision": "rejected",
+   "title": "File:Singleton of Dufftown Tailfire Single Malt Whisky.jpg",
+   "at": "2026-12-25",
+   "why": "라벨이 테일파이어(숙성연수 없는 다른 제품)"
+  },
+  {
+   "id": "seed-black-and-white",
+   "decision": "rejected",
+   "title": "File:\"Black & White\" scotch whisky \"James Buchanan & Co., Ltd.\" 1908 ad from the United States - The World almanac and encyclopedia (IA worldalmanacency1908newy) (page 1004 crop).jpg",
+   "at": "2026-12-25",
+   "why": "1908년 광고 그림이라 실제 병 사진이 아님"
   }
  ]
 }

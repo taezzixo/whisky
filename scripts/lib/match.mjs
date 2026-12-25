@@ -50,7 +50,7 @@ const NAS_DESCRIPTOR = new Set(['reserve', 'edition', 'selection', 'finish', 'ma
 const INDEPENDENT = /\b(boutique ?y|that boutique|signatory|cadenhead|gordon (and )?mac ?phail|douglas laing|hunter laing|old particular|berry bros|adelphi|single cask nation|sansibar|murray mc ?david|whisky agency|blackadder|duncan taylor|wemyss|svl)\b/;
 
 /** 위스키 병 사진이 아닌 대상 (사람·건물·풍경 등) — 두 수집기 공통 */
-const NOT_WHISKY = /\b(monument|memorial|church|eglise|kirche|cathedral|chapel|statue|sculpture|portrait|player|football|soccer|stadium|match|castle|street|village|town|river|lake|loch ?side|landscape|mountain|map|logo|coat of arms|painting|cartoon|poster|advert|stamp|coin|train|ship|car|aircraft|person|people)\b/;
+const NOT_WHISKY = /\b(monument|memorial|church|eglise|kirche|cathedral|chapel|statue|sculpture|portrait|player|football|soccer|stadium|match|castle|street|village|town|river|lake|loch ?side|landscape|mountain|map|logo|coat of arms|painting|cartoon|poster|advert\w*|ad|almanac|encyclopedia|catalogue|stamp|coin|train|ship|car|aircraft|person|people)\b/;
 
 /** 위스키라는 근거가 되는 말 (제목·분류·설명) */
 const WHISKY_TERMS = /\b(whisk(e)?y|whiskies|scotch|bourbon|single malt|malt|blended|rye whiskey|tennessee|uisge|ウイスキー|ウヰスキー|위스키)\b/i;
