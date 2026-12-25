@@ -1,0 +1,1343 @@
+{
+ "at": "2026-12-25T13:39:20.135Z",
+ "items": [
+  {
+   "id": "seed-aberlour-12",
+   "ok": true,
+   "mode": "plain",
+   "why": "비율 0.957",
+   "note": "glass",
+   "sizes": [
+    {
+     "file": "img/w/aberlour-12-450.webp",
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "img/w/aberlour-12-1000.webp",
+     "w": 1333,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 1,
+    "ratio": 0.957,
+    "fill": 0.667,
+    "coverage": 0.425,
+    "srcH": 2606
+   }
+  },
+  {
+   "id": "seed-ardbeg-10",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/ardbeg-10-450.webp",
+     "w": 134,
+     "h": 450
+    },
+    {
+     "file": "img/w/ardbeg-10-1000.webp",
+     "w": 297,
+     "h": 999
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-ardbeg-corryvreckan",
+   "ok": true,
+   "mode": "plain",
+   "why": "",
+   "note": "barcode",
+   "sizes": [
+    {
+     "file": "img/w/ardbeg-corryvreckan-450.webp",
+     "w": 369,
+     "h": 400
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-ardbeg-wee-beastie",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/ardbeg-wee-beastie-450.webp",
+     "w": 139,
+     "h": 450
+    },
+    {
+     "file": "img/w/ardbeg-wee-beastie-1000.webp",
+     "w": 309,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-auchentoshan-american-oak",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/auchentoshan-american-oak-450.webp",
+     "w": 130,
+     "h": 450
+    },
+    {
+     "file": "img/w/auchentoshan-american-oak-1000.webp",
+     "w": 230,
+     "h": 795
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 1,
+    "ratio": 0.281,
+    "fill": 0.75,
+    "coverage": 0.679,
+    "srcH": 789
+   }
+  },
+  {
+   "id": "seed-ballantines-finest",
+   "ok": true,
+   "mode": "plain",
+   "why": "병이 사진 밖으로 잘림",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/ballantines-finest-450.webp",
+     "w": 151,
+     "h": 400
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 3,
+    "ratio": 0.38,
+    "fill": 0.823,
+    "coverage": 0.817,
+    "srcH": 397
+   }
+  },
+  {
+   "id": "seed-balvenie-12-doublewood",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/balvenie-12-doublewood-450.webp",
+     "w": 156,
+     "h": 450
+    },
+    {
+     "file": "img/w/balvenie-12-doublewood-1000.webp",
+     "w": 347,
+     "h": 999
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-blantons-original",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/blantons-original-450.webp",
+     "w": 236,
+     "h": 450
+    },
+    {
+     "file": "img/w/blantons-original-1000.webp",
+     "w": 303,
+     "h": 577
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 0,
+    "ratio": 0.522,
+    "fill": 0.522,
+    "coverage": 0.268,
+    "srcH": 573
+   }
+  },
+  {
+   "id": "seed-bowmore-12",
+   "ok": true,
+   "mode": "plain",
+   "why": "덩어리 2개",
+   "note": "with-box",
+   "sizes": [
+    {
+     "file": "img/w/bowmore-12-450.webp",
+     "w": 260,
+     "h": 450
+    },
+    {
+     "file": "img/w/bowmore-12-1000.webp",
+     "w": 579,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 2,
+    "edges": 0,
+    "ratio": 0.275,
+    "fill": 0.879,
+    "coverage": 0.392,
+    "srcH": 1855
+   }
+  },
+  {
+   "id": "seed-bruichladdich-classic-laddie",
+   "ok": true,
+   "mode": "plain",
+   "why": "병이 사진 밖으로 잘림",
+   "note": "closeup",
+   "sizes": [
+    {
+     "file": "img/w/bruichladdich-classic-laddie-450.webp",
+     "w": 114,
+     "h": 200
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 4,
+    "ratio": 0.56,
+    "fill": 0.851,
+    "coverage": 0.836,
+    "srcH": 200
+   }
+  },
+  {
+   "id": "seed-buffalo-trace",
+   "ok": true,
+   "mode": "plain",
+   "why": "",
+   "note": "back",
+   "sizes": [
+    {
+     "file": "img/w/buffalo-trace-450.webp",
+     "w": 184,
+     "h": 400
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-bunnahabhain-12",
+   "ok": true,
+   "mode": "plain",
+   "why": "병이 사진 밖으로 잘림",
+   "note": "closeup",
+   "sizes": [
+    {
+     "file": "img/w/bunnahabhain-12-450.webp",
+     "w": 143,
+     "h": 400
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 3,
+    "ratio": 0.461,
+    "fill": 0.848,
+    "coverage": 0.657,
+    "srcH": 310
+   }
+  },
+  {
+   "id": "seed-bushmills-original",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "hand",
+   "sizes": [
+    {
+     "file": "img/w/bushmills-original-450.webp",
+     "w": 103,
+     "h": 315
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 1,
+    "ratio": 0.31,
+    "fill": 0.752,
+    "coverage": 0.309,
+    "srcH": 313
+   }
+  },
+  {
+   "id": "seed-caol-ila-12",
+   "ok": true,
+   "mode": "plain",
+   "why": "병이 사진 밖으로 잘림",
+   "note": "closeup",
+   "sizes": [
+    {
+     "file": "img/w/caol-ila-12-450.webp",
+     "w": 195,
+     "h": 400
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 4,
+    "ratio": 0.487,
+    "fill": 0.827,
+    "coverage": 0.827,
+    "srcH": 400
+   }
+  },
+  {
+   "id": "seed-chivas-regal-12",
+   "ok": true,
+   "mode": "plain",
+   "why": "병이 사진 밖으로 잘림",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/chivas-regal-12-450.webp",
+     "w": 132,
+     "h": 400
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 3,
+    "ratio": 0.324,
+    "fill": 0.757,
+    "coverage": 0.724,
+    "srcH": 395
+   }
+  },
+  {
+   "id": "seed-clynelish-14",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/clynelish-14-450.webp",
+     "w": 108,
+     "h": 450
+    },
+    {
+     "file": "img/w/clynelish-14-1000.webp",
+     "w": 241,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-craigellachie-13",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "with-box",
+   "sizes": [
+    {
+     "file": "img/w/craigellachie-13-450.webp",
+     "w": 160,
+     "h": 450
+    },
+    {
+     "file": "img/w/craigellachie-13-1000.webp",
+     "w": 356,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 1,
+    "ratio": 0.35,
+    "fill": 0.718,
+    "coverage": 0.578,
+    "srcH": 1204
+   }
+  },
+  {
+   "id": "seed-dalmore-port-wood",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/dalmore-port-wood-450.webp",
+     "w": 174,
+     "h": 450
+    },
+    {
+     "file": "img/w/dalmore-port-wood-1000.webp",
+     "w": 387,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 1,
+    "ratio": 0.384,
+    "fill": 0.646,
+    "coverage": 0.525,
+    "srcH": 1260
+   }
+  },
+  {
+   "id": "seed-dalwhinnie-15",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/dalwhinnie-15-450.webp",
+     "w": 193,
+     "h": 450
+    },
+    {
+     "file": "img/w/dalwhinnie-15-1000.webp",
+     "w": 428,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-dewars-white-label",
+   "ok": true,
+   "mode": "plain",
+   "why": "덩어리 2개, 비율 1.25",
+   "note": "closeup",
+   "sizes": [
+    {
+     "file": "img/w/dewars-white-label-450.webp",
+     "w": 400,
+     "h": 225
+    }
+   ],
+   "metrics": {
+    "objects": 2,
+    "edges": 0,
+    "ratio": 1.25,
+    "fill": 0.836,
+    "coverage": 0.228,
+    "srcH": 140
+   }
+  },
+  {
+   "id": "seed-edradour-10",
+   "ok": true,
+   "mode": "plain",
+   "why": "덩어리 2개",
+   "note": "with-box",
+   "sizes": [
+    {
+     "file": "img/w/edradour-10-450.webp",
+     "w": 300,
+     "h": 450
+    },
+    {
+     "file": "img/w/edradour-10-1000.webp",
+     "w": 667,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 2,
+    "edges": 0,
+    "ratio": 0.42,
+    "fill": 0.943,
+    "coverage": 0.222,
+    "srcH": 3172
+   }
+  },
+  {
+   "id": "seed-famous-grouse",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/famous-grouse-450.webp",
+     "w": 86,
+     "h": 341
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 0,
+    "ratio": 0.238,
+    "fill": 0.804,
+    "coverage": 0.641,
+    "srcH": 340
+   }
+  },
+  {
+   "id": "seed-glen-scotia-victoriana",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "glass",
+   "sizes": [
+    {
+     "file": "img/w/glen-scotia-victoriana-450.webp",
+     "w": 155,
+     "h": 450
+    },
+    {
+     "file": "img/w/glen-scotia-victoriana-1000.webp",
+     "w": 345,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-glenfarclas-105",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "mini",
+   "sizes": [
+    {
+     "file": "img/w/glenfarclas-105-450.webp",
+     "w": 137,
+     "h": 450
+    },
+    {
+     "file": "img/w/glenfarclas-105-1000.webp",
+     "w": 305,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 0,
+    "ratio": 0.303,
+    "fill": 0.814,
+    "coverage": 0.47,
+    "srcH": 2646
+   }
+  },
+  {
+   "id": "seed-glenfarclas-15",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/glenfarclas-15-450.webp",
+     "w": 140,
+     "h": 450
+    },
+    {
+     "file": "img/w/glenfarclas-15-1000.webp",
+     "w": 312,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-glenfiddich-12",
+   "ok": true,
+   "mode": "plain",
+   "why": "",
+   "note": "box",
+   "sizes": [
+    {
+     "file": "img/w/glenfiddich-12-450.webp",
+     "w": 242,
+     "h": 400
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-glenfiddich-21-gran-reserva",
+   "ok": true,
+   "mode": "plain",
+   "why": "",
+   "note": "box",
+   "sizes": [
+    {
+     "file": "img/w/glenfiddich-21-gran-reserva-450.webp",
+     "w": 300,
+     "h": 400
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-glenlivet-12",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/glenlivet-12-450.webp",
+     "w": 123,
+     "h": 450
+    },
+    {
+     "file": "img/w/glenlivet-12-1000.webp",
+     "w": 274,
+     "h": 999
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-glenlivet-15",
+   "ok": true,
+   "mode": "plain",
+   "why": "병이 사진 밖으로 잘림",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/glenlivet-15-450.webp",
+     "w": 122,
+     "h": 450
+    },
+    {
+     "file": "img/w/glenlivet-15-1000.webp",
+     "w": 271,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 3,
+    "ratio": 0.299,
+    "fill": 0.774,
+    "coverage": 0.701,
+    "srcH": 1648
+   }
+  },
+  {
+   "id": "seed-hibiki-harmony",
+   "ok": true,
+   "mode": "plain",
+   "why": "",
+   "note": "barcode",
+   "sizes": [
+    {
+     "file": "img/w/hibiki-harmony-450.webp",
+     "w": 400,
+     "h": 340
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-highland-park-12",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/highland-park-12-450.webp",
+     "w": 152,
+     "h": 450
+    },
+    {
+     "file": "img/w/highland-park-12-1000.webp",
+     "w": 338,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 1,
+    "ratio": 0.334,
+    "fill": 0.745,
+    "coverage": 0.647,
+    "srcH": 1696
+   }
+  },
+  {
+   "id": "seed-jack-daniels-old-no7",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "closeup",
+   "sizes": [
+    {
+     "file": "img/w/jack-daniels-old-no7-450.webp",
+     "w": 270,
+     "h": 450
+    },
+    {
+     "file": "img/w/jack-daniels-old-no7-1000.webp",
+     "w": 599,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 1,
+    "ratio": 0.597,
+    "fill": 0.917,
+    "coverage": 0.662,
+    "srcH": 1920
+   }
+  },
+  {
+   "id": "seed-jameson",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/jameson-450.webp",
+     "w": 106,
+     "h": 450
+    },
+    {
+     "file": "img/w/jameson-1000.webp",
+     "w": 236,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-johnnie-walker-black-12",
+   "ok": true,
+   "mode": "plain",
+   "why": "",
+   "note": "box",
+   "sizes": [
+    {
+     "file": "img/w/johnnie-walker-black-12-450.webp",
+     "w": 133,
+     "h": 400
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-johnnie-walker-double-black",
+   "ok": true,
+   "mode": "plain",
+   "why": "병이 사진 밖으로 잘림",
+   "note": "multi",
+   "sizes": [
+    {
+     "file": "img/w/johnnie-walker-double-black-450.webp",
+     "w": 206,
+     "h": 400
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 2,
+    "ratio": 0.468,
+    "fill": 0.827,
+    "coverage": 0.426,
+    "srcH": 301
+   }
+  },
+  {
+   "id": "seed-johnnie-walker-red",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/johnnie-walker-red-450.webp",
+     "w": 125,
+     "h": 450
+    },
+    {
+     "file": "img/w/johnnie-walker-red-1000.webp",
+     "w": 277,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-kilchoman-loch-gorm",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/kilchoman-loch-gorm-450.webp",
+     "w": 182,
+     "h": 450
+    },
+    {
+     "file": "img/w/kilchoman-loch-gorm-1000.webp",
+     "w": 403,
+     "h": 999
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-kilchoman-machir-bay",
+   "ok": true,
+   "mode": "plain",
+   "why": "병이 사진 밖으로 잘림",
+   "note": "closeup",
+   "sizes": [
+    {
+     "file": "img/w/kilchoman-machir-bay-450.webp",
+     "w": 161,
+     "h": 400
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 4,
+    "ratio": 0.403,
+    "fill": 0.805,
+    "coverage": 0.805,
+    "srcH": 400
+   }
+  },
+  {
+   "id": "seed-lagavulin-16",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/lagavulin-16-450.webp",
+     "w": 123,
+     "h": 450
+    },
+    {
+     "file": "img/w/lagavulin-16-1000.webp",
+     "w": 273,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-laphroaig-10",
+   "ok": true,
+   "mode": "plain",
+   "why": "",
+   "note": "box",
+   "sizes": [
+    {
+     "file": "img/w/laphroaig-10-450.webp",
+     "w": 121,
+     "h": 400
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-laphroaig-quarter-cask",
+   "ok": true,
+   "mode": "plain",
+   "why": "병이 사진 밖으로 잘림",
+   "note": "closeup",
+   "sizes": [
+    {
+     "file": "img/w/laphroaig-quarter-cask-450.webp",
+     "w": 176,
+     "h": 400
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 2,
+    "ratio": 0.535,
+    "fill": 0.957,
+    "coverage": 0.787,
+    "srcH": 329
+   }
+  },
+  {
+   "id": "seed-monkey-shoulder",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/monkey-shoulder-450.webp",
+     "w": 180,
+     "h": 450
+    },
+    {
+     "file": "img/w/monkey-shoulder-1000.webp",
+     "w": 400,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-nikka-coffey-grain",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/nikka-coffey-grain-450.webp",
+     "w": 144,
+     "h": 450
+    },
+    {
+     "file": "img/w/nikka-coffey-grain-1000.webp",
+     "w": 319,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-nikka-coffey-malt",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/nikka-coffey-malt-450.webp",
+     "w": 144,
+     "h": 450
+    },
+    {
+     "file": "img/w/nikka-coffey-malt-1000.webp",
+     "w": 319,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-nikka-from-the-barrel",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "closeup",
+   "sizes": [
+    {
+     "file": "img/w/nikka-from-the-barrel-450.webp",
+     "w": 235,
+     "h": 367
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 0,
+    "ratio": 0.638,
+    "fill": 0.722,
+    "coverage": 0.494,
+    "srcH": 359
+   }
+  },
+  {
+   "id": "seed-nikka-super",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/nikka-super-450.webp",
+     "w": 264,
+     "h": 450
+    },
+    {
+     "file": "img/w/nikka-super-1000.webp",
+     "w": 587,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-oban-14",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/oban-14-450.webp",
+     "w": 129,
+     "h": 450
+    },
+    {
+     "file": "img/w/oban-14-1000.webp",
+     "w": 287,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 1,
+    "ratio": 0.283,
+    "fill": 0.718,
+    "coverage": 0.463,
+    "srcH": 1792
+   }
+  },
+  {
+   "id": "seed-old-pulteney-12",
+   "ok": true,
+   "mode": "plain",
+   "why": "덩어리 2개",
+   "note": "with-box",
+   "sizes": [
+    {
+     "file": "img/w/old-pulteney-12-450.webp",
+     "w": 300,
+     "h": 450
+    },
+    {
+     "file": "img/w/old-pulteney-12-1000.webp",
+     "w": 667,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 2,
+    "edges": 0,
+    "ratio": 0.33,
+    "fill": 0.696,
+    "coverage": 0.19,
+    "srcH": 4370
+   }
+  },
+  {
+   "id": "seed-royal-lochnagar-12",
+   "ok": true,
+   "mode": "plain",
+   "why": "덩어리 2개",
+   "note": "with-box",
+   "sizes": [
+    {
+     "file": "img/w/royal-lochnagar-12-450.webp",
+     "w": 253,
+     "h": 450
+    },
+    {
+     "file": "img/w/royal-lochnagar-12-1000.webp",
+     "w": 562,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 2,
+    "edges": 0,
+    "ratio": 0.313,
+    "fill": 0.95,
+    "coverage": 0.398,
+    "srcH": 3998
+   }
+  },
+  {
+   "id": "seed-scapa-skiren",
+   "ok": true,
+   "mode": "plain",
+   "why": "",
+   "note": "box",
+   "sizes": [
+    {
+     "file": "img/w/scapa-skiren-450.webp",
+     "w": 133,
+     "h": 400
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-springbank-15",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/springbank-15-450.webp",
+     "w": 145,
+     "h": 450
+    },
+    {
+     "file": "img/w/springbank-15-1000.webp",
+     "w": 323,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 0,
+    "ratio": 0.319,
+    "fill": 0.727,
+    "coverage": 0.446,
+    "srcH": 1014
+   }
+  },
+  {
+   "id": "seed-starward-nova",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/starward-nova-450.webp",
+     "w": 138,
+     "h": 450
+    },
+    {
+     "file": "img/w/starward-nova-1000.webp",
+     "w": 307,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 0,
+    "ratio": 0.305,
+    "fill": 0.706,
+    "coverage": 0.163,
+    "srcH": 2564
+   }
+  },
+  {
+   "id": "seed-suntory-kakubin",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/suntory-kakubin-450.webp",
+     "w": 158,
+     "h": 450
+    },
+    {
+     "file": "img/w/suntory-kakubin-1000.webp",
+     "w": 351,
+     "h": 999
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-suntory-royal",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/suntory-royal-450.webp",
+     "w": 260,
+     "h": 450
+    },
+    {
+     "file": "img/w/suntory-royal-1000.webp",
+     "w": 578,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-talisker-10",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/talisker-10-450.webp",
+     "w": 121,
+     "h": 450
+    },
+    {
+     "file": "img/w/talisker-10-1000.webp",
+     "w": 270,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 0,
+    "ratio": 0.267,
+    "fill": 0.752,
+    "coverage": 0.662,
+    "srcH": 1722
+   }
+  },
+  {
+   "id": "seed-talisker-skye",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "closeup",
+   "sizes": [
+    {
+     "file": "img/w/talisker-skye-450.webp",
+     "w": 199,
+     "h": 363
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 0,
+    "ratio": 0.541,
+    "fill": 0.643,
+    "coverage": 0.53,
+    "srcH": 357
+   }
+  },
+  {
+   "id": "seed-talisker-storm",
+   "ok": true,
+   "mode": "plain",
+   "why": "병이 사진 밖으로 잘림",
+   "note": "closeup",
+   "sizes": [
+    {
+     "file": "img/w/talisker-storm-450.webp",
+     "w": 300,
+     "h": 400
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 2,
+    "ratio": 0.57,
+    "fill": 0.944,
+    "coverage": 0.718,
+    "srcH": 400
+   }
+  },
+  {
+   "id": "seed-teeling-small-batch",
+   "ok": true,
+   "mode": "plain",
+   "why": "병이 사진 밖으로 잘림",
+   "note": "closeup",
+   "sizes": [
+    {
+     "file": "img/w/teeling-small-batch-450.webp",
+     "w": 300,
+     "h": 400
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 2,
+    "ratio": 0.53,
+    "fill": 0.915,
+    "coverage": 0.647,
+    "srcH": 400
+   }
+  },
+  {
+   "id": "seed-wild-turkey-101",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/wild-turkey-101-450.webp",
+     "w": 125,
+     "h": 386
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 1,
+    "ratio": 0.312,
+    "fill": 0.686,
+    "coverage": 0.513,
+    "srcH": 382
+   }
+  },
+  {
+   "id": "seed-william-lawsons",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "box",
+   "sizes": [
+    {
+     "file": "img/w/william-lawsons-450.webp",
+     "w": 124,
+     "h": 450
+    },
+    {
+     "file": "img/w/william-lawsons-1000.webp",
+     "w": 276,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-yamazaki-12",
+   "ok": true,
+   "mode": "cutout",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/yamazaki-12-450.webp",
+     "w": 147,
+     "h": 450
+    },
+    {
+     "file": "img/w/yamazaki-12-1000.webp",
+     "w": 327,
+     "h": 1000
+    }
+   ],
+   "metrics": {
+    "objects": 1,
+    "edges": 0,
+    "ratio": 0.325,
+    "fill": 0.793,
+    "coverage": 0.566,
+    "srcH": 2094
+   }
+  }
+ ]
+}
