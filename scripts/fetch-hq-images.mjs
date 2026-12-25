@@ -59,6 +59,50 @@ async function search(q) {
   return Object.values(r?.query?.pages ?? {});
 }
 
+// 분류(카테고리)로 찾기 — 위키미디어 검색(CirrusSearch)이 GitHub Actions에서 "too busy"로 계속 막힐 때 쓰는 길(2026-12-25).
+// 분류 목록은 검색 서버를 쓰지 않는다. 브랜드 분류와 그 아래 브랜드 이름이 든 하위 분류 1단계의 파일만 본다.
+const II = 'prop=imageinfo&iiprop=url|size|mime|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription|ObjectName|Categories';
+const brandPool = new Map();
+async function members(cat, type) {
+  const out = [];
+  let cont = '';
+  for (let page = 0; page < 5; page++) {
+    const api = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=${encodeURIComponent(`Category:${cat}`)}&gcmtype=${type}&gcmlimit=100${type === 'file' ? `&${II}` : ''}${cont}`;
+    const r = await getMediaWiki(api, { headers: { 'User-Agent': UA } });
+    await sleep(1000);
+    out.push(...Object.values(r?.query?.pages ?? {}));
+    if (!r?.continue?.gcmcontinue) break;
+    cont = `&gcmcontinue=${encodeURIComponent(r.continue.gcmcontinue)}`;
+  }
+  return out;
+}
+function categoryNames(w) {
+  const b = (w.brand ?? w.name).replace(/^The /, '').trim();
+  const d = (w.distillery ?? '').replace(/^The /, '').trim();
+  const names = [b, `${b} (whisky)`, `${b} (whiskey)`, `${b} whisky`, `${b} whiskey`, `${b} bottles`, `The ${b}`];
+  if (d && d !== b) names.push(d, `${d} distillery`, `${d} Distillery`, `${d} (whisky)`);
+  else names.push(`${b} distillery`, `${b} Distillery`);
+  return [...new Set(names)];
+}
+async function categoryPages(w) {
+  const key = categoryNames(w).join('|');
+  if (brandPool.has(key)) return brandPool.get(key);
+  const seen = new Map();
+  const brandWord = (w.brand ?? w.name).replace(/^The /, '').toLowerCase();
+  const subs = new Set();
+  for (const cat of categoryNames(w)) {
+    for (const p of await members(cat, 'file')) seen.set(p.title, p);
+    for (const sc of await members(cat, 'subcat')) {
+      const t = sc.title.replace(/^Category:/, '');
+      if (t.toLowerCase().includes(brandWord) && !/distiller(y|ies) (buildings|interior)|warehouse|people|events?\b/i.test(t)) subs.add(t);
+    }
+  }
+  for (const t of [...subs].slice(0, 15)) for (const p of await members(t, 'file')) seen.set(p.title, p);
+  const pages = [...seen.values()];
+  brandPool.set(key, pages);
+  return pages;
+}
+
 async function main() {
   const seed = (await readJson('data/flavor-seed.json', { whiskies: [] })).whiskies;
   const db = await readJson('data/images.json', { images: {}, misses: {} });
@@ -94,8 +138,9 @@ async function main() {
       const cands = [];
       const reasons = {};
       let hits = 0;
-      for (const q of hqQueries(w)) {
-        const pages = await search(q);
+      const useCategory = process.env.HQ_SOURCE === 'category';
+      for (const q of useCategory ? ['분류'] : hqQueries(w)) {
+        const pages = useCategory ? await categoryPages(w) : await search(q);
         hits += pages.length;
         for (const [k, v] of Object.entries(hqRejectReasons(w, pages, rejectKeysFor(db, w.id), index))) reasons[k] = (reasons[k] ?? 0) + v;
         for (const c of hqCandidates(w, pages, rejectKeysFor(db, w.id), 3, index)) {

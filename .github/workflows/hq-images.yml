@@ -23,6 +23,9 @@ on:
       since:
         description: 'target=missing 때 이 날짜(YYYY-MM-DD) 이후 이미 못 찾은 것은 건너뜀(나눠 돌릴 때)'
         default: ''
+      source:
+        description: 'category = 위키미디어 검색 대신 브랜드 분류에서 찾기(검색이 바쁠 때)'
+        default: ''
       minutes:
         description: '시간 예산(분, 최대 330)'
         default: '30'
@@ -45,6 +48,7 @@ jobs:
       HQ_MINUTES: ${{ inputs.minutes || '30' }}
       HQ_TARGET: ${{ inputs.target || '' }}
       HQ_SINCE: ${{ inputs.since || '' }}
+      HQ_SOURCE: ${{ inputs.source || '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
