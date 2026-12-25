@@ -77,7 +77,7 @@ async function main() {
   const queue = only.length
     ? only.map((id) => seed.find((w) => w.id === id)).filter(Boolean)
     : target === 'missing'
-      ? missingTargets(seed, db, review)
+      ? missingTargets(seed, db, review, process.env.HQ_SINCE ?? '')
       : hqQueue(seed, db, Date.now(), review.pending ?? {}).slice(0, MAX_WHISKIES);
   console.log(`[hq] 이번 대상 ${queue.length}종${target ? ` (${target})` : ''}, 목표 ${DAILY}종, 시간 예산 ${process.env.HQ_MINUTES ?? 30}분`);
   let looked = 0;

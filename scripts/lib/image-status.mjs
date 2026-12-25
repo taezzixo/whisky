@@ -61,11 +61,14 @@ export function saleRank(w) {
 /**
  * 사진을 새로 찾을 대상(2026-12-25 사용자 요청 「사진 없음 제품 사진상태 업데이트」):
  * 사진 없음·다른 제품이라 내림 중 검수 대기에 없는 것, 판매처 순위(국내·면세 먼저) → 시드 순서.
+ * since(YYYY-MM-DD)를 주면 그날 이후 이미 못 찾은 것은 빼서, 여러 번 나눠 돌려도 이어서 찾는다.
  */
-export function missingTargets(seed, db, review = {}) {
+export function missingTargets(seed, db, review = {}, since = '') {
+  const misses = db.hq?.misses ?? {};
   return seed
     .map((w, i) => ({ w, i, r: saleRank(w), st: imageStatus(w, db).key }))
     .filter((x) => (x.st === 'none' || x.st === 'removed') && !review.pending?.[x.w.id])
+    .filter((x) => !since || !(misses[x.w.id] >= since)) // 이번 묶음 작업에서 이미 살펴본 것(since 이후 못 찾음)은 건너뜀
     .sort((a, b) => a.r - b.r || a.i - b.i)
     .map((x) => x.w);
 }

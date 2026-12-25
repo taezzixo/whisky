@@ -47,3 +47,10 @@ test('사진 찾을 대상: 사진 없음·내림만, 국내·면세 먼저, 검
   const review = { pending: { 'seed-p': { title: 'File:P.jpg' } } };
   assert.deepEqual(missingTargets(seed, db, review).map((w) => w.id), ['seed-r', 'seed-none', 'seed-c']);
 });
+
+test('사진 찾을 대상: since 이후 이미 못 찾은 것은 건너뜀', () => {
+  const seed = [{ id: 'seed-none', price: 5 }, { id: 'seed-c' }];
+  const db2 = { ...db, hq: { misses: { 'seed-none': '2026-12-25', 'seed-c': '2026-12-01' } } };
+  assert.deepEqual(missingTargets(seed, db2, {}, '2026-12-25').map((w) => w.id), ['seed-c']);
+  assert.deepEqual(missingTargets(seed, db2, {}).map((w) => w.id), ['seed-none', 'seed-c']);
+});
