@@ -8,7 +8,7 @@
 // 승인은 scripts/review-images.mjs. 못 찾은 기록은 data/images.json 의 misses(30일 뒤 다시 찾는다).
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { getBuffer, getJson, UA } from './sources/http.mjs';
+import { getBuffer, getJson, getMediaWiki, UA } from './sources/http.mjs';
 import { frontImageUrl, IMAGE_CREDIT, IMAGE_LICENSE, isRejected, offEvidence, pickCommons, stripHtml } from './lib/images.mjs';
 import { buildMatchIndex, matchImage } from './lib/match.mjs';
 import { addPending, emptyReview, REVIEW_DIR, reviewFile } from './lib/review.mjs';
@@ -62,7 +62,7 @@ async function main() {
     const q = `${brand} ${w.age ? `${w.age}` : ''} ${/bourbon|rye|tennessee/.test(w.type) ? 'whiskey' : 'whisky'} bottle`.replace(/\s+/g, ' ');
     const api = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch=${encodeURIComponent(q)}&prop=imageinfo&iiprop=url|extmetadata|size|mime&iiurlwidth=400&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription|ObjectName|Categories`;
     // 위키미디어는 짧은 시간에 몰아서 부르면 429를 준다 → 3초 간격, 429면 20·40초 기다렸다 다시
-    const r = await getJson(api, { tries: 3, baseDelayMs: 20000, headers: { 'User-Agent': UA } });
+    const r = await getMediaWiki(api, { headers: { 'User-Agent': UA } }); // 바쁨 오류는 실패로(빈 결과로 읽지 않음)
     await sleep(3000);
     const hit = pickCommons(w, Object.values(r?.query?.pages ?? {}), index, db);
     return hit ? saveCommons(w, hit) : false;

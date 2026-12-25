@@ -18,7 +18,7 @@ import { spawn } from 'node:child_process';
 import { createInterface } from 'node:readline';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { getBuffer, getJson, UA } from './sources/http.mjs';
+import { getBuffer, getMediaWiki, UA } from './sources/http.mjs';
 import { rejectKeysFor, stripHtml } from './lib/images.mjs';
 import { hqCandidates, hqDownloadUrl, hqQuality, hqQueries, hqQueue, hqRejectReasons } from './lib/hq.mjs';
 import { buildMatchIndex } from './lib/match.mjs';
@@ -54,7 +54,7 @@ async function search(q) {
     'https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20' +
     `&gsrsearch=${encodeURIComponent(q)}&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription|ObjectName|Categories`;
   // 위키미디어는 몰아서 부르면 429 → 3초 간격, 429면 20·40초 기다렸다 다시
-  const r = await getJson(api, { tries: 3, baseDelayMs: 20000, headers: { 'User-Agent': UA } });
+  const r = await getMediaWiki(api, { headers: { 'User-Agent': UA } }); // 바쁨 오류는 실패로(빈 결과로 읽지 않음)
   await sleep(3000);
   return Object.values(r?.query?.pages ?? {});
 }

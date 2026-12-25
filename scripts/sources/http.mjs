@@ -20,3 +20,15 @@ async function request(url, { headers = {}, tries = 3, timeoutMs = 60000, baseDe
 
 export const getJson = (url, opts) => request(url, opts, (res) => res.json());
 export const getBuffer = (url, opts) => request(url, { ...opts, headers: { Accept: '*/*', ...opts?.headers } }, async (res) => Buffer.from(await res.arrayBuffer()));
+
+/**
+ * 위키미디어(MediaWiki) API: 바쁠 때 HTTP 200에 {"error":{"code":"cirrussearch-too-busy-error"}}를 돌려준다.
+ * 이걸 빈 결과로 읽으면 '사진 없음'으로 잘못 기록되므로 실패로 보고 기다렸다 다시 부른다(끝내 실패하면 예외).
+ * 2026-12-25 발견: 이 응답 때문에 실제로 찾지 못한 위스키가 '못 찾음'으로 기록되고 있었다.
+ */
+export const getMediaWiki = (url, opts) =>
+  request(url, { tries: 4, baseDelayMs: 20000, ...opts }, async (res) => {
+    const j = await res.json();
+    if (j?.error) throw new Error(`위키미디어 ${j.error.code ?? 'error'}`);
+    return j;
+  });
