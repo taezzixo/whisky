@@ -90,7 +90,11 @@ async function categoryPages(w) {
   const seen = new Map();
   const brandWord = (w.brand ?? w.name).replace(/^The /, '').toLowerCase();
   const subs = new Set();
-  for (const cat of categoryNames(w)) {
+  // 있는 분류만 고른다(한 번에 최대 50개 이름 확인)
+  const info = await getMediaWiki(`https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=categoryinfo&titles=${encodeURIComponent(categoryNames(w).map((c) => `Category:${c}`).join('|'))}`, { headers: { 'User-Agent': UA } });
+  await sleep(1000);
+  const existing = Object.values(info?.query?.pages ?? {}).filter((p) => p.categoryinfo && (p.categoryinfo.files || p.categoryinfo.subcats)).map((p) => p.title.replace(/^Category:/, ''));
+  for (const cat of existing) {
     for (const p of await members(cat, 'file')) seen.set(p.title, p);
     for (const sc of await members(cat, 'subcat')) {
       const t = sc.title.replace(/^Category:/, '');

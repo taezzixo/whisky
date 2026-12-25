@@ -106,3 +106,12 @@ test('제목에 연수가 없어도 제품 고유 낱말이 모두 있으면 라
   assert.equal(hqTitleOk(lag, 'File:Lagavulin bottle.jpg', index), false); // 고유 낱말 없는 병은 연수가 꼭 있어야
   assert.equal(hqNeedsLabelCheck(lag, 'File:Lagavulin 16 years old.jpg', index), false);
 });
+
+test('라벨 확인 후보: 같은 브랜드 다른 병 이름이 함께 있으면(두 병 사진) 탈락', async () => {
+  const { buildMatchIndex } = await import('./match.mjs');
+  const las = { id: 'seed-glenmorangie-lasanta', name: 'Glenmorangie Lasanta', brand: 'Glenmorangie', age: 12 };
+  const qr = { id: 'seed-glenmorangie-quinta-ruban', name: 'Glenmorangie Quinta Ruban', brand: 'Glenmorangie', age: 14 };
+  const index = buildMatchIndex([las, qr]);
+  assert.equal(hqTitleOk(las, 'File:Glenmorangie Quinta Ruban und Lasanta.jpg', index), false);
+  assert.equal(hqTitleOk(las, 'File:Glenmorangie Lasanta bottle.jpg', index), true);
+});

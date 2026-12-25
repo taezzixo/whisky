@@ -170,7 +170,14 @@ export function matchImage(w, ev, index, opts = {}) {
     if (other.length && other.every((t) => hasToken(words, compact, t))) return no(`다른 제품명(${s.name})`);
   }
 
-  if (labelCheck) return { ok: true, why: '라벨로 숙성연수 확인 필요', labelCheck: true };
+  if (labelCheck) {
+    // 라벨 확인 후보는 더 엄격하게: 같은 브랜드 다른 병의 제품 낱말이 하나라도 제목에 있으면(두 병이 함께 찍힌 사진 등) 탈락
+    for (const s of siblingsOf(w, index)) {
+      const other = productTokens(s).filter((t) => !mine.has(t) && !/^\d+$/.test(t));
+      if (other.length && other.every((t) => hasToken(words, compact, t))) return no(`다른 제품명(${s.name})`);
+    }
+    return { ok: true, why: '라벨로 숙성연수 확인 필요', labelCheck: true };
+  }
 
   // 제품 고유 낱말
   const req = requiredTokens(w, index);
