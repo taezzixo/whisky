@@ -2840,5 +2840,122 @@
   "mini": "미니어처 병",
   "hand": "손에 든 병",
   "shelf": "진열대·주변 물건이 함께 나옴"
+ },
+ "removed": {
+  "seed-aberlour-casg-annamh": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Aberlour_Abunadh_Highland_Single_Malt_Whisky_Cask_Strength_(14596952096).jpg"
+  },
+  "seed-ardbeg-an-oa": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Ardbeg._The_Ultimate_Islay_Single_Malt_Scotch_Whisky._Ten_Years_Old.jpg"
+  },
+  "seed-balvenie-12-american-oak": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Balvenie_Whisky_Doublewood_12_years_old.jpg"
+  },
+  "seed-balvenie-12-single-barrel": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Balvenie_Whisky_Doublewood_12_years_old.jpg"
+  },
+  "seed-buchanans-18": {
+   "at": "2026-12-25",
+   "reason": "위스키가 아닌 사진",
+   "title": "File:Tajon_Buchanan_Canada_v_Qatar_18_June_2026-109.jpg"
+  },
+  "seed-bulleit-rye": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Bulleit_Bourbon_Frontier_Whiskey.jpg"
+  },
+  "seed-dalmore-cigar-malt": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:The_Dalmore_Port_Wood.jpg"
+  },
+  "seed-four-roses-small-batch": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Four_Roses_Bourbon.jpg"
+  },
+  "seed-glen-scotia-double-cask": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Glen_Scotia_Victoriana_Single_Malt_.jpg"
+  },
+  "seed-glenlivet-founders-reserve": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:That_Boutique-y_Whisky_Company_-_Braes_o'_Glenlivet_Batch_1.jpg"
+  },
+  "seed-glenlivet-nadurra-oloroso": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:That_Boutique-y_Whisky_Company_-_Braes_o'_Glenlivet_Batch_1.jpg"
+  },
+  "seed-glenmorangie-signet": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Glenmorangie_Bottle_and_Box.jpg"
+  },
+  "seed-johnnie-walker-blue": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Johnnie_Walker_-_White_Walker.jpg"
+  },
+  "seed-johnnie-walker-gold": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Johnnie_Walker_-_White_Walker.jpg"
+  },
+  "seed-jura-12": {
+   "at": "2026-12-25",
+   "reason": "위스키가 아닌 사진",
+   "title": "File:Monument_morts_Poligny_Jura_12.jpg"
+  },
+  "seed-jura-18": {
+   "at": "2026-12-25",
+   "reason": "위스키가 아닌 사진",
+   "title": "File:Intérieur_de_l'église_Sainte-Madeleine_de_Frontenay_(Jura)_18.jpg"
+  },
+  "seed-macallan-rare-cask": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:CRW_4088_Macallan.jpg"
+  },
+  "seed-makers-mark": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Maker's_Mark_Bourbon_Whisky.jpg"
+  },
+  "seed-nikka-yoichi": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Nikka_coffey_grain_whisky_2015.jpg"
+  },
+  "seed-oban-little-bay": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Oban_west_highland_single_malt_scotch_whisky_1992.jpg"
+  },
+  "seed-stagg": {
+   "at": "2026-12-25",
+   "reason": "위스키가 아닌 사진",
+   "title": "File:Amos_Alonzo_Stagg_1944.jpg"
+  },
+  "seed-the-chita": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Suntory_whisky_white_2014.jpg"
+  },
+  "seed-tomatin-cu-bocan": {
+   "at": "2026-12-25",
+   "reason": "다른 제품 사진",
+   "title": "File:Whisky_Tomatin_Can_Stepro.jpg"
+  }
  }
 }

@@ -20,7 +20,9 @@
 - 맛 수치·가격 화면에는 "추정치·참고용"과 출처를 항상 둡니다. 판매·구매 연결 기능은 만들지 않습니다(주류 통신판매 규제).
 - 디자인 규칙은 `docs/DESIGN_SYSTEM.md`(Figma 연동 포함)를 따릅니다. **v2(2026-11-14 사용자 요청, 레퍼런스 캡처 톤):** 차가운 종이색 바탕(페이퍼), 남색 잉크, 강조는 코발트(`--accent*`) 하나, 제목 Cormorant Garamond + Noto Serif KR, 본문 Inter + IBM Plex Sans KR, 라벨·숫자 IBM Plex Mono(자간 0.02em 이하). 경계는 헤어라인, 섹션 사이 넓은 여백, 다크는 미드나이트. 마신 위스키는 코발트 1px 테두리 + 옅은 띠 + 푸른 빛(`--glow-tried`). 따뜻한 색은 위스키 액체 색과 차트 앰버뿐(금·와인색 금지). 토큰은 `styles.css` 맨 위 `:root`(+미드나이트 두 블록)에만 둡니다. 기준 아티팩트: claude.ai 디자인 시스템 「위스키 도감」. 대문자 라벨, 넓은 자간 라벨, "A · B · C" 메타 문자열, 이모지 아이콘, 모든 블록 카드화는 쓰지 않습니다.
 - 차트 색은 `--series-1`(앰버), `--series-2`(스틸 블루)만 씁니다(dataviz 검증 통과: 페이퍼 #B86A12/#1F6FA8, 미드나이트 #BD7F22/#4A92D4). 버튼 강조색(`--accent`)과 섞지 않습니다.
-- 위스키 그림: 출처는 상업적 이용이 가능한 **자유 라이선스**(CC0, PD, CC BY, CC BY-SA — Open Food Facts·위키미디어 공용), 사용 허락을 받은 사진, 직접 찍은 사진만 씁니다. 쇼핑몰·리뷰 사이트·허락 없는 공식 홈페이지 사진은 쓰지 않습니다. 사진마다 작성자·라이선스·원본 주소를 `data/images.json`에 남기고 화면에 표시합니다. 라벨의 제품명·숙성연수가 도감과 맞는지 사진을 직접 보고 확인하고, 확실하지 않으면 붙이지 않습니다. 2026-11-14 사용자 결정으로 **사용자가 준 캡처에서 배경을 지운 병 사진 42장**(`data/images.json`의 `cutout: true`, 출처·라이선스 미확인)을 함께 씁니다. 이 사진은 상세 화면에 "사용자 제공 이미지"로 표시하고, 수집기는 이미 사진이 있는 위스키를 건드리지 않습니다. 배경을 지운 병은 볼록한 유리병 효과(`.bottle`: 원통 음영 + 반사광 + 옅은 바닥 그림자). 사진이 없으면 잔 일러스트(`Glass.tsx`, 추정 액체 색)를 씁니다.
+- 위스키 그림: 출처는 상업적 이용이 가능한 **자유 라이선스**(CC0, PD, CC BY, CC BY-SA — Open Food Facts·위키미디어 공용), 사용 허락을 받은 사진, 직접 찍은 사진만 씁니다. 쇼핑몰·리뷰 사이트·허락 없는 공식 홈페이지 사진은 쓰지 않습니다. 사진마다 작성자·라이선스·원본 주소를 `data/images.json`에 남기고 화면에 표시합니다. 라벨의 제품명·숙성연수가 도감과 맞는지 사진을 직접 보고 확인하고, 확실하지 않으면 붙이지 않습니다. 2026-11-14 사용자 결정으로 **사용자가 준 캡처에서 배경을 지운 병 사진 41장**(`data/images.json`의 `rights: "unknown"`, 출처·라이선스 미확인)을 함께 씁니다. 이 사진은 파일을 그대로 두고 상세 화면에 "사용자 제공 이미지, 사용권 불명"으로 표시하며, 수집기는 이미 사진이 있는 위스키를 건드리지 않습니다(고화질 수집은 자유 라이선스 후보를 찾으면 검수 대기에 올림). 배경을 지운 병은 볼록한 유리병 효과(`.bottle`: 원통 음영 + 반사광 + 옅은 바닥 그림자). 사진이 없으면 지금의 잔 그림(`Glass.tsx`, 추정 액체 색)을 그대로 쓰고, 종류별 기본 이미지는 만들지 않습니다.
+- **사진 규격(2026-12-25 사용자 요청):** 투명 배경에 병 하나만, 병 크기에 맞춰 여백 없이 자릅니다(3:4 여백·흰 배경 없음). WebP 높이 450px·1000px 두 가지를 `public/img/w/{ID에서 seed- 뺀 것}-450.webp`, `-1000.webp`로 두고, 원본이 작으면 키우지 않습니다(작으면 파일 하나). 배경 제거가 잘 안 되거나 상자·뒷면·바코드·라벨 근접 사진은 원래 배경을 살려 WebP로만 바꿉니다(`images.json`의 `bg: true`, `note`·`bgWhy`). 변환은 `scripts/format-images.mjs` + `scripts/hq/format.py`(rembg, Actions 「사진 규격 맞추기」 `image-format.yml`), 결과 요약 `data/image-format-report.json`. 화면(`WhiskyArt.tsx`)은 `srcset`의 w 값을 실제 이미지 폭으로, `sizes`는 그릴 폭으로 넣고, 병 음영 마스크(`--bottle`)는 `img.currentSrc`(브라우저가 실제로 고른 파일)를 써서 다른 크기 파일을 또 받지 않습니다. 목록은 `loading="lazy"`, 상세의 큰 사진은 `eager`. alt는 "한글 제품명 + 병"(브랜드·연수를 따로 덧붙이지 않음).
+- **사진 상태 보고서(2026-12-25):** `node scripts/report-images.mjs` → `docs/IMAGE_STATUS.csv`(798종: 정상 / 사진은 맞지만 품질 낮음 / 사용권 불명 / 다른 제품이라 내림 / 사진 없음), `docs/IMAGE_PERMISSIONS.md`(사진 없음·사용권 불명 중 국내 판매·면세 우선 50종, 회사별). 내린 사진은 `images.json`의 `removed`에 이유·파일 제목과 함께 남깁니다.
 - **고화질 병 사진(2026-11-18 사용자 요청):** 매일 02:23 KST에 Actions(`hq-images.yml`)가 하루 10종씩 위키미디어 공용 자유 라이선스 원본을 찾아 배경을 지우고(rembg isnet, `scripts/hq/cutout.py`), 품질 검사(병 1개·날아간 부분 1% 미만·반사 얼룩 1.2% 미만·잘림·해상도, `scripts/lib/hq.mjs`의 `hqQuality`)를 통과한 것만 **검수 대기 목록**에 커밋합니다(Claude 토큰 안 씀). 순서는 사용자 제공 캡처 → 배경 있는 사진 → 사진 없음. 못 찾은 기록은 `hq.misses`(30일 뒤 재시도). 파이썬 패키지는 Actions에서만 씁니다(`scripts/hq/requirements.txt`).
 - **사진 매칭 기준(2026-12-25 사용자 요청으로 강화, 두 수집기 공통 `scripts/lib/match.mjs`):** 위스키 사진이라는 근거(제목·분류·설명)가 없으면 제외, 브랜드는 낱말로·숙성연수는 정확히, 제목에 같은 브랜드 다른 병의 고유 낱말이나 독립 병입 회사 이름이 있으면 제외, 같은 브랜드에 같은 연수의 다른 병이 있으면 제품 고유 낱말 확인, 고유 낱말이 없는 위스키는 브랜드·숫자만으로 통과시키지 않음(제목에 위스키·숙성 표기 필요, 연수 없는 같은 브랜드 병이 있으면 바코드로 찾은 경우만). 회귀 테스트는 `scripts/lib/match.test.mjs`(내린 23건 = 걸러져야 하는 사례, 지금 맞는 사진 = 통과해야 하는 사례).
 - **검수 대기(2026-12-25 사용자 요청):** 두 수집기가 새로 찾은 사진은 사이트에 바로 넣지 않고 `data/image-review.json`(pending) + `data/review-img/`에만 둡니다. 사용자가 승인한 것만 `node scripts/review-images.mjs --approve id,… --reject id,…` 또는 Actions 「사진 검수 반영」(`image-review.yml`)으로 `public/img/w`·`data/images.json`·`whiskies.json`에 반영합니다. 잘못 고른 사진은 `images.json`의 `reject`에 남깁니다(문자열 = 모든 위스키에서 제외, `{ id, key }` = 그 위스키에서만 제외).
@@ -30,11 +32,14 @@
 npm install            # 의존성 설치
 npm run sample         # 시드만으로 public/data 샘플 생성 (네트워크 불필요)
 npm run dev            # 개발 서버
-npm test               # 단위 테스트 (현재 82개, 모두 통과해야 함 — 테일윈드 임의값·클래스 충돌 검사 포함)
+npm test               # 단위 테스트 (현재 85개, 모두 통과해야 함 — 테일윈드 임의값·클래스 충돌 검사 포함)
 npm run build          # 타입 검사 + 빌드 + 위스키별 SEO 페이지 생성
 npm run fetch:data     # 데이터 수집 (키 불필요)
 npm run fetch:images   # 실제 사진 수집 (Open Food Facts·위키미디어 공용, 자유 라이선스만)
-npm run fetch:hq-images # 고화질 병 사진(배경 제거) — 파이썬 3.13 + scripts/hq/requirements.txt 필요. HQ_DAILY·HQ_ONLY·HQ_PYTHON
+npm run fetch:hq-images # 고화질 병 사진 후보(배경 제거 → 검수 대기) — 파이썬 3.13 + scripts/hq/requirements.txt 필요. HQ_DAILY·HQ_ONLY·HQ_PYTHON
+node scripts/review-images.mjs                 # 검수 대기 사진 보기 (--approve id,… --reject id,… 로 반영)
+node scripts/format-images.mjs                 # 사진 규격 맞추기(WebP 450·1000px) — 배경 제거는 파이썬·rembg 필요(Actions). FORMAT_ONLY=id,…
+node scripts/report-images.mjs                 # 798종 사진 상태표·허락 요청 50종 문서 다시 만들기
 ```
 - 프록시 환경에서 수집할 때는 `NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt`를 함께 씁니다.
 
@@ -47,7 +52,9 @@ npm run fetch:hq-images # 고화질 병 사진(배경 제거) — 파이썬 3.13
 - `data/flavor-seed.json` — **큐레이션 시드**(맛 벡터가 있는 도감의 원본, 798종). 추가·수정 기준은 `docs/SEED_GUIDE.md`
 - `scripts/fetch-whiskies.mjs` — 수집 메인. `scripts/sources/`(wikidata · openfoodfacts · iowa · http), `scripts/lib/normalize.mjs`(정규화·병합·Iowa 이름 정리), `scripts/lib/zip.mjs`(Iowa zip 풀기), `scripts/fetch-images.mjs` + `scripts/lib/images.mjs`(실제 사진 찾기·라이선스 확인·브랜드/연수 매칭), `scripts/fetch-hq-images.mjs` + `scripts/lib/hq.mjs` + `scripts/hq/cutout.py`(고화질 병 사진 하루 10종)
 - `scripts/prerender.mjs` — 위스키별 정적 페이지(`/w/<id>`), 사이트맵, robots
-- `public/img/w/` — 실제 사진(자유 라이선스 jpg + 사용자 제공 누끼 webp), `data/images.json` — 사진 출처·라이선스·못 찾은 기록(30일 뒤 재시도)
+- `public/img/w/` — 사이트 사진(규격 WebP `-450`·`-1000` + 사용자 제공 캡처 webp 41장), `data/images.json` — 사진 출처·라이선스·크기·메모(`note`)·못 찾은 기록(30일 뒤 재시도)·제외(`reject`)·내린 기록(`removed`)
+- `data/image-review.json` + `data/review-img/` — 수집기가 찾은 새 사진 검수 대기(사이트에 안 나감), `scripts/review-images.mjs` 승인·거절
+- `scripts/lib/match.mjs` — 사진 매칭 공통 기준(두 수집기), `scripts/lib/image-status.mjs` + `scripts/report-images.mjs` — 사진 상태표
 - `public/data/` — `whiskies.json`(도감: 시드 + 바코드·좌표 보강), `catalog.json`(맛 정보 없는 수집 카탈로그), `distilleries.json`, `run-log.json`, `overrides.json`
 
 ## 데이터 규칙
