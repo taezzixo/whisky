@@ -1,5 +1,78 @@
 {
- "pending": {},
+ "pending": {
+  "seed-knockando-12": {
+   "file": "data/review-img/knockando-12.webp",
+   "kind": "hq",
+   "title": "File:Knockando 12yrs Whisky Bottle.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Knockando_12yrs_Whisky_Bottle.jpg/1280px-Knockando_12yrs_Whisky_Bottle.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Knockando_12yrs_Whisky_Bottle.jpg",
+   "credit": "Iwoelbern, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "cutout": true,
+   "hq": true,
+   "w": 524,
+   "h": 1000,
+   "at": "2026-12-25"
+  },
+  "seed-singleton-dufftown-12": {
+   "file": "data/review-img/singleton-dufftown-12.webp",
+   "kind": "hq",
+   "title": "File:Singleton of Dufftown Tailfire Single Malt Whisky.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Singleton_of_Dufftown_Tailfire_Single_Malt_Whisky.jpg/1280px-Singleton_of_Dufftown_Tailfire_Single_Malt_Whisky.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Singleton_of_Dufftown_Tailfire_Single_Malt_Whisky.jpg",
+   "credit": "Iwoelbern, 위키미디어 공용, 배경 제거",
+   "license": "CC0",
+   "cutout": true,
+   "hq": true,
+   "labelCheck": true,
+   "w": 335,
+   "h": 1000,
+   "at": "2026-12-25"
+  },
+  "seed-gentleman-jack": {
+   "file": "data/review-img/gentleman-jack.webp",
+   "kind": "hq",
+   "title": "File:W2419-JackDaniels GentlemanJack 70 4255.JPG",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/W2419-JackDaniels_GentlemanJack_70_4255.JPG/1280px-W2419-JackDaniels_GentlemanJack_70_4255.JPG",
+   "product": "https://commons.wikimedia.org/wiki/File:W2419-JackDaniels_GentlemanJack_70_4255.JPG",
+   "credit": "Llann Wé², 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "cutout": true,
+   "hq": true,
+   "w": 528,
+   "h": 1000,
+   "at": "2026-12-25"
+  },
+  "seed-singleton-dufftown-15": {
+   "file": "data/review-img/singleton-dufftown-15.webp",
+   "kind": "hq",
+   "title": "File:Singleton of Dufftown Tailfire Single Malt Whisky.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Singleton_of_Dufftown_Tailfire_Single_Malt_Whisky.jpg/1280px-Singleton_of_Dufftown_Tailfire_Single_Malt_Whisky.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Singleton_of_Dufftown_Tailfire_Single_Malt_Whisky.jpg",
+   "credit": "Iwoelbern, 위키미디어 공용, 배경 제거",
+   "license": "CC0",
+   "cutout": true,
+   "hq": true,
+   "labelCheck": true,
+   "w": 335,
+   "h": 1000,
+   "at": "2026-12-25"
+  },
+  "seed-black-and-white": {
+   "file": "data/review-img/black-and-white.webp",
+   "kind": "hq",
+   "title": "File:\"Black & White\" scotch whisky \"James Buchanan & Co., Ltd.\" 1908 ad from the United States - The World almanac and encyclopedia (IA worldalmanacency1908newy) (page 1004 crop).jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%22Black_%26_White%22_scotch_whisky_%22James_Buchanan_%26_Co.%2C_Ltd.%22_1908_ad_from_the_United_States_-_The_World_almanac_and_encyclopedia_%28IA_worldalmanacency1908newy%29_%28page_1004_crop%29.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:%22Black_%26_White%22_scotch_whisky_%22James_Buchanan_%26_Co.,_Ltd.%22_1908_ad_from_the_United_States_-_The_World_almanac_and_encyclopedia_(IA_worldalmanacency1908newy)_(page_1004_crop).jpg",
+   "credit": "작성자 미상, 위키미디어 공용, 배경 제거",
+   "license": "Public domain",
+   "cutout": true,
+   "hq": true,
+   "w": 266,
+   "h": 1000,
+   "at": "2026-12-25"
+  }
+ },
  "decided": [
   {
    "id": "seed-glenmorangie-lasanta",
