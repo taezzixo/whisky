@@ -21,7 +21,13 @@ export const expressionTokens = (w) => productTokens(w);
 export function hqTitleOk(w, ev, index = buildMatchIndex([w])) {
   const e = typeof ev === 'string' ? { title: ev } : ev;
   if (NEGATIVE.test(commonsTitleText(e.title))) return false;
-  return matchImage(w, e, index).ok;
+  return matchImage(w, e, index, { ageFromLabel: true }).ok;
+}
+
+/** 제목·설명만으로는 숙성연수를 확인할 수 없어 사람이 라벨을 봐야 하는 후보인지 */
+export function hqNeedsLabelCheck(w, ev, index = buildMatchIndex([w])) {
+  const e = typeof ev === 'string' ? { title: ev } : ev;
+  return Boolean(matchImage(w, e, index, { ageFromLabel: true }).labelCheck);
 }
 
 /**
@@ -70,7 +76,8 @@ export function hqCandidates(w, pages = [], reject = [], n = 3, index = buildMat
       !inRejectList(reject, title, ii.descriptionurl) &&
       hqTitleOk(w, ev, index),
     )
-    .sort((a, b) => b.ii.height - a.ii.height)
+    .map((c) => ({ ...c, labelCheck: hqNeedsLabelCheck(w, c.ev, index) }))
+    .sort((a, b) => a.labelCheck - b.labelCheck || b.ii.height - a.ii.height) // 연수까지 글로 확인된 사진 먼저
     .slice(0, n);
 }
 

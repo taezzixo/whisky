@@ -133,9 +133,10 @@ function hasBrand(w, words, compact) {
  *           title: 위키미디어 파일 제목 또는 Open Food Facts 제품명+브랜드, categories/description: 분류·설명 원문,
  *           barcode: 시드에 적힌 바코드로 찾은 제품(그 제품 자체를 가리킨다)
  * @param index buildMatchIndex(seed) — 같은 브랜드 다른 병 확인용
- * @returns {{ ok: boolean, why: string }}
+ * @param opts.ageFromLabel 숙성연수가 제목·설명에 없어도 제품 고유 낱말이 모두 있으면 '라벨로 연수 확인 필요'로 통과(검수 대기 전용 — 사람이 라벨을 보고 확인)
+ * @returns {{ ok: boolean, why: string, labelCheck?: boolean }}
  */
-export function matchImage(w, ev, index) {
+export function matchImage(w, ev, index, opts = {}) {
   const title = String(ev.title ?? '').replace(/^File:/i, '').replace(/\.[a-z0-9]{2,5}$/i, '').replace(/\(\d{6,}\)/g, ' ');
   const words = matchWords(title);
   const compact = words.join('');
@@ -151,7 +152,13 @@ export function matchImage(w, ev, index) {
   const ignore = new Set(brandWords(w)); // Four Roses, Three Ships 의 수 낱말은 연수가 아니다
   if (!w.age) for (const t of nameWords(w.name)) if (/^\d+$/.test(t)) ignore.add(t); // Old No. 7, Tun 1509
   const { ages, phrased } = agesIn(words, ignore);
-  if (w.age) {
+  let labelCheck = false;
+  if (w.age && !ages.length && opts.ageFromLabel) {
+    // 제목에 연수가 전혀 없을 때만(다른 연수가 적힌 사진은 그대로 탈락). 제품 고유 낱말이 하나 이상 있고 모두 제목에 있어야 한다
+    const tokens = productTokens(w);
+    if (!tokens.length || !tokens.every((t) => hasToken(words, compact, t))) return no('숙성연수 확인 불가');
+    labelCheck = true;
+  } else if (w.age) {
     if (!ages.includes(w.age)) return no('숙성연수 확인 불가');
     if (ages.some((a) => a !== w.age)) return no('다른 숙성연수');
   } else if (ages.length) return no('연수 없는 제품인데 숙성연수가 적힘');
@@ -162,6 +169,8 @@ export function matchImage(w, ev, index) {
     const other = requiredTokens(s, index).filter((t) => !mine.has(t));
     if (other.length && other.every((t) => hasToken(words, compact, t))) return no(`다른 제품명(${s.name})`);
   }
+
+  if (labelCheck) return { ok: true, why: '라벨로 숙성연수 확인 필요', labelCheck: true };
 
   // 제품 고유 낱말
   const req = requiredTokens(w, index);

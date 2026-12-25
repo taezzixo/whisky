@@ -90,3 +90,19 @@ test('후보가 없을 때 이유 세기', async () => {
   assert.equal(r['해상도 낮음·가로 사진'], 1);
   assert.equal(r['제품이 맞는지 확인 안 됨'], 1);
 });
+
+test('제목에 연수가 없어도 제품 고유 낱말이 모두 있으면 라벨 확인 후보로(검수 대기 전용)', async () => {
+  const { hqNeedsLabelCheck } = await import('./hq.mjs');
+  const { matchImage, buildMatchIndex } = await import('./match.mjs');
+  const jb = { id: 'seed-jim-beam-white', name: 'Jim Beam White Label', brand: 'Jim Beam', age: 4 };
+  const black = { id: 'seed-jim-beam-black', name: 'Jim Beam Black', brand: 'Jim Beam' };
+  const lag = { id: 'seed-lagavulin-16', name: 'Lagavulin 16 Year Old', brand: 'Lagavulin', age: 16 };
+  const index = buildMatchIndex([jb, black, lag]);
+  assert.equal(hqTitleOk(jb, 'File:Jim Beam White Label.jpg', index), true);
+  assert.equal(hqNeedsLabelCheck(jb, 'File:Jim Beam White Label.jpg', index), true);
+  assert.equal(matchImage(jb, { title: 'File:Jim Beam White Label.jpg' }, index).ok, false); // 주간 수집(엄격)은 그대로 탈락
+  assert.equal(hqTitleOk(jb, 'File:Jim Beam Black.jpg', index), false); // 다른 제품
+  assert.equal(hqTitleOk(jb, 'File:Jim Beam White Label 7 years.jpg', index), false); // 다른 연수
+  assert.equal(hqTitleOk(lag, 'File:Lagavulin bottle.jpg', index), false); // 고유 낱말 없는 병은 연수가 꼭 있어야
+  assert.equal(hqNeedsLabelCheck(lag, 'File:Lagavulin 16 years old.jpg', index), false);
+});

@@ -33,7 +33,7 @@
 npm install            # 의존성 설치
 npm run sample         # 시드만으로 public/data 샘플 생성 (네트워크 불필요)
 npm run dev            # 개발 서버
-npm test               # 단위 테스트 (현재 89개, 모두 통과해야 함 — 테일윈드 임의값·클래스 충돌 검사 포함)
+npm test               # 단위 테스트 (현재 90개, 모두 통과해야 함 — 테일윈드 임의값·클래스 충돌 검사 포함)
 npm run build          # 타입 검사 + 빌드 + 위스키별 SEO 페이지 생성
 npm run fetch:data     # 데이터 수집 (키 불필요)
 npm run fetch:images   # 실제 사진 수집 (Open Food Facts·위키미디어 공용, 자유 라이선스만)

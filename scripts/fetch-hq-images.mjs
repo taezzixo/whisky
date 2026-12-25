@@ -141,12 +141,13 @@ async function main() {
           license: meta.LicenseShortName?.value ?? '',
           cutout: true,
           hq: true,
+          ...(c.labelCheck ? { labelCheck: true } : {}), // 라벨을 보고 연수 확인 필요(검수 때 Claude·사람이 확인)
           w: m.w,
           h: m.h,
           at: today(),
         });
         delete db.hq.misses[w.id];
-        added.push({ id: w.id, name: w.name, title: c.title, license: review.pending[w.id].license, sheen: m.sheen, srcH: m.srcH });
+        added.push({ id: w.id, name: w.name, title: c.title, license: review.pending[w.id].license, sheen: m.sheen, srcH: m.srcH, labelCheck: Boolean(c.labelCheck) });
         console.log(`[hq] + ${w.id} ← ${c.title} (병 ${m.srcH}px, 날아간 부분 ${m.glare}%, 반사 얼룩 ${m.sheen}%)`);
         done = true;
         break;
