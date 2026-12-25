@@ -74,6 +74,22 @@ export function hqCandidates(w, pages = [], reject = [], n = 3, index = buildMat
     .slice(0, n);
 }
 
+/** 후보가 없을 때 이유 세기(보고용): 검색 결과 각 장이 처음 걸린 조건 */
+export function hqRejectReasons(w, pages = [], reject = [], index = buildMatchIndex([w])) {
+  const out = {};
+  const bump = (k) => { out[k] = (out[k] ?? 0) + 1; };
+  for (const p of pages) {
+    const ii = p.imageinfo?.[0];
+    if (!ii || !/^image\/(jpeg|png)$/.test(ii.mime)) bump('사진 파일 아님');
+    else if (!freeLicense(ii.extmetadata?.LicenseShortName?.value)) bump('자유 라이선스 아님');
+    else if (inRejectList(reject, p.title, ii.descriptionurl)) bump('거절 목록');
+    else if (!hqTitleOk(w, commonsEvidence(p), index)) bump('제품이 맞는지 확인 안 됨');
+    else if (ii.height < 1200 || ii.height < ii.width * 1.4) bump('해상도 낮음·가로 사진');
+    else bump('기타');
+  }
+  return out;
+}
+
 /** 내려받을 주소: 폭이 1280px보다 크면 위키미디어 표준 1280px 판(요청 제한이 덜하고 충분히 선명), 아니면 원본 */
 export function hqDownloadUrl(ii) {
   const url = String(ii.url).split('?')[0];

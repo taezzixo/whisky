@@ -76,3 +76,17 @@ test('hqQuality: 병 1개·반사광·잘림·채움 검사', () => {
   assert.equal(hqQuality({ ...good, ratio: 0.9 }).ok, false); // 상자 옆 병 등
   assert.equal(hqQuality({ ...good, coverage: 0.95 }).ok, false); // 배경 제거 실패
 });
+
+test('후보가 없을 때 이유 세기', async () => {
+  const { hqRejectReasons } = await import('./hq.mjs');
+  const w = { id: 'seed-x', name: 'Lagavulin 16 Year Old', brand: 'Lagavulin', age: 16 };
+  const page = (title, lic, h, wd = 800, mime = 'image/jpeg') => ({ title, imageinfo: [{ mime, height: h, width: wd, descriptionurl: title, extmetadata: { LicenseShortName: { value: lic } } }] });
+  const r = hqRejectReasons(w, [
+    page('File:Lagavulin 16 years old bottle.jpg', 'CC BY-NC 2.0', 2000),
+    page('File:Lagavulin distillery.jpg', 'CC BY-SA 4.0', 2000),
+    page('File:Lagavulin 16 years old bottle.jpg', 'CC BY-SA 4.0', 800),
+  ]);
+  assert.equal(r['자유 라이선스 아님'], 1);
+  assert.equal(r['해상도 낮음·가로 사진'], 1);
+  assert.equal(r['제품이 맞는지 확인 안 됨'], 1);
+});

@@ -20,7 +20,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { getBuffer, getJson, UA } from './sources/http.mjs';
 import { rejectKeysFor, stripHtml } from './lib/images.mjs';
-import { hqCandidates, hqDownloadUrl, hqQuality, hqQueries, hqQueue } from './lib/hq.mjs';
+import { hqCandidates, hqDownloadUrl, hqQuality, hqQueries, hqQueue, hqRejectReasons } from './lib/hq.mjs';
 import { buildMatchIndex } from './lib/match.mjs';
 import { missingTargets } from './lib/image-status.mjs';
 import { addPending, emptyReview, REVIEW_DIR, reviewFile } from './lib/review.mjs';
@@ -92,8 +92,13 @@ async function main() {
     try {
       const seen = new Set();
       const cands = [];
+      const reasons = {};
+      let hits = 0;
       for (const q of hqQueries(w)) {
-        for (const c of hqCandidates(w, await search(q), rejectKeysFor(db, w.id), 3, index)) {
+        const pages = await search(q);
+        hits += pages.length;
+        for (const [k, v] of Object.entries(hqRejectReasons(w, pages, rejectKeysFor(db, w.id), index))) reasons[k] = (reasons[k] ?? 0) + v;
+        for (const c of hqCandidates(w, pages, rejectKeysFor(db, w.id), 3, index)) {
           if (seen.has(c.title)) continue;
           seen.add(c.title);
           cands.push(c);
@@ -152,7 +157,7 @@ async function main() {
         if (failures >= 8) { console.error('[hq] 실패가 많아 이번 회차를 멈춥니다(요청 제한 가능성).'); break; }
       } else if (!done) {
         db.hq.misses[w.id] = today();
-        skipped.push({ id: w.id, why: why.length ? why : ['조건에 맞는 자유 라이선스 사진 없음'] });
+        skipped.push({ id: w.id, hits, reasons, why: why.length ? why : [hits ? `검색 결과 ${hits}장 모두 조건 미달` : '검색 결과 없음'] });
       }
     } catch (e) {
       failures++;
