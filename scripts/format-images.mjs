@@ -3,7 +3,7 @@
 //  - 투명 배경에 병 하나만, 병 크기에 맞춰 여백 없이 자른다 (3:4 여백·흰 배경 없음)
 //  - WebP 높이 450px·1000px 두 가지 (원본이 작으면 키우지 않음) → public/img/w/{id에서 seed- 뺀 것}-450.webp, -1000.webp
 //  - 배경 제거가 잘 안 된 사진은 원래 배경을 살려 WebP로만 바꾼다
-//  - 상자·뒷면·바코드만 나온 사진(images.json 의 note)은 배경 제거를 하지 않고 따로 목록으로 남긴다
+//  - 상자·뒷면·바코드만 나온 사진 등(images.json 의 note, 사진을 직접 보고 적음)은 배경 제거를 하지 않고 따로 목록으로 남긴다
 // 배경 제거는 파이썬(rembg) 이 필요해 GitHub Actions(image-format.yml)에서 돌린다. 결과 요약: data/image-format-report.json
 import { readFile, writeFile, rm } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -14,8 +14,8 @@ import { attachImages, isUserCapture, sizedFiles } from './lib/images.mjs';
 const PYTHON = process.env.HQ_PYTHON ?? 'python3';
 const ONLY = (process.env.FORMAT_ONLY ?? '').split(',').map((x) => x.trim()).filter(Boolean);
 const readJson = async (p, d) => (existsSync(p) ? JSON.parse(await readFile(p, 'utf8')) : d);
-/** 배경 제거를 하지 않는 사진 (상자·뒷면·바코드만 나옴) */
-const NO_CUTOUT = new Set(['box', 'back', 'barcode']);
+/** 배경 제거를 하지 않는 사진: 상자·뒷면·바코드만 나옴, 라벨 근접·병 일부, 여러 병, 손·진열대가 붙어 배경 제거가 깨지는 사진 */
+const NO_CUTOUT = new Set(['box', 'back', 'barcode', 'closeup', 'multi', 'hand', 'shelf']);
 
 function startPython() {
   const py = spawn(PYTHON, ['-I', 'scripts/hq/format.py'], { stdio: ['pipe', 'pipe', 'inherit'] });

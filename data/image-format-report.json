@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T13:39:20.135Z",
+ "at": "2026-12-25T13:40:52.145Z",
  "items": [
   {
    "id": "seed-aberlour-12",
@@ -268,24 +268,17 @@
   {
    "id": "seed-bushmills-original",
    "ok": true,
-   "mode": "cutout",
+   "mode": "plain",
    "why": "",
    "note": "hand",
    "sizes": [
     {
      "file": "img/w/bushmills-original-450.webp",
-     "w": 103,
-     "h": 315
+     "w": 185,
+     "h": 400
     }
    ],
-   "metrics": {
-    "objects": 1,
-    "edges": 1,
-    "ratio": 0.31,
-    "fill": 0.752,
-    "coverage": 0.309,
-    "srcH": 313
-   }
+   "metrics": null
   },
   {
    "id": "seed-caol-ila-12",
@@ -381,29 +374,22 @@
   {
    "id": "seed-dalmore-port-wood",
    "ok": true,
-   "mode": "cutout",
+   "mode": "plain",
    "why": "",
-   "note": "",
+   "note": "shelf",
    "sizes": [
     {
      "file": "img/w/dalmore-port-wood-450.webp",
-     "w": 174,
+     "w": 206,
      "h": 450
     },
     {
      "file": "img/w/dalmore-port-wood-1000.webp",
-     "w": 387,
+     "w": 458,
      "h": 1000
     }
    ],
-   "metrics": {
-    "objects": 1,
-    "edges": 1,
-    "ratio": 0.384,
-    "fill": 0.646,
-    "coverage": 0.525,
-    "srcH": 1260
-   }
+   "metrics": null
   },
   {
    "id": "seed-dalwhinnie-15",
@@ -685,29 +671,22 @@
   {
    "id": "seed-jack-daniels-old-no7",
    "ok": true,
-   "mode": "cutout",
+   "mode": "plain",
    "why": "",
    "note": "closeup",
    "sizes": [
     {
      "file": "img/w/jack-daniels-old-no7-450.webp",
-     "w": 270,
+     "w": 299,
      "h": 450
     },
     {
      "file": "img/w/jack-daniels-old-no7-1000.webp",
-     "w": 599,
+     "w": 664,
      "h": 1000
     }
    ],
-   "metrics": {
-    "objects": 1,
-    "edges": 1,
-    "ratio": 0.597,
-    "fill": 0.917,
-    "coverage": 0.662,
-    "srcH": 1920
-   }
+   "metrics": null
   },
   {
    "id": "seed-jameson",
@@ -948,24 +927,17 @@
   {
    "id": "seed-nikka-from-the-barrel",
    "ok": true,
-   "mode": "cutout",
+   "mode": "plain",
    "why": "",
    "note": "closeup",
    "sizes": [
     {
      "file": "img/w/nikka-from-the-barrel-450.webp",
-     "w": 235,
-     "h": 367
+     "w": 300,
+     "h": 400
     }
    ],
-   "metrics": {
-    "objects": 1,
-    "edges": 0,
-    "ratio": 0.638,
-    "fill": 0.722,
-    "coverage": 0.494,
-    "srcH": 359
-   }
+   "metrics": null
   },
   {
    "id": "seed-nikka-super",
@@ -1207,24 +1179,17 @@
   {
    "id": "seed-talisker-skye",
    "ok": true,
-   "mode": "cutout",
+   "mode": "plain",
    "why": "",
    "note": "closeup",
    "sizes": [
     {
      "file": "img/w/talisker-skye-450.webp",
-     "w": 199,
-     "h": 363
+     "w": 209,
+     "h": 400
     }
    ],
-   "metrics": {
-    "objects": 1,
-    "edges": 0,
-    "ratio": 0.541,
-    "fill": 0.643,
-    "coverage": 0.53,
-    "srcH": 357
-   }
+   "metrics": null
   },
   {
    "id": "seed-talisker-storm",

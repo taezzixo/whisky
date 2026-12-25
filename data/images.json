@@ -1064,13 +1064,13 @@
    "sizes": [
     {
      "file": "img/w/bushmills-original-450.webp",
-     "w": 103,
-     "h": 315
+     "w": 185,
+     "h": 400
     }
    ],
-   "w": 103,
-   "h": 315,
-   "cutout": true,
+   "w": 185,
+   "h": 400,
+   "bg": true,
    "formatted": "2026-12-25"
   },
   "seed-teeling-small-batch": {
@@ -1149,13 +1149,13 @@
    "sizes": [
     {
      "file": "img/w/nikka-from-the-barrel-450.webp",
-     "w": 235,
-     "h": 367
+     "w": 300,
+     "h": 400
     }
    ],
-   "w": 235,
-   "h": 367,
-   "cutout": true,
+   "w": 300,
+   "h": 400,
+   "bg": true,
    "formatted": "2026-12-25"
   },
   "seed-dalwhinnie-15": {
@@ -1442,18 +1442,18 @@
    "sizes": [
     {
      "file": "img/w/jack-daniels-old-no7-450.webp",
-     "w": 270,
+     "w": 299,
      "h": 450
     },
     {
      "file": "img/w/jack-daniels-old-no7-1000.webp",
-     "w": 599,
+     "w": 664,
      "h": 1000
     }
    ],
-   "w": 599,
+   "w": 664,
    "h": 1000,
-   "cutout": true,
+   "bg": true,
    "formatted": "2026-12-25"
   },
   "seed-blantons-original": {
@@ -1661,21 +1661,22 @@
    "credit": "Thomon, 위키미디어 공용",
    "license": "CC BY-SA 4.0",
    "at": "2026-12-07",
+   "note": "shelf",
    "sizes": [
     {
      "file": "img/w/dalmore-port-wood-450.webp",
-     "w": 174,
+     "w": 206,
      "h": 450
     },
     {
      "file": "img/w/dalmore-port-wood-1000.webp",
-     "w": 387,
+     "w": 458,
      "h": 1000
     }
    ],
-   "w": 387,
+   "w": 458,
    "h": 1000,
-   "cutout": true,
+   "bg": true,
    "formatted": "2026-12-25"
   },
   "seed-old-pulteney-12": {
@@ -1832,13 +1833,13 @@
    "sizes": [
     {
      "file": "img/w/talisker-skye-450.webp",
-     "w": 199,
-     "h": 363
+     "w": 209,
+     "h": 400
     }
    ],
-   "w": 199,
-   "h": 363,
-   "cutout": true,
+   "w": 209,
+   "h": 400,
+   "bg": true,
    "formatted": "2026-12-25"
   },
   "seed-ardbeg-corryvreckan": {
@@ -2837,6 +2838,7 @@
   "glass": "잔이 함께 나옴",
   "with-box": "병 옆에 상자",
   "mini": "미니어처 병",
-  "hand": "손에 든 병"
+  "hand": "손에 든 병",
+  "shelf": "진열대·주변 물건이 함께 나옴"
  }
 }
