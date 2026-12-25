@@ -1,0 +1,63 @@
+name: 사진 규격 맞추기
+
+# 2026-12-25 사용자 요청(2단계): 병 사진을 투명 배경·여백 없이 자르고 WebP 높이 450·1000px 두 가지로 만든다.
+# 배경 제거(rembg)는 파이썬이 필요해 여기서 돌린다. 결과는 실행한 브랜치에 커밋하고(main 에는 사람이 확인한 뒤 합친다),
+# 요약은 data/image-format-report.json. 사용자 제공 캡처(사용권 불명)는 건드리지 않는다.
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: '이 위스키만 다시 처리 (쉼표로 나눈 id). 비우면 아직 규격에 안 맞춘 사진 전부'
+        default: ''
+  push:
+    branches: ['claude/image-format']
+    paths: ['scripts/hq/format.py', 'scripts/format-images.mjs', '.github/workflows/image-format.yml', 'data/format-request.txt']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hq-images
+  cancel-in-progress: false
+
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: scripts/hq/requirements.txt
+      - run: npm ci
+      - run: pip install -r scripts/hq/requirements.txt
+      - name: 배경 제거 모델 캐시
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.rembg
+            ~/.u2net
+          key: rembg-isnet-general-use-v1
+      - name: 규격 맞추기
+        env:
+          FORMAT_ONLY: ${{ inputs.ids || '' }}
+        run: |
+          if [ -z "$FORMAT_ONLY" ] && [ -f data/format-request.txt ]; then export FORMAT_ONLY="$(grep -v '^#' data/format-request.txt | tr '\n' ',' )"; fi
+          node scripts/format-images.mjs
+      - run: npm test
+      - name: 커밋 (이 브랜치에만)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A public/img/w public/data/whiskies.json data/images.json data/image-format-report.json
+          git diff --cached --quiet && echo "변경 없음" && exit 0
+          git commit -m "data: 사진 규격 맞추기 결과 (WebP 450·1000px)"
+          git pull --rebase
+          git push

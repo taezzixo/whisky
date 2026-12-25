@@ -33,17 +33,32 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: scripts/hq/requirements.txt
       - run: npm ci
+      - run: pip install -r scripts/hq/requirements.txt
+      - name: 배경 제거 모델 캐시
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.rembg
+            ~/.u2net
+          key: rembg-isnet-general-use-v1
       - name: 승인·거절 반영
         id: review
         run: node scripts/review-images.mjs
+      - name: 승인한 사진 규격 맞추기 (WebP 450·1000px, 투명 배경)
+        run: node scripts/format-images.mjs
       - run: npm test
       - run: npm run build
       - name: 커밋 (Cloudflare가 자동 배포)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A public/img/w public/data/whiskies.json data/images.json data/image-review.json data/review-img
+          git add -A public/img/w public/data/whiskies.json data/images.json data/image-review.json data/review-img data/image-format-report.json
           git diff --cached --quiet && echo "변경 없음" && exit 0
           git commit -m "data: 사진 검수 반영 (승인 ${{ steps.review.outputs.approved }}, 거절 ${{ steps.review.outputs.rejected }}) $(TZ=Asia/Seoul date +%F)"
           git pull --rebase

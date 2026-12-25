@@ -515,6 +515,7 @@ main { padding-top: var(--space-12); min-height: 60vh; }
   transition: transform var(--dur-ui) var(--ease-out), filter var(--dur-ui) var(--ease-out);
 }
 .bottle img { display: block; width: 100%; height: 100%; }
+.bottle.no-mask .shade, .bottle.no-mask .gloss { display: none; } /* 사진을 받기 전에는 마스크 없음 */
 .bottle .shade, .bottle .gloss { position: absolute; inset: 0; -webkit-mask: var(--bottle) center / 100% 100% no-repeat; mask: var(--bottle) center / 100% 100% no-repeat; pointer-events: none; }
 .bottle .shade {
   background: linear-gradient(90deg, rgba(var(--black-rgb), 0.45) 0%, rgba(var(--black-rgb), 0.1) 18%, rgba(var(--black-rgb), 0) 38%, rgba(var(--black-rgb), 0) 62%, rgba(var(--black-rgb), 0.16) 82%, rgba(var(--black-rgb), 0.5) 100%),

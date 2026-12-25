@@ -60,7 +60,8 @@ export interface Whisky {
   lng?: number;
   barcode?: string[];
   /** 병 사진. src 는 사이트 기준 상대 경로. cutout = 배경을 지운 병(사용자 제공), w·h 는 원본 크기 */
-  image?: { src: string; credit: string; license: string; url?: string; cutout?: boolean; w?: number; h?: number };
+  /** 병 사진. srcset: 크기별 파일(작은 것부터, w = 실제 폭), rights: 'unknown' = 사용자 제공 캡처(사용권 불명) */
+  image?: { src: string; credit: string; license: string; url?: string; cutout?: boolean; w?: number; h?: number; srcset?: { src: string; w: number }[]; rights?: 'unknown' };
   grade: Grade;
   refs?: SourceRef[];
   manual?: boolean;

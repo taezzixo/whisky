@@ -80,7 +80,7 @@ export function WhiskyDetail({ w, all, wishlist, tried, tastings, onWish, onTogg
           </div>
           {w.image ? (
             <p className="photo-credit">
-              사진: {w.image.url ? <a href={w.image.url} target="_blank" rel="noopener noreferrer">{w.image.credit}</a> : w.image.credit}, {w.image.license}
+              사진: {w.image.url ? <a href={w.image.url} target="_blank" rel="noopener noreferrer">{w.image.credit}</a> : w.image.credit}, {w.image.rights === 'unknown' ? '사용권 불명' : w.image.license}
             </p>
           ) : (
             <p className="liquid-caption">{isTried ? `${liquidName(w)}색, 캐스크·숙성으로 추정` : '아직 빈 잔. 사진은 공개 라이선스 사진이 생기면 바뀝니다'}</p>

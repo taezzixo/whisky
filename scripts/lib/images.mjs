@@ -31,6 +31,15 @@ export function frontImageUrl(product) {
 
 export const imageFile = (id, ext = 'jpg') => `img/w/${id.replace(/^seed-/, '')}.${ext}`;
 
+/** 규격 사진 파일 (2026-12-25): public/img/w/{id에서 seed- 뺀 것}-450.webp, -1000.webp */
+export const sizedFiles = (id) => {
+  const base = `img/w/${id.replace(/^seed-/, '')}`;
+  return { 450: `${base}-450.webp`, 1000: `${base}-1000.webp` };
+};
+
+/** 사용자 제공 캡처(출처·라이선스 미확인 → 사용권 불명) */
+export const isUserCapture = (im) => im?.credit === '사용자 제공 이미지' || im?.rights === 'unknown';
+
 /** 위키미디어 공용 파일 제목 → 비교용 문구 ("File:GlenfiddichSpecialReserve12Years.jpg" → "Glenfiddich Special Reserve 12 Years") */
 export function commonsTitleText(title = '') {
   return String(title)
@@ -108,6 +117,10 @@ export function attachImages(whiskies, db) {
     if (!im) return w;
     const image = { src: im.file, credit: im.credit, license: im.license, url: im.product };
     if (im.cutout) Object.assign(image, { cutout: true, w: im.w, h: im.h }); // 배경을 지운 병 사진 (볼록 효과)
+    else if (im.w && im.h) Object.assign(image, { w: im.w, h: im.h });
+    // 크기별 파일(작은 것부터): srcset 의 w 값은 실제 이미지 폭
+    if (im.sizes?.length > 1) image.srcset = im.sizes.map((s) => ({ src: s.file, w: s.w }));
+    if (isUserCapture(im)) image.rights = 'unknown';
     return { ...w, image };
   });
 }
