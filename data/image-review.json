@@ -1,4 +1,20 @@
 {
- "pending": {},
+ "pending": {
+  "seed-glenmorangie-lasanta": {
+   "file": "data/review-img/glenmorangie-lasanta.webp",
+   "kind": "hq",
+   "title": "File:Glenmorangie Quinta Ruban und Lasanta.jpg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Glenmorangie_Quinta_Ruban_und_Lasanta.jpg/1280px-Glenmorangie_Quinta_Ruban_und_Lasanta.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Glenmorangie_Quinta_Ruban_und_Lasanta.jpg",
+   "credit": "Sänger, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "cutout": true,
+   "hq": true,
+   "labelCheck": true,
+   "w": 479,
+   "h": 1000,
+   "at": "2026-12-25"
+  }
+ },
  "decided": []
 }

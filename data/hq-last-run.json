@@ -1,50 +1,260 @@
 {
- "at": "2026-12-25T15:24:50.568Z",
+ "at": "2026-12-25T15:57:09.135Z",
  "target": "missing",
- "queued": 696,
- "looked": 10,
- "added": [],
+ "queued": 694,
+ "looked": 23,
+ "added": [
+  {
+   "id": "seed-glenmorangie-lasanta",
+   "name": "Glenmorangie The Lasanta 12",
+   "title": "File:Glenmorangie Quinta Ruban und Lasanta.jpg",
+   "license": "CC BY-SA 4.0",
+   "sheen": 0.35,
+   "srcH": 1696,
+   "labelCheck": true
+  }
+ ],
  "skipped": [
   {
-   "id": "seed-makers-mark",
-   "hits": 20,
+   "id": "seed-johnnie-walker-blue",
+   "hits": 142,
    "reasons": {
-    "제품이 맞는지 확인 안 됨": 19,
-    "거절 목록": 1
+    "제품이 맞는지 확인 안 됨": 138,
+    "해상도 낮음·가로 사진": 2,
+    "거절 목록": 1,
+    "사진 파일 아님": 1
    },
    "why": [
-    "검색 결과 20장 모두 조건 미달"
+    "검색 결과 142장 모두 조건 미달"
    ]
   },
   {
-   "id": "seed-golden-blue-diamond",
-   "hits": 20,
+   "id": "seed-jim-beam-white",
+   "hits": 51,
    "reasons": {
-    "제품이 맞는지 확인 안 됨": 6,
-    "사진 파일 아님": 14
+    "제품이 맞는지 확인 안 됨": 45,
+    "자유 라이선스 아님": 4,
+    "기타": 1,
+    "해상도 낮음·가로 사진": 1
    },
    "why": [
-    "검색 결과 20장 모두 조건 미달"
+    "File:Jim Beam White Label.jpg: 반사 얼룩 14.75%"
+   ]
+  },
+  {
+   "id": "seed-ballantines-12",
+   "hits": 25,
+   "reasons": {
+    "사진 파일 아님": 2,
+    "제품이 맞는지 확인 안 됨": 23
+   },
+   "why": [
+    "검색 결과 25장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-golden-blue-sapphire",
+   "hits": 0,
+   "reasons": {},
+   "why": [
+    "검색 결과 없음"
+   ]
+  },
+  {
+   "id": "seed-imperial-12",
+   "hits": 3,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 3
+   },
+   "why": [
+    "검색 결과 3장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-windsor-17",
+   "hits": 4,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 4
+   },
+   "why": [
+    "검색 결과 4장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-windsor-21",
+   "hits": 4,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 4
+   },
+   "why": [
+    "검색 결과 4장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-ballantines-10",
+   "hits": 25,
+   "reasons": {
+    "사진 파일 아님": 2,
+    "제품이 맞는지 확인 안 됨": 23
+   },
+   "why": [
+    "검색 결과 25장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-glenfiddich-15",
+   "hits": 95,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 94,
+    "사진 파일 아님": 1
+   },
+   "why": [
+    "검색 결과 95장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-glenfiddich-18",
+   "hits": 95,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 94,
+    "사진 파일 아님": 1
+   },
+   "why": [
+    "검색 결과 95장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-macallan-12-double-cask",
+   "hits": 46,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 45,
+    "해상도 낮음·가로 사진": 1
+   },
+   "why": [
+    "검색 결과 46장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-macallan-12-sherry-oak",
+   "hits": 46,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 46
+   },
+   "why": [
+    "검색 결과 46장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-macallan-18-sherry-oak",
+   "hits": 46,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 46
+   },
+   "why": [
+    "검색 결과 46장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-balvenie-14-caribbean",
+   "hits": 19,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 19
+   },
+   "why": [
+    "검색 결과 19장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-glenmorangie-original",
+   "hits": 83,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 79,
+    "해상도 낮음·가로 사진": 2,
+    "기타": 1,
+    "사진 파일 아님": 1
+   },
+   "why": [
+    "File:Glenmorangie - 10 years old -Scotch Whisky.JPG: 덩어리 2개"
+   ]
+  },
+  {
+   "id": "seed-glendronach-12",
+   "hits": 0,
+   "reasons": {},
+   "why": [
+    "검색 결과 없음"
+   ]
+  },
+  {
+   "id": "seed-dalmore-12",
+   "hits": 29,
+   "reasons": {
+    "해상도 낮음·가로 사진": 1,
+    "제품이 맞는지 확인 안 됨": 28
+   },
+   "why": [
+    "검색 결과 29장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-johnnie-walker-gold",
+   "hits": 142,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 137,
+    "해상도 낮음·가로 사진": 3,
+    "거절 목록": 1,
+    "사진 파일 아님": 1
+   },
+   "why": [
+    "검색 결과 142장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-ballantines-17",
+   "hits": 25,
+   "reasons": {
+    "사진 파일 아님": 2,
+    "제품이 맞는지 확인 안 됨": 23
+   },
+   "why": [
+    "검색 결과 25장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-glenlivet-founders-reserve",
+   "hits": 68,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 67,
+    "자유 라이선스 아님": 1
+   },
+   "why": [
+    "검색 결과 68장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-glenlivet-18",
+   "hits": 68,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 67,
+    "자유 라이선스 아님": 1
+   },
+   "why": [
+    "검색 결과 68장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-singleton-glen-ord-12",
+   "hits": 52,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 52
+   },
+   "why": [
+    "검색 결과 52장 모두 조건 미달"
    ]
   }
  ],
- "failures": 8,
+ "failures": 0,
  "notReached": [
-  "seed-glenfiddich-15",
-  "seed-glenfiddich-18",
-  "seed-macallan-12-double-cask",
-  "seed-macallan-12-sherry-oak",
-  "seed-macallan-18-sherry-oak",
-  "seed-balvenie-14-caribbean",
-  "seed-glenmorangie-original",
-  "seed-glenmorangie-lasanta",
-  "seed-glendronach-12",
-  "seed-dalmore-12",
-  "seed-johnnie-walker-gold",
-  "seed-ballantines-17",
-  "seed-glenlivet-founders-reserve",
-  "seed-glenlivet-18",
-  "seed-singleton-glen-ord-12",
   "seed-johnnie-walker-green-15",
   "seed-johnnie-walker-18",
   "seed-chivas-regal-18",
