@@ -1,667 +1,134 @@
 {
- "at": "2026-12-25T14:58:43.912Z",
+ "at": "2026-12-25T15:24:50.568Z",
  "target": "missing",
  "queued": 696,
- "looked": 109,
+ "looked": 10,
  "added": [],
  "skipped": [
   {
-   "id": "seed-johnnie-walker-blue",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-jim-beam-white",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
    "id": "seed-makers-mark",
+   "hits": 20,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 19,
+    "거절 목록": 1
+   },
    "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-ballantines-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-golden-blue-sapphire",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
+    "검색 결과 20장 모두 조건 미달"
    ]
   },
   {
    "id": "seed-golden-blue-diamond",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-imperial-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-windsor-17",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-windsor-21",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-ballantines-10",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenfiddich-15",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenfiddich-18",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-macallan-12-double-cask",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-macallan-12-sherry-oak",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-macallan-18-sherry-oak",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-balvenie-14-caribbean",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenmorangie-original",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenmorangie-lasanta",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glendronach-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-dalmore-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-johnnie-walker-gold",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-ballantines-17",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenlivet-founders-reserve",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenlivet-18",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-singleton-glen-ord-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-johnnie-walker-green-15",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-johnnie-walker-18",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-chivas-regal-18",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-chivas-regal-25",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-chivas-regal-mizunara",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-chivas-regal-xv",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-royal-salute-21",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-ballantines-21",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-ballantines-30",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-macallan-quest",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-macallan-lumina",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-macallan-terra",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenfiddich-perpetual-vat-01",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-johnnie-walker-island-green",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-talisker-dark-storm",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-talisker-neist-point",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-laphroaig-four-oak",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-bowmore-10-dark-intense",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-dalmore-12-sherry-cask-select",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-hibiki-masters-select",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenfiddich-grand-cru-23",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-dalmore-king-alexander",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-singleton-glen-ord-15",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-singleton-glen-ord-18",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-royal-salute-21-malt",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenlivet-21",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-balvenie-12-single-barrel",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glendronach-15",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenallachie-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenfarclas-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-tamdhu-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenkinchie-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-lagavulin-8",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-ardbeg-an-oa",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-port-charlotte-10",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-springbank-10",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glen-scotia-double-cask",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-benromach-10",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-arran-10",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glen-grant-10",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-woodford-reserve",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-four-roses-small-batch",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-eagle-rare-10",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-knob-creek-9",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-bulleit-rye",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-rittenhouse-rye",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-redbreast-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-hakushu-dr",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-nikka-yoichi",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-the-chita",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-kavalan-classic",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-kavalan-solist-sherry",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-amrut-fusion",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-crown-royal",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenfiddich-14-bourbon-barrel",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenfiddich-fire-and-cane",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenlivet-nadurra-oloroso",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-macallan-15-double-cask",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-macallan-18-double-cask",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-macallan-rare-cask",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-macallan-12-triple-cask",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-balvenie-12-american-oak",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-balvenie-14-week-of-peat",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-balvenie-17-doublewood",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-balvenie-21-portwood",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-aberlour-16",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-aberlour-18",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-aberlour-casg-annamh",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-mortlach-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-mortlach-16",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-aultmore-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-cardhu-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-cragganmore-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-knockando-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glen-moray-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-speyburn-10",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-tamdhu-15",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-benriach-the-original-ten",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-benriach-smoky-ten",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-strathisla-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenrothes-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glenrothes-18",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-singleton-dufftown-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
-   ]
-  },
-  {
-   "id": "seed-glen-grant-12",
-   "why": [
-    "조건에 맞는 자유 라이선스 사진 없음"
+   "hits": 20,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 6,
+    "사진 파일 아님": 14
+   },
+   "why": [
+    "검색 결과 20장 모두 조건 미달"
    ]
   }
  ],
- "failures": 0,
+ "failures": 8,
  "notReached": [
+  "seed-glenfiddich-15",
+  "seed-glenfiddich-18",
+  "seed-macallan-12-double-cask",
+  "seed-macallan-12-sherry-oak",
+  "seed-macallan-18-sherry-oak",
+  "seed-balvenie-14-caribbean",
+  "seed-glenmorangie-original",
+  "seed-glenmorangie-lasanta",
+  "seed-glendronach-12",
+  "seed-dalmore-12",
+  "seed-johnnie-walker-gold",
+  "seed-ballantines-17",
+  "seed-glenlivet-founders-reserve",
+  "seed-glenlivet-18",
+  "seed-singleton-glen-ord-12",
+  "seed-johnnie-walker-green-15",
+  "seed-johnnie-walker-18",
+  "seed-chivas-regal-18",
+  "seed-chivas-regal-25",
+  "seed-chivas-regal-mizunara",
+  "seed-chivas-regal-xv",
+  "seed-royal-salute-21",
+  "seed-ballantines-21",
+  "seed-ballantines-30",
+  "seed-macallan-quest",
+  "seed-macallan-lumina",
+  "seed-macallan-terra",
+  "seed-glenfiddich-perpetual-vat-01",
+  "seed-johnnie-walker-island-green",
+  "seed-talisker-dark-storm",
+  "seed-talisker-neist-point",
+  "seed-laphroaig-four-oak",
+  "seed-bowmore-10-dark-intense",
+  "seed-dalmore-12-sherry-cask-select",
+  "seed-hibiki-masters-select",
+  "seed-glenfiddich-grand-cru-23",
+  "seed-dalmore-king-alexander",
+  "seed-singleton-glen-ord-15",
+  "seed-singleton-glen-ord-18",
+  "seed-royal-salute-21-malt",
+  "seed-glenlivet-21",
+  "seed-balvenie-12-single-barrel",
+  "seed-glendronach-15",
+  "seed-glenallachie-12",
+  "seed-glenfarclas-12",
+  "seed-tamdhu-12",
+  "seed-glenkinchie-12",
+  "seed-lagavulin-8",
+  "seed-ardbeg-an-oa",
+  "seed-port-charlotte-10",
+  "seed-springbank-10",
+  "seed-glen-scotia-double-cask",
+  "seed-benromach-10",
+  "seed-arran-10",
+  "seed-glen-grant-10",
+  "seed-woodford-reserve",
+  "seed-four-roses-small-batch",
+  "seed-eagle-rare-10",
+  "seed-knob-creek-9",
+  "seed-bulleit-rye",
+  "seed-rittenhouse-rye",
+  "seed-redbreast-12",
+  "seed-hakushu-dr",
+  "seed-nikka-yoichi",
+  "seed-the-chita",
+  "seed-kavalan-classic",
+  "seed-kavalan-solist-sherry",
+  "seed-amrut-fusion",
+  "seed-crown-royal",
+  "seed-glenfiddich-14-bourbon-barrel",
+  "seed-glenfiddich-fire-and-cane",
+  "seed-glenlivet-nadurra-oloroso",
+  "seed-macallan-15-double-cask",
+  "seed-macallan-18-double-cask",
+  "seed-macallan-rare-cask",
+  "seed-macallan-12-triple-cask",
+  "seed-balvenie-12-american-oak",
+  "seed-balvenie-14-week-of-peat",
+  "seed-balvenie-17-doublewood",
+  "seed-balvenie-21-portwood",
+  "seed-aberlour-16",
+  "seed-aberlour-18",
+  "seed-aberlour-casg-annamh",
+  "seed-mortlach-12",
+  "seed-mortlach-16",
+  "seed-aultmore-12",
+  "seed-cardhu-12",
+  "seed-cragganmore-12",
+  "seed-knockando-12",
+  "seed-glen-moray-12",
+  "seed-speyburn-10",
+  "seed-tamdhu-15",
+  "seed-benriach-the-original-ten",
+  "seed-benriach-smoky-ten",
+  "seed-strathisla-12",
+  "seed-glenrothes-12",
+  "seed-glenrothes-18",
+  "seed-singleton-dufftown-12",
+  "seed-glen-grant-12",
   "seed-glen-grant-18",
   "seed-tomintoul-16",
   "seed-tamnavulin-double-cask",
