@@ -26,12 +26,16 @@ on:
       source:
         description: 'category = 위키미디어 검색 대신 브랜드 분류에서 찾기(검색이 바쁠 때)'
         default: ''
+      chain:
+        description: 'yes = target=missing 묶음이 끝나면 남은 위스키로 다음 묶음을 스스로 이어 돌림'
+        default: ''
       minutes:
         description: '시간 예산(분, 최대 330)'
         default: '30'
 
 permissions:
   contents: write
+  actions: write # chain=yes 일 때 다음 묶음을 이어 돌리기 위해
 
 concurrency:
   group: hq-images # 주간 수집(월 06:17 KST)과 시간이 겹치지 않고, 커밋 전에 pull --rebase 로 맞춘다
@@ -82,3 +86,15 @@ jobs:
           git commit -m "data: 고화질 병 사진 후보 ${{ steps.hq.outputs.added }}종 (검수 대기) $(TZ=Asia/Seoul date +%F)"
           git pull --rebase
           git push
+      - name: 다음 묶음 이어 돌리기 (chain=yes, 남은 위스키가 있고 이번에 3종 이상 살펴봤을 때만)
+        if: ${{ inputs.target == 'missing' && inputs.chain == 'yes' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          left=$(node -e "const r=require('./data/hq-last-run.json');console.log(r.notReached.length)")
+          looked=$(node -e "const r=require('./data/hq-last-run.json');console.log(r.looked)")
+          echo "남은 위스키 $left종, 이번에 살펴본 위스키 $looked종"
+          if [ "$left" -gt 0 ] && [ "$looked" -ge 3 ]; then
+            gh workflow run hq-images.yml --ref main -f count='${{ inputs.count }}' -f target=missing -f since='${{ inputs.since }}' -f source='${{ inputs.source }}' -f minutes='${{ inputs.minutes }}' -f chain=yes
+          fi
+
