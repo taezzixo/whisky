@@ -9,11 +9,12 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createInterface } from 'node:readline';
-import { freeLicense, stripHtml } from '../lib/images.mjs';
+import { freeLicense, frontImageUrl, IMAGE_LICENSE, stripHtml } from '../lib/images.mjs';
 import { hqDownloadUrl, hqQuality, qualityNote } from '../lib/hq.mjs';
 import { addPending, emptyReview, REVIEW_DIR, reviewFile } from '../lib/review.mjs';
 import { getBuffer, getJson, getMediaWiki, UA } from '../sources/http.mjs';
 import { ovLicense } from './scan-openverse.mjs';
+import { offFullUrl } from './scan-off.mjs';
 
 const PYTHON = process.env.HQ_PYTHON ?? 'python3';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -60,7 +61,7 @@ async function main() {
   await mkdir(REVIEW_DIR, { recursive: true });
   db.noteKinds ??= {};
   Object.assign(db.noteKinds, { glare: db.noteKinds.glare ?? '반사광 있음', lowres: db.noteKinds.lowres ?? '해상도 낮음', cut: db.noteKinds.cut ?? '병 일부 잘림' });
-  const pages = await info([...new Set(todo.filter((p) => !p.ov).map((p) => p.title))]);
+  const pages = await info([...new Set(todo.filter((p) => !p.ov && !p.off).map((p) => p.title))]);
   // Openverse(플리커 등) 사진: 라이선스·작성자·원본 주소를 다시 물어 위키미디어 imageinfo 모양으로 맞춘다
   for (const p of todo.filter((x) => x.ov)) {
     try {
@@ -69,17 +70,26 @@ async function main() {
     } catch (e) { console.error(`[pick] Openverse ${p.ov}: ${e.message.slice(0, 60)}`); }
     await sleep(3000);
   }
+  // Open Food Facts 사진(CC BY-SA 3.0): 앞면 사진의 큰 원본
+  for (const p of todo.filter((x) => x.off)) {
+    try {
+      const r = await getJson(`https://world.openfoodfacts.org/api/v2/product/${p.off}?fields=code,product_name,brands,image_front_url,selected_images`, { tries: 3, baseDelayMs: 5000, headers: { 'User-Agent': UA } });
+      const img = r?.product && frontImageUrl(r.product);
+      if (img) pages.set(p.title, { off: r.product, imageinfo: [{ url: offFullUrl(img), descriptionurl: `https://world.openfoodfacts.org/product/${p.off}`, extmetadata: { LicenseShortName: { value: IMAGE_LICENSE }, Artist: { value: 'Open Food Facts 기여자' } } }] });
+    } catch (e) { console.error(`[pick] OFF ${p.off}: ${e.message.slice(0, 60)}`); }
+    await sleep(800);
+  }
   const cutter = startCutter();
   const lines = [];
   for (const p of todo) {
     const page = pages.get(p.title);
     const ii = page?.imageinfo?.[0];
     const meta = ii?.extmetadata ?? {};
-    if (!ii) { p.result = p.ov ? 'Openverse에서 사진을 찾지 못함' : '위키미디어에서 파일을 찾지 못함'; lines.push(`- ${p.id}: ${p.result}`); continue; }
+    if (!ii) { p.result = p.ov ? 'Openverse에서 사진을 찾지 못함' : p.off ? 'Open Food Facts에서 사진을 찾지 못함' : '위키미디어에서 파일을 찾지 못함'; lines.push(`- ${p.id}: ${p.result}`); continue; }
     if (!freeLicense(meta.LicenseShortName?.value)) { p.result = `자유 라이선스 아님(${meta.LicenseShortName?.value ?? '없음'})`; lines.push(`- ${p.id}: ${p.result}`); continue; }
     let buf;
     try {
-      buf = await getBuffer(page.ov ? ii.url : hqDownloadUrl(ii), { tries: 3, baseDelayMs: 20000, timeoutMs: 60000, headers: { 'User-Agent': UA } });
+      buf = await getBuffer(page.ov || page.off ? ii.url : hqDownloadUrl(ii), { tries: 3, baseDelayMs: 20000, timeoutMs: 60000, headers: { 'User-Agent': UA } });
     } catch (e) { lines.push(`- ${p.id}: 내려받기 실패(${e.message.slice(0, 40)}), 다음에 다시`); continue; } finally { await sleep(2000); }
     const src = join(tmp, `${p.id}.img`);
     const out = join(tmp, `${p.id}.webp`);
@@ -95,9 +105,9 @@ async function main() {
       kind: 'hq',
       title: p.title,
       replaces: db.images[p.id]?.file,
-      source: page.ov ? ii.url : hqDownloadUrl(ii),
+      source: page.ov || page.off ? ii.url : hqDownloadUrl(ii),
       product: ii.descriptionurl,
-      credit: `${stripHtml(meta.Artist?.value) || '작성자 미상'}, ${page.ov ? sourceName(page.ov) : '위키미디어 공용'}, 배경 제거`,
+      credit: `${stripHtml(meta.Artist?.value) || '작성자 미상'}, ${page.ov ? sourceName(page.ov) : page.off ? 'Open Food Facts' : '위키미디어 공용'}, 배경 제거`,
       license: meta.LicenseShortName?.value ?? '',
       cutout: true,
       hq: q.ok,
