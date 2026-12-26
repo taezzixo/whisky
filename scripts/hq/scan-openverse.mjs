@@ -38,13 +38,22 @@ export function ovQueries(w) {
   return qs;
 }
 
+let gap = Number(process.env.OV_GAP_MS ?? 20000); // 익명 요청 한도가 낮아 20초에 한 번
 async function search(q) {
   const url = `${API}?q=${encodeURIComponent(q)}&license=by,by-sa,cc0,pdm&license_type=commercial,modification&excluded_source=wikimedia&page_size=20&mature=false`;
-  for (let t = 0; t < 4; t++) {
-    try { return await getJson(url, { tries: 1, timeoutMs: 30000, headers: { 'User-Agent': UA, Accept: 'application/json' } }); } catch (e) {
-      if (/429/.test(e.message)) { console.error('[ov] 요청 한도(429), 2분 쉼'); await sleep(120_000); continue; }
-      throw e;
+  for (let t = 0; t < 6; t++) {
+    const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' }, signal: AbortSignal.timeout(30000) });
+    if (res.ok) return res.json();
+    if (res.status === 429) {
+      const h = Object.fromEntries([...res.headers].filter(([k]) => /rate|retry/i.test(k)));
+      const wait = Math.min(Number(res.headers.get('retry-after') ?? 300), 3600);
+      console.error(`[ov] 요청 한도(429) ${JSON.stringify(h)} — ${wait}초 쉼`);
+      gap = Math.min(gap * 1.5, 90000);
+      if (Date.now() + wait * 1000 > DEADLINE - 20 * 60_000) break;
+      await sleep(wait * 1000);
+      continue;
     }
+    throw new Error(`HTTP ${res.status}`);
   }
   throw new Error('요청 한도가 풀리지 않음');
 }
@@ -69,7 +78,7 @@ async function main() {
       for (const q of ovQueries(w)) {
         const r = await search(q);
         for (const x of r?.results ?? []) seen.set(x.id, x);
-        await sleep(4000);
+        await sleep(gap);
         if (seen.size >= 8) break;
       }
     } catch (e) { console.error(`[ov] ${w.id}: ${e.message}`); out.notReached.push(w.id); stop = /한도/.test(e.message); continue; }
