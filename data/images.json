@@ -2930,7 +2930,10 @@
   "with-box": "병 옆에 상자",
   "mini": "미니어처 병",
   "hand": "손에 든 병",
-  "shelf": "진열대·주변 물건이 함께 나옴"
+  "shelf": "진열대·주변 물건이 함께 나옴",
+  "glare": "반사광 있음",
+  "lowres": "해상도 낮음",
+  "cut": "병 일부 잘림"
  },
  "removed": {
   "seed-aberlour-casg-annamh": {
