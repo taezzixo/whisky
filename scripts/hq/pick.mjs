@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // 라벨을 눈으로 확인해 고른 사진을 배경 제거해 검수 대기에 넣기 (2026-12-26 사용자 요청).
-// 입력: data/hq-pick.json { picks: [{ id, title: "File:…", by, at }] } — scripts/hq/scan.mjs 후보 중 사람(Claude)이 라벨로 제품명·연수를 확인한 것.
+// 입력: data/hq-pick.json { picks: [{ id, title: "File:…", by, at }] } 또는 Openverse 사진은 { id, ov: Openverse id, title } — scripts/hq/scan.mjs 후보 중 사람(Claude)이 라벨로 제품명·연수를 확인한 것.
 // 자유 라이선스인지 다시 확인하고, scripts/hq/cutout.py 로 배경을 지운다. 고화질 기준(hqQuality)을 못 넘으면 이유를 메모(note)로 남겨
 // 상태표에서 '사진은 맞지만 품질 낮음'으로 보이게 한다. 사이트는 바꾸지 않는다(승인은 scripts/review-images.mjs).
 import { spawn } from 'node:child_process';
@@ -12,7 +12,8 @@ import { createInterface } from 'node:readline';
 import { freeLicense, stripHtml } from '../lib/images.mjs';
 import { hqDownloadUrl, hqQuality, qualityNote } from '../lib/hq.mjs';
 import { addPending, emptyReview, REVIEW_DIR, reviewFile } from '../lib/review.mjs';
-import { getBuffer, getMediaWiki, UA } from '../sources/http.mjs';
+import { getBuffer, getJson, getMediaWiki, UA } from '../sources/http.mjs';
+import { ovLicense } from './scan-openverse.mjs';
 
 const PYTHON = process.env.HQ_PYTHON ?? 'python3';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -31,6 +32,9 @@ function startCutter() {
     close: () => py.stdin.end(),
   };
 }
+
+const SOURCES = { flickr: '플리커', geographorguk: 'Geograph' };
+const sourceName = (x) => SOURCES[x.source] ?? x.source_name ?? x.source ?? 'Openverse';
 
 async function info(titles) {
   const map = new Map();
@@ -56,18 +60,26 @@ async function main() {
   await mkdir(REVIEW_DIR, { recursive: true });
   db.noteKinds ??= {};
   Object.assign(db.noteKinds, { glare: db.noteKinds.glare ?? '반사광 있음', lowres: db.noteKinds.lowres ?? '해상도 낮음', cut: db.noteKinds.cut ?? '병 일부 잘림' });
-  const pages = await info([...new Set(todo.map((p) => p.title))]);
+  const pages = await info([...new Set(todo.filter((p) => !p.ov).map((p) => p.title))]);
+  // Openverse(플리커 등) 사진: 라이선스·작성자·원본 주소를 다시 물어 위키미디어 imageinfo 모양으로 맞춘다
+  for (const p of todo.filter((x) => x.ov)) {
+    try {
+      const x = await getJson(`https://api.openverse.org/v1/images/${p.ov}/`, { tries: 3, baseDelayMs: 10000, headers: { 'User-Agent': UA } });
+      pages.set(p.title, { ov: x, imageinfo: [{ url: x.url, width: x.width, height: x.height, descriptionurl: x.foreign_landing_url, extmetadata: { LicenseShortName: { value: ovLicense(x) }, Artist: { value: String(x.creator ?? '') } } }] });
+    } catch (e) { console.error(`[pick] Openverse ${p.ov}: ${e.message.slice(0, 60)}`); }
+    await sleep(3000);
+  }
   const cutter = startCutter();
   const lines = [];
   for (const p of todo) {
     const page = pages.get(p.title);
     const ii = page?.imageinfo?.[0];
     const meta = ii?.extmetadata ?? {};
-    if (!ii) { p.result = '위키미디어에서 파일을 찾지 못함'; lines.push(`- ${p.id}: ${p.result}`); continue; }
+    if (!ii) { p.result = p.ov ? 'Openverse에서 사진을 찾지 못함' : '위키미디어에서 파일을 찾지 못함'; lines.push(`- ${p.id}: ${p.result}`); continue; }
     if (!freeLicense(meta.LicenseShortName?.value)) { p.result = `자유 라이선스 아님(${meta.LicenseShortName?.value ?? '없음'})`; lines.push(`- ${p.id}: ${p.result}`); continue; }
     let buf;
     try {
-      buf = await getBuffer(hqDownloadUrl(ii), { tries: 3, baseDelayMs: 20000, timeoutMs: 60000, headers: { 'User-Agent': UA } });
+      buf = await getBuffer(page.ov ? ii.url : hqDownloadUrl(ii), { tries: 3, baseDelayMs: 20000, timeoutMs: 60000, headers: { 'User-Agent': UA } });
     } catch (e) { lines.push(`- ${p.id}: 내려받기 실패(${e.message.slice(0, 40)}), 다음에 다시`); continue; } finally { await sleep(2000); }
     const src = join(tmp, `${p.id}.img`);
     const out = join(tmp, `${p.id}.webp`);
@@ -83,9 +95,9 @@ async function main() {
       kind: 'hq',
       title: p.title,
       replaces: db.images[p.id]?.file,
-      source: hqDownloadUrl(ii),
+      source: page.ov ? ii.url : hqDownloadUrl(ii),
       product: ii.descriptionurl,
-      credit: `${stripHtml(meta.Artist?.value) || '작성자 미상'}, 위키미디어 공용, 배경 제거`,
+      credit: `${stripHtml(meta.Artist?.value) || '작성자 미상'}, ${page.ov ? sourceName(page.ov) : '위키미디어 공용'}, 배경 제거`,
       license: meta.LicenseShortName?.value ?? '',
       cutout: true,
       hq: q.ok,

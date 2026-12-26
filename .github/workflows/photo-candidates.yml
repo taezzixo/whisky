@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'scan = 후보 모으기, thumbs = 지난 scan 결과의 미리보기만 다시 받기(from_run), pick = 고른 사진 배경 제거 후 검수 대기 커밋'
+        description: 'scan = 후보 모으기(위키미디어), openverse = 후보 모으기(플리커 등 CC 사진 모음), thumbs = 지난 scan 결과의 미리보기만 다시 받기(from_run), pick = 고른 사진 배경 제거 후 검수 대기 커밋'
         default: 'scan'
       ids:
         description: 'scan 때 이 위스키만 (쉼표로 나눈 id). 비우면 사진 없음·내림 전체'
@@ -19,6 +19,9 @@ on:
       minutes:
         description: 'scan 시간 예산(분, 최대 330)'
         default: '150'
+      skip:
+        description: 'openverse 때 앞에서 건너뛸 위스키 수 (이어 찾기)'
+        default: '0'
       from_run:
         description: 'thumbs 때 scan 결과를 가져올 실행 번호(run id)'
         default: ''
@@ -39,6 +42,7 @@ jobs:
       COLLECTOR_CONTACT: ${{ vars.COLLECTOR_CONTACT }}
       HQ_ONLY: ${{ inputs.ids || '' }}
       HQ_MINUTES: ${{ inputs.minutes || '150' }}
+      OV_SKIP: ${{ inputs.skip || '0' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -51,6 +55,9 @@ jobs:
       - name: 후보 모으기
         if: ${{ inputs.mode == 'scan' }}
         run: node scripts/hq/scan.mjs
+      - name: 후보 모으기 (Openverse)
+        if: ${{ inputs.mode == 'openverse' }}
+        run: node scripts/hq/scan-openverse.mjs
       - name: 지난 scan 결과 받기
         if: ${{ inputs.mode == 'thumbs' }}
         uses: actions/download-artifact@v4
@@ -63,7 +70,7 @@ jobs:
         if: ${{ inputs.mode == 'thumbs' }}
         run: node scripts/hq/thumbs.mjs
       - name: 후보를 photo-scan 브랜치에 올리기 (사이트·main 과 무관, Claude 가 git 으로 받아 라벨을 봄)
-        if: ${{ (inputs.mode == 'scan' || inputs.mode == 'thumbs') && always() }}
+        if: ${{ (inputs.mode == 'scan' || inputs.mode == 'openverse' || inputs.mode == 'thumbs') && always() }}
         run: |
           [ -f scan/scan.json ] || exit 0
           cd scan
@@ -73,7 +80,7 @@ jobs:
           git add -A && git commit -q -m "라벨 확인 후보 $(TZ=Asia/Seoul date +%F)"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" photo-scan:photo-scan
       - name: 후보 올리기 (아티팩트, 14일 보관)
-        if: ${{ (inputs.mode == 'scan' || inputs.mode == 'thumbs') && always() }}
+        if: ${{ (inputs.mode == 'scan' || inputs.mode == 'openverse' || inputs.mode == 'thumbs') && always() }}
         uses: actions/upload-artifact@v4
         with:
           name: photo-candidates
