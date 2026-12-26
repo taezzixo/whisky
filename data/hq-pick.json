@@ -583,7 +583,7 @@
    "label": "Arthur Bell & Sons Bell's Original",
    "by": "Claude 라벨 확인 (Open Food Facts)",
    "at": "2026-12-27",
-   "result": "검수 대기(품질 낮음: 반사 얼룩 2.38%)"
+   "result": "배경 제거 뒤 확인: 병 몸통 라벨만 크게 잘려 병 모양이 안 보임 — 다른 사진이 필요"
   },
   {
    "id": "seed-clan-campbell",
@@ -628,7 +628,7 @@
    "label": "The GLENTURRET TRIPLE WOOD",
    "by": "Claude 라벨 확인 (Open Food Facts)",
    "at": "2026-12-27",
-   "result": "검수 대기(품질 낮음: 날아간 부분 18.61%, 반사 얼룩 73.7%, 병 높이 122px)"
+   "result": "배경 제거 뒤 확인: 사진이 너무 작아(병 높이 122px) 라벨만 남음 — 다른 사진이 필요"
   },
   {
    "id": "seed-jack-daniels-triple-mash",

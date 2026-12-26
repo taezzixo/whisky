@@ -284,22 +284,6 @@
    "h": 1000,
    "at": "2026-12-26"
   },
-  "seed-bells-original": {
-   "file": "data/review-img/bells-original.webp",
-   "kind": "hq",
-   "title": "OFF 5000387905634",
-   "source": "https://images.openfoodfacts.org/images/products/500/038/790/5634/front_ru.6.full.jpg",
-   "product": "https://world.openfoodfacts.org/product/5000387905634",
-   "credit": "Open Food Facts 기여자, Open Food Facts, 배경 제거",
-   "license": "CC BY-SA 3.0",
-   "cutout": true,
-   "hq": false,
-   "note": "glare",
-   "labelChecked": "2026-12-27",
-   "w": 520,
-   "h": 1000,
-   "at": "2026-12-26"
-  },
   "seed-clan-campbell": {
    "file": "data/review-img/clan-campbell.webp",
    "kind": "hq",
@@ -362,22 +346,6 @@
    "labelChecked": "2026-12-27",
    "w": 268,
    "h": 1000,
-   "at": "2026-12-26"
-  },
-  "seed-glenturret-triple-wood": {
-   "file": "data/review-img/glenturret-triple-wood.webp",
-   "kind": "hq",
-   "title": "OFF 5060768210610",
-   "source": "https://images.openfoodfacts.org/images/products/506/076/821/0610/front_de.3.full.jpg",
-   "product": "https://world.openfoodfacts.org/product/5060768210610",
-   "credit": "Open Food Facts 기여자, Open Food Facts, 배경 제거",
-   "license": "CC BY-SA 3.0",
-   "cutout": true,
-   "hq": false,
-   "note": "glare",
-   "labelChecked": "2026-12-27",
-   "w": 65,
-   "h": 126,
    "at": "2026-12-26"
   },
   "seed-jack-daniels-triple-mash": {
