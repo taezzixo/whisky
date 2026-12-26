@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T13:42:21.574Z",
+ "at": "2026-12-26T02:14:28.791Z",
  "items": [
   {
    "id": "seed-aberlour-12",
@@ -483,6 +483,26 @@
    }
   },
   {
+   "id": "seed-gentleman-jack",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/gentleman-jack-450.webp",
+     "w": 238,
+     "h": 450
+    },
+    {
+     "file": "img/w/gentleman-jack-1000.webp",
+     "w": 528,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
    "id": "seed-glen-scotia-victoriana",
    "ok": true,
    "mode": "trim",
@@ -806,6 +826,26 @@
     "coverage": 0.805,
     "srcH": 400
    }
+  },
+  {
+   "id": "seed-knockando-12",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "with-box",
+   "sizes": [
+    {
+     "file": "img/w/knockando-12-450.webp",
+     "w": 236,
+     "h": 450
+    },
+    {
+     "file": "img/w/knockando-12-1000.webp",
+     "w": 524,
+     "h": 1000
+    }
+   ],
+   "metrics": null
   },
   {
    "id": "seed-lagavulin-16",

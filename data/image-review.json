@@ -1,37 +1,5 @@
 {
- "pending": {
-  "seed-knockando-12": {
-   "file": "data/review-img/knockando-12.webp",
-   "kind": "hq",
-   "title": "File:Knockando 12yrs Whisky Bottle.jpg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Knockando_12yrs_Whisky_Bottle.jpg/1280px-Knockando_12yrs_Whisky_Bottle.jpg",
-   "product": "https://commons.wikimedia.org/wiki/File:Knockando_12yrs_Whisky_Bottle.jpg",
-   "credit": "Iwoelbern, 위키미디어 공용, 배경 제거",
-   "license": "CC BY-SA 4.0",
-   "cutout": true,
-   "hq": true,
-   "w": 524,
-   "h": 1000,
-   "at": "2026-12-25",
-   "note": "with-box",
-   "checked": "2026-12-26 Claude가 라벨 확인: Knockando Season 12 years — 맞는 제품, 원통 상자가 같이 찍혀 승인하면 품질 낮음"
-  },
-  "seed-gentleman-jack": {
-   "file": "data/review-img/gentleman-jack.webp",
-   "kind": "hq",
-   "title": "File:W2419-JackDaniels GentlemanJack 70 4255.JPG",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/W2419-JackDaniels_GentlemanJack_70_4255.JPG/1280px-W2419-JackDaniels_GentlemanJack_70_4255.JPG",
-   "product": "https://commons.wikimedia.org/wiki/File:W2419-JackDaniels_GentlemanJack_70_4255.JPG",
-   "credit": "Llann Wé², 위키미디어 공용, 배경 제거",
-   "license": "CC BY-SA 4.0",
-   "cutout": true,
-   "hq": true,
-   "w": 528,
-   "h": 1000,
-   "at": "2026-12-25",
-   "checked": "2026-12-26 Claude가 라벨 확인: Jack Daniel's Gentleman Jack — 맞는 제품, 병 하나"
-  }
- },
+ "pending": {},
  "decided": [
   {
    "id": "seed-glenmorangie-lasanta",
@@ -60,6 +28,18 @@
    "title": "File:\"Black & White\" scotch whisky \"James Buchanan & Co., Ltd.\" 1908 ad from the United States - The World almanac and encyclopedia (IA worldalmanacency1908newy) (page 1004 crop).jpg",
    "at": "2026-12-25",
    "why": "1908년 광고 그림이라 실제 병 사진이 아님"
+  },
+  {
+   "id": "seed-gentleman-jack",
+   "decision": "approved",
+   "title": "File:W2419-JackDaniels GentlemanJack 70 4255.JPG",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-knockando-12",
+   "decision": "approved",
+   "title": "File:Knockando 12yrs Whisky Bottle.jpg",
+   "at": "2026-12-26"
   }
  ]
 }
