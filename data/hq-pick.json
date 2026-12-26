@@ -656,6 +656,38 @@
    "by": "Claude 라벨 확인 (Open Food Facts)",
    "at": "2026-12-27",
    "result": "검수 대기(품질 낮음: 날아간 부분 1.74%, 반사 얼룩 20.18%, 병 높이 899px, 가장자리에서 잘림)"
+  },
+  {
+   "id": "seed-crown-royal-black",
+   "off": "0082000750437",
+   "title": "OFF 0082000750437",
+   "label": "Crown Royal Black",
+   "by": "Claude 라벨 확인 (Open Food Facts)",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-glenfiddich-15-distillery-edition",
+   "off": "5010327325224",
+   "title": "OFF 5010327325224",
+   "label": "Glenfiddich 15 Years Old Distillery Edition Single Malt Scotch Whisky",
+   "by": "Claude 라벨 확인 (Open Food Facts)",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-jameson-caskmates-ipa",
+   "off": "5011007025960",
+   "title": "OFF 5011007025960",
+   "label": "Jameson Jameson Caskmates",
+   "by": "Claude 라벨 확인 (Open Food Facts)",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-alberta-premium",
+   "off": "0777680001916",
+   "title": "OFF 0777680001916",
+   "label": "Alberta Premium Canadian Rye Whisky",
+   "by": "Claude 라벨 확인 (Open Food Facts)",
+   "at": "2026-12-27"
   }
  ]
 }
