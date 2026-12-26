@@ -1916,21 +1916,1473 @@
     }
    ],
    "formatted": "2026-12-26"
+  },
+  "seed-jim-beam-white": {
+   "file": "img/w/jim-beam-white-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Jim_Beam_White_Label.jpg/1280px-Jim_Beam_White_Label.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Jim_Beam_White_Label.jpg",
+   "credit": "Felix Stember, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 303,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/jim-beam-white-450.webp",
+     "w": 136,
+     "h": 450
+    },
+    {
+     "file": "img/w/jim-beam-white-1000.webp",
+     "w": 303,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-makers-mark": {
+   "file": "img/w/makers-mark-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Maker%27s_Mark_Kentucky_Straight_Bourbon_Whisky_%2852927666607%29.jpg/1280px-Maker%27s_Mark_Kentucky_Straight_Bourbon_Whisky_%2852927666607%29.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Maker%27s_Mark_Kentucky_Straight_Bourbon_Whisky_(52927666607).jpg",
+   "credit": "David, 위키미디어 공용, 배경 제거",
+   "license": "CC BY 2.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 397,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/makers-mark-450.webp",
+     "w": 179,
+     "h": 450
+    },
+    {
+     "file": "img/w/makers-mark-1000.webp",
+     "w": 397,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-balvenie-14-caribbean": {
+   "file": "img/w/balvenie-14-caribbean-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/1/12/Balvenie_14.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Balvenie_14.jpg",
+   "credit": "Thomon, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 326,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/balvenie-14-caribbean-450.webp",
+     "w": 147,
+     "h": 450
+    },
+    {
+     "file": "img/w/balvenie-14-caribbean-1000.webp",
+     "w": 326,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-glenmorangie-original": {
+   "file": "img/w/glenmorangie-original-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Glenmorangie_10.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Glenmorangie_10.jpg",
+   "credit": "Nebydlogop, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-26",
+   "w": 273,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/glenmorangie-original-450.webp",
+     "w": 123,
+     "h": 450
+    },
+    {
+     "file": "img/w/glenmorangie-original-1000.webp",
+     "w": 273,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-dalmore-12": {
+   "file": "img/w/dalmore-12-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Dalmore_12yo.jpg/1280px-Dalmore_12yo.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Dalmore_12yo.jpg",
+   "credit": "Keeezawa, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-26",
+   "w": 390,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/dalmore-12-450.webp",
+     "w": 176,
+     "h": 450
+    },
+    {
+     "file": "img/w/dalmore-12-1000.webp",
+     "w": 390,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-26"
+  },
+  "seed-johnnie-walker-gold": {
+   "file": "img/w/johnnie-walker-gold-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Johnnie_Walker_Gold_Label_Reserve.jpg/1280px-Johnnie_Walker_Gold_Label_Reserve.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Gold_Label_Reserve.jpg",
+   "credit": "Iceman7840, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 702,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/johnnie-walker-gold-450.webp",
+     "w": 316,
+     "h": 450
+    },
+    {
+     "file": "img/w/johnnie-walker-gold-1000.webp",
+     "w": 702,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "덩어리 2개, 병이 사진 밖으로 잘림"
+  },
+  "seed-johnnie-walker-green-15": {
+   "file": "img/w/johnnie-walker-green-15-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Johnnie_Walker_Greenlabel15yo.jpg/1280px-Johnnie_Walker_Greenlabel15yo.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Greenlabel15yo.jpg",
+   "credit": "Keeezawa, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 239,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/johnnie-walker-green-15-450.webp",
+     "w": 108,
+     "h": 450
+    },
+    {
+     "file": "img/w/johnnie-walker-green-15-1000.webp",
+     "w": 239,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-royal-salute-21": {
+   "file": "img/w/royal-salute-21-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Royal_Salute_scotch_whiskey.jpg/1280px-Royal_Salute_scotch_whiskey.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Royal_Salute_scotch_whiskey.jpg",
+   "credit": "Amitbalani, 위키미디어 공용, 배경 제거",
+   "license": "CC0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 478,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/royal-salute-21-450.webp",
+     "w": 215,
+     "h": 450
+    },
+    {
+     "file": "img/w/royal-salute-21-1000.webp",
+     "w": 478,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-glenkinchie-12": {
+   "file": "img/w/glenkinchie-12-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Glenkinchie12.jpg/1280px-Glenkinchie12.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Glenkinchie12.jpg",
+   "credit": "Tasma3197, 위키미디어 공용, 배경 제거",
+   "license": "CC BY 3.0",
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-26",
+   "w": 326,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/glenkinchie-12-450.webp",
+     "w": 147,
+     "h": 450
+    },
+    {
+     "file": "img/w/glenkinchie-12-1000.webp",
+     "w": 326,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-knob-creek-9": {
+   "file": "img/w/knob-creek-9-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Knob_Creek_bottle2.JPG/1280px-Knob_Creek_bottle2.JPG",
+   "product": "https://commons.wikimedia.org/wiki/File:Knob_Creek_bottle2.JPG",
+   "credit": "LittleGun, 위키미디어 공용, 배경 제거",
+   "license": "Public domain",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-26",
+   "w": 450,
+   "h": 999,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/knob-creek-9-450.webp",
+     "w": 203,
+     "h": 450
+    },
+    {
+     "file": "img/w/knob-creek-9-1000.webp",
+     "w": 450,
+     "h": 999
+    }
+   ],
+   "formatted": "2026-12-26"
+  },
+  "seed-kavalan-classic": {
+   "file": "img/w/kavalan-classic-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Kavalan_single_malt_whiskey.jpg/1280px-Kavalan_single_malt_whiskey.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Kavalan_single_malt_whiskey.jpg",
+   "credit": "othree, 위키미디어 공용, 배경 제거",
+   "license": "CC BY 2.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 288,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/kavalan-classic-450.webp",
+     "w": 130,
+     "h": 450
+    },
+    {
+     "file": "img/w/kavalan-classic-1000.webp",
+     "w": 288,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-speyburn-10": {
+   "file": "img/w/speyburn-10-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Whisky_Speyburn_Stepro.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Whisky_Speyburn_Stepro.jpg",
+   "credit": "Steffen Prößdorf, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0 de",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-26",
+   "w": 268,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/speyburn-10-450.webp",
+     "w": 121,
+     "h": 450
+    },
+    {
+     "file": "img/w/speyburn-10-1000.webp",
+     "w": 268,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-26"
+  },
+  "seed-aberfeldy-12": {
+   "file": "img/w/aberfeldy-12-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Aberfeldy12.png/1280px-Aberfeldy12.png",
+   "product": "https://commons.wikimedia.org/wiki/File:Aberfeldy12.png",
+   "credit": "Numitr0n, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 931,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/aberfeldy-12-450.webp",
+     "w": 419,
+     "h": 450
+    },
+    {
+     "file": "img/w/aberfeldy-12-1000.webp",
+     "w": 931,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림, 비율 0.97"
+  },
+  "seed-tomatin-12": {
+   "file": "img/w/tomatin-12-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Whisky_Tomatin_Stepro.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Whisky_Tomatin_Stepro.jpg",
+   "credit": "Steffen Prößdorf, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0 de",
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-26",
+   "w": 266,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/tomatin-12-450.webp",
+     "w": 120,
+     "h": 450
+    },
+    {
+     "file": "img/w/tomatin-12-1000.webp",
+     "w": 266,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-talisker-18": {
+   "file": "img/w/talisker-18-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/6/65/Talisker_Isle_of_Skye_Single_Malt_Whisky_aged_18_years.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Talisker_Isle_of_Skye_Single_Malt_Whisky_aged_18_years.jpg",
+   "credit": "Look Sharp!, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-26",
+   "w": 257,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/talisker-18-450.webp",
+     "w": 116,
+     "h": 450
+    },
+    {
+     "file": "img/w/talisker-18-1000.webp",
+     "w": 257,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-jura-10": {
+   "file": "img/w/jura-10-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Jura_Single_Malt_Whisky_10_years_old.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Jura_Single_Malt_Whisky_10_years_old.jpg",
+   "credit": "Look Sharp!, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-26",
+   "w": 411,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/jura-10-450.webp",
+     "w": 185,
+     "h": 450
+    },
+    {
+     "file": "img/w/jura-10-1000.webp",
+     "w": 411,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-bowmore-15": {
+   "file": "img/w/bowmore-15-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Bowmore_15yo.jpg/1280px-Bowmore_15yo.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Bowmore_15yo.jpg",
+   "credit": "Keeezawa, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 241,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/bowmore-15-450.webp",
+     "w": 108,
+     "h": 450
+    },
+    {
+     "file": "img/w/bowmore-15-1000.webp",
+     "w": 241,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-kilchoman-sanaig": {
+   "file": "img/w/kilchoman-sanaig-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kilchoman_Sanaig_0061.jpg/1280px-Kilchoman_Sanaig_0061.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Kilchoman_Sanaig_0061.jpg",
+   "credit": "HReuter, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 428,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/kilchoman-sanaig-450.webp",
+     "w": 193,
+     "h": 450
+    },
+    {
+     "file": "img/w/kilchoman-sanaig-1000.webp",
+     "w": 428,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-bruichladdich-islay-barley": {
+   "file": "img/w/bruichladdich-islay-barley-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Bruichladdich_Islay_Barley_2007_Single_Malt_Scotch_Whisky.jpg/1280px-Bruichladdich_Islay_Barley_2007_Single_Malt_Scotch_Whisky.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Bruichladdich_Islay_Barley_2007_Single_Malt_Scotch_Whisky.jpg",
+   "credit": "Bruichladdich Distillery, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 714,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/bruichladdich-islay-barley-450.webp",
+     "w": 321,
+     "h": 450
+    },
+    {
+     "file": "img/w/bruichladdich-islay-barley-1000.webp",
+     "w": 714,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-auchentoshan-12": {
+   "file": "img/w/auchentoshan-12-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Auchentoshan_12.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Auchentoshan_12.jpg",
+   "credit": "Nebydlogop, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-26",
+   "w": 283,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/auchentoshan-12-450.webp",
+     "w": 127,
+     "h": 450
+    },
+    {
+     "file": "img/w/auchentoshan-12-1000.webp",
+     "w": 283,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-jameson-caskmates-stout": {
+   "file": "img/w/jameson-caskmates-stout-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Jameson_Cascmates_Stout_edition_-_aged_in_craft_beer_barrels_-Irish_Whisky.jpg/1280px-Jameson_Cascmates_Stout_edition_-_aged_in_craft_beer_barrels_-Irish_Whisky.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Jameson_Cascmates_Stout_edition_-_aged_in_craft_beer_barrels_-Irish_Whisky.jpg",
+   "credit": "Datenralfi, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0 de",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 261,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/jameson-caskmates-stout-450.webp",
+     "w": 117,
+     "h": 450
+    },
+    {
+     "file": "img/w/jameson-caskmates-stout-1000.webp",
+     "w": 261,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-bushmills-10": {
+   "file": "img/w/bushmills-10-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Bushmills_10_Years_Old_Single_Malt.JPG/1280px-Bushmills_10_Years_Old_Single_Malt.JPG",
+   "product": "https://commons.wikimedia.org/wiki/File:Bushmills_10_Years_Old_Single_Malt.JPG",
+   "credit": "Datenralfi, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "hq": false,
+   "note": "multi",
+   "labelChecked": "2026-12-26",
+   "w": 309,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/bushmills-10-450.webp",
+     "w": 139,
+     "h": 450
+    },
+    {
+     "file": "img/w/bushmills-10-1000.webp",
+     "w": 309,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26"
+  },
+  "seed-bushmills-16": {
+   "file": "img/w/bushmills-16-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Bushmills_16.jpg/1280px-Bushmills_16.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Bushmills_16.jpg",
+   "credit": "Pastorius, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-26",
+   "w": 480,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/bushmills-16-450.webp",
+     "w": 216,
+     "h": 450
+    },
+    {
+     "file": "img/w/bushmills-16-1000.webp",
+     "w": 480,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-kilbeggan": {
+   "file": "img/w/kilbeggan-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Kilbeggan%27s_whiskey_bottle.jpg/1280px-Kilbeggan%27s_whiskey_bottle.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Kilbeggan%27s_whiskey_bottle.jpg",
+   "credit": "Blackrock78 at English Wikipedia, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 264,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/kilbeggan-450.webp",
+     "w": 119,
+     "h": 450
+    },
+    {
+     "file": "img/w/kilbeggan-1000.webp",
+     "w": 264,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-jim-beam-black": {
+   "file": "img/w/jim-beam-black-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Bottle_of_Jim_Beam_Black_in_Oulu_Jan2009.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Bottle_of_Jim_Beam_Black_in_Oulu_Jan2009.jpg",
+   "credit": "Methem (Mikko J. Putkonen), 위키미디어 공용, 배경 제거",
+   "license": "Public domain",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 311,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/jim-beam-black-450.webp",
+     "w": 140,
+     "h": 450
+    },
+    {
+     "file": "img/w/jim-beam-black-1000.webp",
+     "w": 311,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-knob-creek-rye": {
+   "file": "img/w/knob-creek-rye-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Knob_Creek_Rye_Whiskey_%2851916405398%29.jpg/1280px-Knob_Creek_Rye_Whiskey_%2851916405398%29.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Knob_Creek_Rye_Whiskey_(51916405398).jpg",
+   "credit": "David, 위키미디어 공용, 배경 제거",
+   "license": "CC BY 2.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 447,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/knob-creek-rye-450.webp",
+     "w": 201,
+     "h": 450
+    },
+    {
+     "file": "img/w/knob-creek-rye-1000.webp",
+     "w": 447,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-bookers": {
+   "file": "img/w/bookers-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bookers.JPG/1280px-Bookers.JPG",
+   "product": "https://commons.wikimedia.org/wiki/File:Bookers.JPG",
+   "credit": "Craiglduncan, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-26",
+   "w": 512,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/bookers-450.webp",
+     "w": 230,
+     "h": 450
+    },
+    {
+     "file": "img/w/bookers-1000.webp",
+     "w": 512,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-wild-turkey-rare-breed": {
+   "file": "img/w/wild-turkey-rare-breed-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Wild_Turkey_Rare_Breed.jpg/1280px-Wild_Turkey_Rare_Breed.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Wild_Turkey_Rare_Breed.jpg",
+   "credit": "Craiglduncan at English Wikipedia, 위키미디어 공용, 배경 제거",
+   "license": "CC0",
+   "hq": false,
+   "note": "multi",
+   "labelChecked": "2026-12-26",
+   "w": 385,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/wild-turkey-rare-breed-450.webp",
+     "w": 173,
+     "h": 450
+    },
+    {
+     "file": "img/w/wild-turkey-rare-breed-1000.webp",
+     "w": 385,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26"
+  },
+  "seed-elijah-craig-small-batch": {
+   "file": "img/w/elijah-craig-small-batch-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Elijah_Craig_Small_Batch_Kentucky_Straight_Bourbon_Whiskey_%2852089679615%29.jpg/1280px-Elijah_Craig_Small_Batch_Kentucky_Straight_Bourbon_Whiskey_%2852089679615%29.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Elijah_Craig_Small_Batch_Kentucky_Straight_Bourbon_Whiskey_(52089679615).jpg",
+   "credit": "David, 위키미디어 공용, 배경 제거",
+   "license": "CC BY 2.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 405,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/elijah-craig-small-batch-450.webp",
+     "w": 182,
+     "h": 450
+    },
+    {
+     "file": "img/w/elijah-craig-small-batch-1000.webp",
+     "w": 405,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-evan-williams-black": {
+   "file": "img/w/evan-williams-black-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Evan_Williams.JPG/1280px-Evan_Williams.JPG",
+   "product": "https://commons.wikimedia.org/wiki/File:Evan_Williams.JPG",
+   "credit": "Craiglduncan, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-26",
+   "w": 527,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/evan-williams-black-450.webp",
+     "w": 237,
+     "h": 450
+    },
+    {
+     "file": "img/w/evan-williams-black-1000.webp",
+     "w": 527,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-four-roses-bourbon": {
+   "file": "img/w/four-roses-bourbon-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Four_Roses_Bourbon.jpg/1280px-Four_Roses_Bourbon.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Four_Roses_Bourbon.jpg",
+   "credit": "King4120, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "cutout": true,
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 281,
+   "h": 686,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/four-roses-bourbon-450.webp",
+     "w": 184,
+     "h": 450
+    },
+    {
+     "file": "img/w/four-roses-bourbon-1000.webp",
+     "w": 281,
+     "h": 686
+    }
+   ],
+   "formatted": "2026-12-26"
+  },
+  "seed-old-overholt": {
+   "file": "img/w/old-overholt-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/A_bottle_of_Old_Overholt_Straight_Rye_Whiskey.jpg/1280px-A_bottle_of_Old_Overholt_Straight_Rye_Whiskey.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:A_bottle_of_Old_Overholt_Straight_Rye_Whiskey.jpg",
+   "credit": "User:kzirkel, 위키미디어 공용, 배경 제거",
+   "license": "CC0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 285,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/old-overholt-450.webp",
+     "w": 128,
+     "h": 450
+    },
+    {
+     "file": "img/w/old-overholt-1000.webp",
+     "w": 285,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-yamazaki-dr": {
+   "file": "img/w/yamazaki-dr-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Yamazaki_NA_180ml_%28cropped%29.jpg/1280px-Yamazaki_NA_180ml_%28cropped%29.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Yamazaki_NA_180ml_(cropped).jpg",
+   "credit": "Keeezawa, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-26",
+   "w": 315,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/yamazaki-dr-450.webp",
+     "w": 142,
+     "h": 450
+    },
+    {
+     "file": "img/w/yamazaki-dr-1000.webp",
+     "w": 315,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-26"
+  },
+  "seed-paul-john-brilliance": {
+   "file": "img/w/paul-john-brilliance-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Paul_John_Brilliance.png",
+   "product": "https://commons.wikimedia.org/wiki/File:Paul_John_Brilliance.png",
+   "credit": "John Distilleries, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 466,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/paul-john-brilliance-450.webp",
+     "w": 210,
+     "h": 450
+    },
+    {
+     "file": "img/w/paul-john-brilliance-1000.webp",
+     "w": 466,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-paul-john-bold": {
+   "file": "img/w/paul-john-bold-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/7/79/Bold_Single_Malt_Whisky_from_Paul_John.png",
+   "product": "https://commons.wikimedia.org/wiki/File:Bold_Single_Malt_Whisky_from_Paul_John.png",
+   "credit": "John Distilleries, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 540,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/paul-john-bold-450.webp",
+     "w": 243,
+     "h": 450
+    },
+    {
+     "file": "img/w/paul-john-bold-1000.webp",
+     "w": 540,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-crown-royal-northern-harvest": {
+   "file": "img/w/crown-royal-northern-harvest-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Crown_Royal_Northern_Harvest_Rye_%2823997149539%29.jpg/1280px-Crown_Royal_Northern_Harvest_Rye_%2823997149539%29.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Crown_Royal_Northern_Harvest_Rye_(23997149539).jpg",
+   "credit": "David, 위키미디어 공용, 배경 제거",
+   "license": "CC BY 2.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 653,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/crown-royal-northern-harvest-450.webp",
+     "w": 294,
+     "h": 450
+    },
+    {
+     "file": "img/w/crown-royal-northern-harvest-1000.webp",
+     "w": 653,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-cragganmore-distillers-edition": {
+   "file": "img/w/cragganmore-distillers-edition-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/30/Cragganmore_bootle.JPG",
+   "product": "https://commons.wikimedia.org/wiki/File:Cragganmore_bootle.JPG",
+   "credit": "Blueye, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-26",
+   "w": 576,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/cragganmore-distillers-edition-450.webp",
+     "w": 259,
+     "h": 450
+    },
+    {
+     "file": "img/w/cragganmore-distillers-edition-1000.webp",
+     "w": 576,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림, 배경이 거의 남음"
+  },
+  "seed-tomatin-14-port": {
+   "file": "img/w/tomatin-14-port-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Tomatin_14.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Tomatin_14.jpg",
+   "credit": "Thomon, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-26",
+   "w": 349,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/tomatin-14-port-450.webp",
+     "w": 157,
+     "h": 450
+    },
+    {
+     "file": "img/w/tomatin-14-port-1000.webp",
+     "w": 349,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-loch-lomond-original": {
+   "file": "img/w/loch-lomond-original-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Loch_Lomond%2C_whisky.jpg/1280px-Loch_Lomond%2C_whisky.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Loch_Lomond,_whisky.jpg",
+   "credit": "Toxophilus, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-26",
+   "w": 285,
+   "h": 999,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/loch-lomond-original-450.webp",
+     "w": 128,
+     "h": 450
+    },
+    {
+     "file": "img/w/loch-lomond-original-1000.webp",
+     "w": 285,
+     "h": 999
+    }
+   ],
+   "formatted": "2026-12-26"
+  },
+  "seed-black-and-white": {
+   "file": "img/w/black-and-white-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Black_%26_White_%28whisky%29_bottle_01.jpg/1280px-Black_%26_White_%28whisky%29_bottle_01.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Black_%26_White_(whisky)_bottle_01.jpg",
+   "credit": "Pinakpani, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 486,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/black-and-white-450.webp",
+     "w": 219,
+     "h": 450
+    },
+    {
+     "file": "img/w/black-and-white-1000.webp",
+     "w": 486,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "덩어리 2개, 채움 0.416, 비율 1.078"
+  },
+  "seed-paul-john-edited": {
+   "file": "img/w/paul-john-edited-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Edited_Single_Malt_Whisky_from_Paul_John.png",
+   "product": "https://commons.wikimedia.org/wiki/File:Edited_Single_Malt_Whisky_from_Paul_John.png",
+   "credit": "John Distilleries, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 468,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/paul-john-edited-450.webp",
+     "w": 211,
+     "h": 450
+    },
+    {
+     "file": "img/w/paul-john-edited-1000.webp",
+     "w": 468,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-aberlour-10": {
+   "file": "img/w/aberlour-10-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Aberlour_bottle.jpg/1280px-Aberlour_bottle.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Aberlour_bottle.jpg",
+   "credit": "Clément Bucco-Lechat, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-26",
+   "w": 250,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/aberlour-10-450.webp",
+     "w": 112,
+     "h": 450
+    },
+    {
+     "file": "img/w/aberlour-10-1000.webp",
+     "w": 250,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-26"
+  },
+  "seed-laphroaig-triple-wood": {
+   "file": "img/w/laphroaig-triple-wood-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Laphroaig_Triple_Wood.jpg/1280px-Laphroaig_Triple_Wood.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Laphroaig_Triple_Wood.jpg",
+   "credit": "Lord van Tasm, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 481,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/laphroaig-triple-wood-450.webp",
+     "w": 216,
+     "h": 450
+    },
+    {
+     "file": "img/w/laphroaig-triple-wood-1000.webp",
+     "w": 481,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-bruichladdich-bere-barley": {
+   "file": "img/w/bruichladdich-bere-barley-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Bruichladdich_Bere_Barley_2006_Islay_Single_Malt_Scotch_Whisky.jpg/1280px-Bruichladdich_Bere_Barley_2006_Islay_Single_Malt_Scotch_Whisky.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Bruichladdich_Bere_Barley_2006_Islay_Single_Malt_Scotch_Whisky.jpg",
+   "credit": "Bruichladdich Distillery, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 442,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/bruichladdich-bere-barley-450.webp",
+     "w": 199,
+     "h": 450
+    },
+    {
+     "file": "img/w/bruichladdich-bere-barley-1000.webp",
+     "w": 442,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-auchroisk-10": {
+   "file": "img/w/auchroisk-10-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Auchroisk10yo.jpg/1280px-Auchroisk10yo.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Auchroisk10yo.jpg",
+   "credit": "Keeezawa, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-26",
+   "w": 247,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/auchroisk-10-450.webp",
+     "w": 111,
+     "h": 450
+    },
+    {
+     "file": "img/w/auchroisk-10-1000.webp",
+     "w": 247,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-26"
+  },
+  "seed-glen-scotia-campbeltown-harbour": {
+   "file": "img/w/glen-scotia-campbeltown-harbour-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Glenscotia_campbeltown_harbour.jpg/1280px-Glenscotia_campbeltown_harbour.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Glenscotia_campbeltown_harbour.jpg",
+   "credit": "Keeezawa, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-26",
+   "w": 244,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/glen-scotia-campbeltown-harbour-450.webp",
+     "w": 110,
+     "h": 450
+    },
+    {
+     "file": "img/w/glen-scotia-campbeltown-harbour-1000.webp",
+     "w": 244,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-26"
+  },
+  "seed-ancient-age": {
+   "file": "img/w/ancient-age-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Ancient_Age.JPG/1280px-Ancient_Age.JPG",
+   "product": "https://commons.wikimedia.org/wiki/File:Ancient_Age.JPG",
+   "credit": "Craiglduncan, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-26",
+   "w": 603,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/ancient-age-450.webp",
+     "w": 271,
+     "h": 450
+    },
+    {
+     "file": "img/w/ancient-age-1000.webp",
+     "w": 603,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-elijah-craig-rye": {
+   "file": "img/w/elijah-craig-rye-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Elijah_Craig_Straight_Rye_Whiskey_%2851993102285%29.jpg/1280px-Elijah_Craig_Straight_Rye_Whiskey_%2851993102285%29.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Elijah_Craig_Straight_Rye_Whiskey_(51993102285).jpg",
+   "credit": "David, 위키미디어 공용, 배경 제거",
+   "license": "CC BY 2.0",
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-26",
+   "w": 403,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/elijah-craig-rye-450.webp",
+     "w": 181,
+     "h": 450
+    },
+    {
+     "file": "img/w/elijah-craig-rye-1000.webp",
+     "w": 403,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-black-velvet": {
+   "file": "img/w/black-velvet-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Black_Velvet_Canadian_Whisky.jpg/1280px-Black_Velvet_Canadian_Whisky.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Black_Velvet_Canadian_Whisky.jpg",
+   "credit": "Craiglduncan at English Wikipedia, 위키미디어 공용, 배경 제거",
+   "license": "CC BY 3.0",
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-26",
+   "w": 447,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/black-velvet-450.webp",
+     "w": 201,
+     "h": 450
+    },
+    {
+     "file": "img/w/black-velvet-1000.webp",
+     "w": 447,
+     "h": 1000
+    }
+   ],
+   "bg": true,
+   "formatted": "2026-12-26",
+   "bgWhy": "병이 사진 밖으로 잘림"
+  },
+  "seed-arran-barrel-reserve": {
+   "file": "img/w/arran-barrel-reserve-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/The_Arran%2C_whisky.jpg/1280px-The_Arran%2C_whisky.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:The_Arran,_whisky.jpg",
+   "credit": "Toxophilus, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-26",
+   "w": 323,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/arran-barrel-reserve-450.webp",
+     "w": 145,
+     "h": 450
+    },
+    {
+     "file": "img/w/arran-barrel-reserve-1000.webp",
+     "w": 323,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-26"
+  },
+  "seed-grants-family-reserve": {
+   "file": "img/w/grants-family-reserve-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Grant%27s_Whisky_01.jpg/1280px-Grant%27s_Whisky_01.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Grant%27s_Whisky_01.jpg",
+   "credit": "BzDo, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-26",
+   "w": 260,
+   "h": 1000,
+   "at": "2026-12-26",
+   "reviewed": "2026-12-26",
+   "sizes": [
+    {
+     "file": "img/w/grants-family-reserve-450.webp",
+     "w": 117,
+     "h": 450
+    },
+    {
+     "file": "img/w/grants-family-reserve-1000.webp",
+     "w": 260,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-26"
   }
  },
  "misses": {
   "seed-glenfiddich-18": "2026-11-14",
   "seed-macallan-12-double-cask": "2026-11-14",
   "seed-macallan-12-sherry-oak": "2026-11-14",
-  "seed-balvenie-14-caribbean": "2026-11-14",
-  "seed-glenmorangie-original": "2026-11-14",
   "seed-glenmorangie-lasanta": "2026-11-14",
   "seed-glendronach-12": "2026-11-14",
   "seed-glendronach-15": "2026-11-14",
-  "seed-dalmore-12": "2026-11-14",
   "seed-glenallachie-12": "2026-11-14",
   "seed-glenfarclas-12": "2026-11-14",
-  "seed-glenkinchie-12": "2026-11-14",
   "seed-glenfiddich-15": "2026-11-16",
   "seed-macallan-18-sherry-oak": "2026-11-16",
   "seed-lagavulin-8": "2026-11-16",
@@ -1940,19 +3392,16 @@
   "seed-arran-10": "2026-11-16",
   "seed-glen-grant-10": "2026-11-16",
   "seed-ballantines-17": "2026-11-16",
-  "seed-jim-beam-white": "2026-11-16",
   "seed-woodford-reserve": "2026-11-16",
   "seed-eagle-rare-10": "2026-11-16",
   "seed-rittenhouse-rye": "2026-11-16",
   "seed-redbreast-12": "2026-11-16",
   "seed-hakushu-dr": "2026-11-16",
   "seed-tamdhu-12": "2026-11-23",
-  "seed-knob-creek-9": "2026-11-23",
   "seed-kavalan-solist-sherry": "2026-11-23",
   "seed-crown-royal": "2026-11-23",
   "seed-glenfiddich-14-bourbon-barrel": "2026-11-23",
   "seed-glenfiddich-fire-and-cane": "2026-11-23",
-  "seed-kavalan-classic": "2026-12-07",
   "seed-glenlivet-18": "2026-12-07",
   "seed-macallan-15-double-cask": "2026-12-07",
   "seed-macallan-18-double-cask": "2026-12-07",
@@ -1965,7 +3414,6 @@
   "seed-cardhu-12": "2026-12-07",
   "seed-cragganmore-12": "2026-12-07",
   "seed-glen-moray-12": "2026-12-07",
-  "seed-speyburn-10": "2026-12-07",
   "seed-benriach-the-original-ten": "2026-12-07",
   "seed-strathisla-12": "2026-12-07",
   "seed-glenrothes-12": "2026-12-07",
@@ -1986,11 +3434,9 @@
   "seed-glengoyne-12": "2026-12-07",
   "seed-glengoyne-18": "2026-12-07",
   "seed-deanston-12": "2026-12-07",
-  "seed-aberfeldy-12": "2026-12-07",
   "seed-royal-brackla-12": "2026-12-07",
   "seed-old-pulteney-15": "2026-12-07",
   "seed-ardmore-legacy": "2026-12-07",
-  "seed-tomatin-12": "2026-12-07",
   "seed-tomatin-18": "2026-12-07",
   "seed-glen-garioch-12": "2026-12-07",
   "seed-loch-lomond-12": "2026-12-07",
@@ -2016,13 +3462,11 @@
   "seed-laphroaig-10-cs": "2026-12-07",
   "seed-lagavulin-distillers-edition": "2026-12-07",
   "seed-lagavulin-12-cs": "2026-12-07",
-  "seed-bowmore-15": "2026-12-07",
   "seed-bowmore-18": "2026-12-07",
   "seed-caol-ila-distillers-edition": "2026-12-07",
   "seed-bunnahabhain-toiteach-a-dha": "2026-12-07",
   "seed-bunnahabhain-18": "2026-12-07",
-  "seed-bunnahabhain-stiuireadair": "2026-12-07",
-  "seed-kilchoman-sanaig": "2026-12-07"
+  "seed-bunnahabhain-stiuireadair": "2026-12-07"
  },
  "hq": {
   "misses": {
