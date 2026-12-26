@@ -10,7 +10,7 @@ export const STATUS = {
 };
 
 /** 품질이 낮다고 보는 사진 메모(images.json 의 note, 사진을 직접 보고 적음) */
-const LOW_NOTES = new Set(['box', 'back', 'barcode', 'closeup', 'multi', 'glass', 'with-box', 'mini', 'hand', 'shelf']);
+const LOW_NOTES = new Set(['box', 'back', 'barcode', 'closeup', 'multi', 'glass', 'with-box', 'mini', 'hand', 'shelf', 'glare', 'lowres', 'cut']);
 /** 상자·뒷면·바코드만 나온 사진 */
 export const BOX_NOTES = new Set(['box', 'back', 'barcode']);
 

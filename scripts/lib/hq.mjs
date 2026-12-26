@@ -1,7 +1,7 @@
 // 고화질 병 사진(배경 제거) 하루 일정량 수집 — 순수 함수만 둔다(테스트 대상).
 // 기준(2026-11-18 사용자 요청): 햇빛·반사·그을림 없는 선명한 사진, 병 1개만, 자유 라이선스 원본.
 import { commonsEvidence, commonsTitleText, freeLicense, inRejectList } from './images.mjs';
-import { buildMatchIndex, matchImage, productTokens } from './match.mjs';
+import { agesIn, buildMatchIndex, matchImage, matchWords, productTokens } from './match.mjs';
 
 export const HQ_RETRY_DAYS = 30;
 
@@ -129,4 +129,36 @@ export function hqQuality(m) {
   if (m.fill < 0.45) why.push(`채움 ${m.fill}`);
   if (m.coverage > 0.85) why.push('배경 제거 실패');
   return { ok: why.length === 0, why };
+}
+
+/** 눈으로 라벨을 확인할 후보로 넓게 볼 때 받아 주는 탈락 이유 (글만으로 제품을 못 가렸을 뿐, 다른 제품이라는 근거는 없음) */
+const LOOSE_OK = /^(숙성연수 확인 불가|제품 고유 낱말 없음|고유 낱말 없는 위스키인데|제목만으로는|위스키 사진이라는 근거 없음|라벨로 숙성연수)/;
+
+/**
+ * 라벨을 눈으로 확인할 후보(2026-12-26 사용자 요청: 사진 없는 위스키를 더 찾기).
+ * 브랜드가 맞고, 다른 숙성연수·다른 제품명·독립 병입·병이 아닌 대상·여러 병/상자 같은 근거가 없는 사진만.
+ * 이 후보는 검수 대기에 넣기 전에 사람(Claude)이 라벨을 보고 제품명·연수를 확인한다(scripts/hq/pick.mjs).
+ * @returns {{ ok: boolean, strict: boolean, why: string }}
+ */
+export function hqLoose(w, ev, index = buildMatchIndex([w])) {
+  const e = typeof ev === 'string' ? { title: ev } : ev;
+  if (NEGATIVE.test(commonsTitleText(e.title))) return { ok: false, strict: false, why: '여러 병·상자·증류소 등' };
+  const m = matchImage(w, e, index, { ageFromLabel: true });
+  if (m.ok) return { ok: true, strict: !m.labelCheck, why: m.why };
+  if (!LOOSE_OK.test(m.why)) return { ok: false, strict: false, why: m.why };
+  // 제목에 다른 연수가 적혀 있으면(Macallan 18 years → Macallan 12 후보 아님) 뺀다
+  const words = matchWords(commonsTitleText(e.title));
+  const { ages } = agesIn(words, new Set(matchWords(w.brand ?? '')));
+  if (ages.some((a) => a !== w.age)) return { ok: false, strict: false, why: '다른 숙성연수' };
+  return { ok: true, strict: false, why: m.why };
+}
+
+/** 고화질 기준을 못 넘은 이유 → 상태표에서 '품질 낮음'으로 보일 메모(image-status.mjs 의 LOW_NOTES) */
+export function qualityNote(why = []) {
+  const s = why.join(' ');
+  if (/덩어리/.test(s)) return 'multi';
+  if (/잘림/.test(s)) return 'cut';
+  if (/날아간|반사/.test(s)) return 'glare';
+  if (/병 높이/.test(s)) return 'lowres';
+  return 'glare';
 }

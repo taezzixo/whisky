@@ -115,3 +115,25 @@ test('라벨 확인 후보: 같은 브랜드 다른 병 이름이 함께 있으�
   assert.equal(hqTitleOk(las, 'File:Glenmorangie Quinta Ruban und Lasanta.jpg', index), false);
   assert.equal(hqTitleOk(las, 'File:Glenmorangie Lasanta bottle.jpg', index), true);
 });
+
+import { hqLoose as _hqLoose, qualityNote as _qualityNote } from './hq.mjs';
+import { buildMatchIndex as _bmi } from './match.mjs';
+
+test('hqLoose: 라벨 확인 후보는 넓게, 다른 연수·다른 제품·증류소는 뺀다', () => {
+  const a = { id: 'a', name: 'The Macallan 12 Years Old Double Cask', brand: 'Macallan', age: 12 };
+  const b = { id: 'b', name: 'The Macallan 12 Years Old Sherry Oak', brand: 'Macallan', age: 12 };
+  const c = { id: 'c', name: 'The Macallan 18 Years Old Sherry Oak', brand: 'Macallan', age: 18 };
+  const idx = _bmi([a, b, c]);
+  assert.equal(_hqLoose(a, 'File:Macallan bottle.jpg', idx).ok, true);
+  assert.equal(_hqLoose(a, 'File:The Macallan 18 years.jpg', idx).ok, false);
+  assert.equal(_hqLoose(a, 'File:Macallan 12 Sherry Oak.jpg', idx).ok, false);
+  assert.equal(_hqLoose(a, 'File:Macallan distillery.jpg', idx).ok, false);
+  assert.equal(_hqLoose(a, 'File:Glenfiddich 12.jpg', idx).ok, false);
+});
+
+test('qualityNote: 고화질 기준 탈락 이유를 품질 낮음 메모로', () => {
+  assert.equal(_qualityNote(['반사 얼룩 3%']), 'glare');
+  assert.equal(_qualityNote(['병 높이 700px']), 'lowres');
+  assert.equal(_qualityNote(['덩어리 2개']), 'multi');
+  assert.equal(_qualityNote(['가장자리에서 잘림']), 'cut');
+});

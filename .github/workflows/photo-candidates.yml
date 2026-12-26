@@ -1,0 +1,87 @@
+name: 사진 없는 위스키 라벨 확인 후보
+
+# 2026-12-26 사용자 요청: 사진 없음이 그대로라 더 찾는다.
+#  mode=scan: 브랜드 분류에서 글로는 제품을 못 가린 자유 라이선스 사진을 위스키마다 최대 8장 모아 미리보기와 목록을 아티팩트로 올린다(커밋 없음).
+#             사람(Claude)이 라벨을 보고 제품명·연수가 맞는 사진만 data/hq-pick.json 에 적어 main 에 올린다.
+#  mode=pick: data/hq-pick.json 의 사진을 배경 제거해 검수 대기(data/image-review.json, data/review-img/)에 커밋한다.
+# 사이트 반영은 로이가 승인한 것만 — 「사진 검수 반영」(image-review.yml).
+# 본체: scripts/hq/scan.mjs, scripts/hq/pick.mjs, 기준: scripts/lib/hq.mjs 의 hqLoose
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'scan = 후보 모으기(아티팩트), pick = 고른 사진 배경 제거 후 검수 대기 커밋'
+        default: 'scan'
+      ids:
+        description: 'scan 때 이 위스키만 (쉼표로 나눈 id). 비우면 사진 없음·내림 전체'
+        default: ''
+      minutes:
+        description: 'scan 시간 예산(분, 최대 330)'
+        default: '150'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hq-images # 고화질 수집·검수 반영과 커밋이 겹치지 않게
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      COLLECTOR_CONTACT: ${{ vars.COLLECTOR_CONTACT }}
+      HQ_ONLY: ${{ inputs.ids || '' }}
+      HQ_MINUTES: ${{ inputs.minutes || '150' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: 후보 모으기
+        if: ${{ inputs.mode == 'scan' }}
+        run: node scripts/hq/scan.mjs
+      - name: 후보 올리기 (아티팩트, 14일 보관)
+        if: ${{ inputs.mode == 'scan' && always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: photo-candidates
+          path: scan/
+          retention-days: 14
+      - uses: actions/setup-python@v5
+        if: ${{ inputs.mode == 'pick' }}
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: scripts/hq/requirements.txt
+      - if: ${{ inputs.mode == 'pick' }}
+        run: pip install -r scripts/hq/requirements.txt
+      - name: 배경 제거 모델 캐시
+        if: ${{ inputs.mode == 'pick' }}
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.rembg
+            ~/.u2net
+          key: rembg-isnet-general-use-v1
+      - name: 고른 사진 배경 제거
+        if: ${{ inputs.mode == 'pick' }}
+        run: node scripts/hq/pick.mjs
+      - if: ${{ inputs.mode == 'pick' }}
+        run: npm test
+      - name: 커밋 (검수 대기 목록만 — 사이트 사진은 바뀌지 않음)
+        if: ${{ inputs.mode == 'pick' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/review-img data/image-review.json data/images.json data/hq-pick.json
+          git diff --cached --quiet && echo "변경 없음" && exit 0
+          git commit -m "data: 라벨 확인한 사진 배경 제거 (검수 대기) $(TZ=Asia/Seoul date +%F)"
+          git pull --rebase
+          git push
