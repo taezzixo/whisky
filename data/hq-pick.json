@@ -1,0 +1,359 @@
+{
+ "note": "라벨의 제품명·연수를 눈으로 확인한 사진만 (2026-12-26). scripts/hq/pick.mjs 가 배경을 지워 검수 대기에 넣는다.",
+ "picks": [
+  {
+   "id": "seed-jim-beam-white",
+   "title": "File:Jim Beam White Label.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-makers-mark",
+   "title": "File:Maker's Mark Kentucky Straight Bourbon Whisky (52927666607).jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-balvenie-14-caribbean",
+   "title": "File:Balvenie 14.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-glenmorangie-original",
+   "title": "File:Glenmorangie 10.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-dalmore-12",
+   "title": "File:Dalmore 12yo.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-johnnie-walker-gold",
+   "title": "File:Johnnie Walker Gold Label Reserve.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-johnnie-walker-green-15",
+   "title": "File:Johnnie Walker Greenlabel15yo.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-royal-salute-21",
+   "title": "File:Royal Salute scotch whiskey.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-glenkinchie-12",
+   "title": "File:Glenkinchie12.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-knob-creek-9",
+   "title": "File:Knob Creek bottle2.JPG",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-kavalan-classic",
+   "title": "File:Kavalan single malt whiskey.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-speyburn-10",
+   "title": "File:Whisky Speyburn Stepro.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-tamnavulin-double-cask",
+   "title": "File:Tamnavulin Double.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-aberfeldy-12",
+   "title": "File:Aberfeldy12.png",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-tomatin-12",
+   "title": "File:Whisky Tomatin Stepro.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-talisker-18",
+   "title": "File:Talisker Isle of Skye Single Malt Whisky aged 18 years.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-jura-10",
+   "title": "File:Jura Single Malt Whisky 10 years old.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-arran-quarter-cask",
+   "title": "File:Arran quarter cask.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-lagavulin-distillers-edition",
+   "title": "File:Lagavulin Islay Single Malt Scotch Whisky The Distillers edition.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-bowmore-15",
+   "title": "File:Bowmore 15yo.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-bowmore-18",
+   "title": "File:Bowmore Islay Single Malt 18.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-kilchoman-sanaig",
+   "title": "File:Kilchoman Sanaig 0061.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-bruichladdich-islay-barley",
+   "title": "File:Bruichladdich Islay Barley 2007 Single Malt Scotch Whisky.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-auchentoshan-12",
+   "title": "File:Auchentoshan 12.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-jameson-caskmates-stout",
+   "title": "File:Jameson Cascmates Stout edition - aged in craft beer barrels -Irish Whisky.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-bushmills-10",
+   "title": "File:Bushmills 10 Years Old Single Malt.JPG",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-bushmills-16",
+   "title": "File:Bushmills 16.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-midleton-very-rare",
+   "title": "File:Midleton Very Rare.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-kilbeggan",
+   "title": "File:Kilbeggan's whiskey bottle.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-jim-beam-black",
+   "title": "File:Bottle of Jim Beam Black in Oulu Jan2009.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-knob-creek-rye",
+   "title": "File:Knob Creek Rye Whiskey (51916405398).jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-bookers",
+   "title": "File:Bookers.JPG",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-wild-turkey-rare-breed",
+   "title": "File:Wild Turkey Rare Breed.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-elijah-craig-small-batch",
+   "title": "File:Elijah Craig Small Batch Kentucky Straight Bourbon Whiskey (52089679615).jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-evan-williams-black",
+   "title": "File:Evan Williams.JPG",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-four-roses-bourbon",
+   "title": "File:Four Roses Bourbon.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-old-overholt",
+   "title": "File:A bottle of Old Overholt Straight Rye Whiskey.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-yamazaki-dr",
+   "title": "File:Yamazaki NA 180ml (cropped).jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-paul-john-brilliance",
+   "title": "File:Paul John Brilliance.png",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-paul-john-bold",
+   "title": "File:Bold Single Malt Whisky from Paul John.png",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-crown-royal-northern-harvest",
+   "title": "File:Crown Royal Northern Harvest Rye (23997149539).jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-canadian-club-1858",
+   "title": "File:The Two Of Us Canadian Club (56186530).jpeg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-glen-elgin-12",
+   "title": "File:Glen Elgin 12yrs Whisky Bottle.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-cragganmore-distillers-edition",
+   "title": "File:Cragganmore bootle.JPG",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-tomatin-14-port",
+   "title": "File:Tomatin 14.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-loch-lomond-original",
+   "title": "File:Loch Lomond, whisky.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-jura-18",
+   "title": "File:Jura -18 years old - Scotch Whisky.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-black-and-white",
+   "title": "File:Black & White (whisky) bottle 01.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-paul-john-edited",
+   "title": "File:Edited Single Malt Whisky from Paul John.png",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-aberlour-10",
+   "title": "File:Aberlour bottle.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-laphroaig-triple-wood",
+   "title": "File:Laphroaig Triple Wood.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-bruichladdich-bere-barley",
+   "title": "File:Bruichladdich Bere Barley 2006 Islay Single Malt Scotch Whisky.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-auchroisk-10",
+   "title": "File:Auchroisk10yo.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-glen-scotia-campbeltown-harbour",
+   "title": "File:Glenscotia campbeltown harbour.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-ancient-age",
+   "title": "File:Ancient Age.JPG",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-elijah-craig-rye",
+   "title": "File:Elijah Craig Straight Rye Whiskey (51993102285).jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-black-velvet",
+   "title": "File:Black Velvet Canadian Whisky.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-arran-barrel-reserve",
+   "title": "File:The Arran, whisky.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  },
+  {
+   "id": "seed-grants-family-reserve",
+   "title": "File:Grant's Whisky 01.jpg",
+   "by": "Claude (라벨 확인)",
+   "at": "2026-12-26"
+  }
+ ]
+}
