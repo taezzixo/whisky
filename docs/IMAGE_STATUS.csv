@@ -8,8 +8,8 @@ seed-macallan-12-double-cask,맥캘란 12년 더블 캐스크 (The Macallan 12 Y
 seed-macallan-12-sherry-oak,맥캘란 12년 셰리 오크 (The Macallan 12 Years Old Sherry Oak),사진 없음,,,,,
 seed-macallan-18-sherry-oak,맥캘란 18년 셰리 오크 (The Macallan 18 Years Old Sherry Oak),사진 없음,,,,,
 seed-balvenie-12-doublewood,발베니 12년 더블우드 (The Balvenie 12 Year Old DoubleWood),정상,"156×450, 347×999","Pbrundel at Dutch Wikipedia, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Balvenie_Whisky_Doublewood_12_years_old.jpg,
-seed-balvenie-14-caribbean,발베니 14년 캐리비안 캐스크 (The Balvenie 14 Year Old Caribbean Cask),사진은 맞지만 품질 낮음,"147×450, 326×1000","Thomon, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Balvenie_14.jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
-seed-glenmorangie-original,글렌모렌지 오리지널 10년 (Glenmorangie The Original 10),사진은 맞지만 품질 낮음,"123×450, 273×1000","Nebydlogop, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Glenmorangie_10.jpg,병 일부 잘림 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-balvenie-14-caribbean,발베니 14년 캐리비안 캐스크 (The Balvenie 14 Year Old Caribbean Cask),사진은 맞지만 품질 낮음,"147×450, 326×1000","Thomon, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Balvenie_14.jpg,반사광 있음
+seed-glenmorangie-original,글렌모렌지 오리지널 10년 (Glenmorangie The Original 10),사진은 맞지만 품질 낮음,"123×450, 273×1000","Nebydlogop, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Glenmorangie_10.jpg,병 일부 잘림
 seed-glenmorangie-lasanta,글렌모렌지 라산타 12년 (Glenmorangie The Lasanta 12),사진 없음,,,,,
 seed-glendronach-12,글렌드로낙 12년 (GlenDronach 12 Year Old Original),사진 없음,,,,,
 seed-glendronach-15,글렌드로낙 15년 리바이벌 (GlenDronach 15 Year Old Revival),사진 없음,,,,,
@@ -21,7 +21,7 @@ seed-glenfarclas-12,글렌파클라스 12년 (Glenfarclas 12 Year Old),사진 �
 seed-tamdhu-12,탐듀 12년 (Tamdhu 12 Year Old),사진 없음,,,,,
 seed-monkey-shoulder,몽키숄더 (Monkey Shoulder),정상,"180×450, 400×1000","Clément Bucco-Lechat, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Monkey_Shoulder_scotch_bottle.jpg,
 seed-auchentoshan-american-oak,오켄토션 아메리칸 오크 (Auchentoshan American Oak),정상,"130×450, 230×795","Adrenalin658, 위키미디어 공용",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Auchentoshan_American_OAK.jpg,
-seed-glenkinchie-12,글렌킨치 12년 (Glenkinchie 12 Year Old),사진은 맞지만 품질 낮음,"147×450, 326×1000","Tasma3197, 위키미디어 공용, 배경 제거",CC BY 3.0,https://commons.wikimedia.org/wiki/File:Glenkinchie12.jpg,병 일부 잘림 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-glenkinchie-12,글렌킨치 12년 (Glenkinchie 12 Year Old),사진은 맞지만 품질 낮음,"147×450, 326×1000","Tasma3197, 위키미디어 공용, 배경 제거",CC BY 3.0,https://commons.wikimedia.org/wiki/File:Glenkinchie12.jpg,병 일부 잘림
 seed-dalwhinnie-15,달위니 15년 (Dalwhinnie 15 Year Old),정상,"193×450, 428×1000","P. Brundel, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Dalwhinnie_Single_Highland_Malt_15_years_old.jpg,
 seed-oban-14,오반 14년 (Oban 14 Year Old),정상,"129×450, 287×1000","Look Sharp! at Dutch Wikipedia (Original text: P. Brundel), 위키미디어 공용",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Oban_Single_malt_Whisky_14_years_old.jpg,
 seed-clynelish-14,클라이넬리쉬 14년 (Clynelish 14 Year Old),정상,"108×450, 241×1000","Michael Kramer, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Clynelish_Single_Malt_Scotch_Whisky_14_Years.jpg,
@@ -48,15 +48,15 @@ seed-glen-grant-10,글렌그란트 10년 (Glen Grant 10 Year Old),사진 없음,
 seed-johnnie-walker-red,조니워커 레드 라벨 (Johnnie Walker Red Label),정상,"125×450, 277×1000","Kimjon12, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Red_Label_2.jpg,
 seed-johnnie-walker-black-12,조니워커 블랙 라벨 12년 (Johnnie Walker Black Label 12),사진은 맞지만 품질 낮음,133×400,Open Food Facts 기여자,CC BY-SA 3.0,https://world.openfoodfacts.org/product/5000267023625,상자만 나옴 / 원래 배경 유지 / 원본이 작음(높이 400px)
 seed-johnnie-walker-double-black,조니워커 더블 블랙 (Johnnie Walker Double Black),사진은 맞지만 품질 낮음,206×400,Open Food Facts 기여자,CC BY-SA 3.0,https://world.openfoodfacts.org/product/5000267116426,여러 병 / 원래 배경 유지(병이 사진 밖으로 잘림) / 원본이 작음(높이 400px)
-seed-johnnie-walker-gold,조니워커 골드 라벨 리저브 (Johnnie Walker Gold Label Reserve),사진은 맞지만 품질 낮음,"316×450, 702×1000","Iceman7840, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Gold_Label_Reserve.jpg,"반사광 있음 / 원래 배경 유지(덩어리 2개, 병이 사진 밖으로 잘림)"
+seed-johnnie-walker-gold,조니워커 골드 라벨 리저브 (Johnnie Walker Gold Label Reserve),사진은 맞지만 품질 낮음,"316×450, 702×1000","Iceman7840, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Gold_Label_Reserve.jpg,반사광 있음
 seed-johnnie-walker-blue,조니워커 블루 라벨 (Johnnie Walker Blue Label),다른 제품이라 내림,,,,,다른 제품 사진: File:Johnnie_Walker_-_White_Walker.jpg (2026-12-25 내림)
 seed-chivas-regal-12,시바스 리갈 12년 (Chivas Regal 12),사진은 맞지만 품질 낮음,132×400,Open Food Facts 기여자,CC BY-SA 3.0,https://world.openfoodfacts.org/product/0080432400432,원래 배경 유지(병이 사진 밖으로 잘림) / 원본이 작음(높이 400px)
 seed-ballantines-finest,발렌타인 파이니스트 (Ballantine's Finest),사진은 맞지만 품질 낮음,151×400,Open Food Facts 기여자,CC BY-SA 3.0,https://world.openfoodfacts.org/product/5010106113127,원래 배경 유지(병이 사진 밖으로 잘림) / 원본이 작음(높이 400px)
 seed-ballantines-17,발렌타인 17년 (Ballantine's 17 Year Old),사진 없음,,,,,
 seed-dewars-white-label,듀어스 화이트 라벨 (Dewar's White Label),사진은 맞지만 품질 낮음,400×225,Open Food Facts 기여자,CC BY-SA 3.0,https://world.openfoodfacts.org/product/5000277000906,"라벨 근접·병 일부만 / 원래 배경 유지(덩어리 2개, 비율 1.25) / 원본이 작음(높이 225px)"
 seed-famous-grouse,페이머스 그라우스 (The Famous Grouse),사진은 맞지만 품질 낮음,86×341,Open Food Facts 기여자,CC BY-SA 3.0,https://world.openfoodfacts.org/product/5010314700003,원본이 작음(높이 341px)
-seed-jim-beam-white,짐빔 화이트 (Jim Beam White Label),사진은 맞지만 품질 낮음,"136×450, 303×1000","Felix Stember, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Jim_Beam_White_Label.jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
-seed-makers-mark,메이커스 마크 (Maker's Mark),사진은 맞지만 품질 낮음,"179×450, 397×1000","David, 위키미디어 공용, 배경 제거",CC BY 2.0,https://commons.wikimedia.org/wiki/File:Maker%27s_Mark_Kentucky_Straight_Bourbon_Whisky_(52927666607).jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-jim-beam-white,짐빔 화이트 (Jim Beam White Label),사진은 맞지만 품질 낮음,"136×450, 303×1000","Felix Stember, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Jim_Beam_White_Label.jpg,반사광 있음
+seed-makers-mark,메이커스 마크 (Maker's Mark),사진은 맞지만 품질 낮음,"179×450, 397×1000","David, 위키미디어 공용, 배경 제거",CC BY 2.0,https://commons.wikimedia.org/wiki/File:Maker%27s_Mark_Kentucky_Straight_Bourbon_Whisky_(52927666607).jpg,반사광 있음
 seed-wild-turkey-101,와일드 터키 101 (Wild Turkey 101),사진은 맞지만 품질 낮음,125×386,Open Food Facts 기여자,CC BY-SA 3.0,https://world.openfoodfacts.org/product/0721059897501,원본이 작음(높이 386px)
 seed-buffalo-trace,버팔로 트레이스 (Buffalo Trace),사진은 맞지만 품질 낮음,184×400,Open Food Facts 기여자,CC BY-SA 3.0,https://world.openfoodfacts.org/product/0080244009236,뒷면만 나옴 / 원래 배경 유지 / 원본이 작음(높이 400px)
 seed-woodford-reserve,우드포드 리저브 (Woodford Reserve Distiller's Select),사진 없음,,,,,
@@ -78,7 +78,7 @@ seed-hakushu-dr,하쿠슈 디스틸러스 리저브 (The Hakushu Distiller's Res
 seed-nikka-from-the-barrel,닛카 프롬 더 배럴 (Nikka From The Barrel),사진은 맞지만 품질 낮음,300×400,Open Food Facts 기여자,CC BY-SA 3.0,https://world.openfoodfacts.org/product/4904230100683,라벨 근접·병 일부만 / 원래 배경 유지 / 원본이 작음(높이 400px)
 seed-nikka-yoichi,닛카 요이치 싱글몰트 (Nikka Single Malt Yoichi),다른 제품이라 내림,,,,,다른 제품 사진: File:Nikka_coffey_grain_whisky_2015.jpg (2026-12-25 내림)
 seed-the-chita,산토리 더 치타 (Suntory The Chita),다른 제품이라 내림,,,,,다른 제품 사진: File:Suntory_whisky_white_2014.jpg (2026-12-25 내림)
-seed-kavalan-classic,카발란 클래식 (Kavalan Classic Single Malt),사진은 맞지만 품질 낮음,"130×450, 288×1000","othree, 위키미디어 공용, 배경 제거",CC BY 2.0,https://commons.wikimedia.org/wiki/File:Kavalan_single_malt_whiskey.jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-kavalan-classic,카발란 클래식 (Kavalan Classic Single Malt),사진은 맞지만 품질 낮음,"130×450, 288×1000","othree, 위키미디어 공용, 배경 제거",CC BY 2.0,https://commons.wikimedia.org/wiki/File:Kavalan_single_malt_whiskey.jpg,반사광 있음
 seed-kavalan-solist-sherry,카발란 솔리스트 올로로소 셰리 (Kavalan Solist Oloroso Sherry Cask),사진 없음,,,,,
 seed-amrut-fusion,암룻 퓨전 (Amrut Fusion),사진 없음,,,,,
 seed-starward-nova,스타워드 노바 (Starward Nova),정상,"138×450, 307×1000","Keeezawa, 위키미디어 공용",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:STARWARD_NOVA.jpg,
@@ -139,13 +139,13 @@ seed-glengoyne-10,글렌고인 10년 (Glengoyne 10 Year Old),사진 없음,,,,,
 seed-glengoyne-12,글렌고인 12년 (Glengoyne 12 Year Old),사진 없음,,,,,
 seed-glengoyne-18,글렌고인 18년 (Glengoyne 18 Year Old),사진 없음,,,,,
 seed-deanston-12,딘스턴 12년 (Deanston 12 Year Old),사진 없음,,,,,
-seed-aberfeldy-12,애버펠디 12년 (Aberfeldy 12 Year Old),사진은 맞지만 품질 낮음,"419×450, 931×1000","Numitr0n, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Aberfeldy12.png,"반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림, 비율 0.97)"
+seed-aberfeldy-12,애버펠디 12년 (Aberfeldy 12 Year Old),사진은 맞지만 품질 낮음,"419×450, 931×1000","Numitr0n, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Aberfeldy12.png,반사광 있음
 seed-royal-brackla-12,로열 브라클라 12년 (Royal Brackla 12 Year Old),사진 없음,,,,,
 seed-old-pulteney-12,올드 풀트니 12년 (Old Pulteney 12 Year Old),사진은 맞지만 품질 낮음,"300×450, 667×1000","Numitr0n, 위키미디어 공용",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Bottle_of_Old_Pulteney_12.jpg,병 옆에 상자 / 원래 배경 유지(덩어리 2개)
 seed-old-pulteney-15,올드 풀트니 15년 (Old Pulteney 15 Year Old),사진 없음,,,,,
 seed-ardmore-legacy,아드모어 레거시 (Ardmore Legacy),사진 없음,,,,,
 seed-oban-little-bay,오반 리틀 베이 (Oban Little Bay),다른 제품이라 내림,,,,,다른 제품 사진: File:Oban_west_highland_single_malt_scotch_whisky_1992.jpg (2026-12-25 내림)
-seed-tomatin-12,토마틴 12년 (Tomatin 12 Year Old),사진은 맞지만 품질 낮음,"120×450, 266×1000","Steffen Prößdorf, 위키미디어 공용, 배경 제거",CC BY-SA 3.0 de,https://commons.wikimedia.org/wiki/File:Whisky_Tomatin_Stepro.jpg,병 일부 잘림 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-tomatin-12,토마틴 12년 (Tomatin 12 Year Old),사진은 맞지만 품질 낮음,"120×450, 266×1000","Steffen Prößdorf, 위키미디어 공용, 배경 제거",CC BY-SA 3.0 de,https://commons.wikimedia.org/wiki/File:Whisky_Tomatin_Stepro.jpg,병 일부 잘림
 seed-tomatin-18,토마틴 18년 (Tomatin 18 Year Old),사진 없음,,,,,
 seed-tomatin-cu-bocan,토마틴 쿠 보칸 (Tomatin Cù Bòcan Signature),다른 제품이라 내림,,,,,다른 제품 사진: File:Whisky_Tomatin_Can_Stepro.jpg (2026-12-25 내림)
 seed-glen-garioch-12,글렌 기어리 12년 (Glen Garioch 12 Year Old),사진 없음,,,,,
@@ -169,10 +169,10 @@ seed-highland-park-15,하이랜드 파크 15년 (Highland Park 15 Year Old Vikin
 seed-scapa-skiren,스카파 스키렌 (Scapa Skiren),사진은 맞지만 품질 낮음,133×400,Open Food Facts 기여자,CC BY-SA 3.0,https://world.openfoodfacts.org/product/5000299607091,상자만 나옴 / 원래 배경 유지 / 원본이 작음(높이 400px)
 seed-talisker-storm,탈리스커 스톰 (Talisker Storm),사진은 맞지만 품질 낮음,300×400,Open Food Facts 기여자,CC BY-SA 3.0,https://world.openfoodfacts.org/product/5000281032733,라벨 근접·병 일부만 / 원래 배경 유지(병이 사진 밖으로 잘림) / 원본이 작음(높이 400px)
 seed-talisker-skye,탈리스커 스카이 (Talisker Skye),사진은 맞지만 품질 낮음,209×400,Open Food Facts 기여자,CC BY-SA 3.0,https://world.openfoodfacts.org/product/5000281038094,라벨 근접·병 일부만 / 원래 배경 유지 / 원본이 작음(높이 400px)
-seed-talisker-18,탈리스커 18년 (Talisker 18 Year Old),사진은 맞지만 품질 낮음,"116×450, 257×1000","Look Sharp!, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Talisker_Isle_of_Skye_Single_Malt_Whisky_aged_18_years.jpg,병 일부 잘림 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-talisker-18,탈리스커 18년 (Talisker 18 Year Old),사진은 맞지만 품질 낮음,"116×450, 257×1000","Look Sharp!, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Talisker_Isle_of_Skye_Single_Malt_Whisky_aged_18_years.jpg,병 일부 잘림
 seed-talisker-distillers-edition,탈리스커 디스틸러스 에디션 (Talisker Distillers Edition),사진 없음,,,,,
 seed-talisker-port-ruighe,탈리스커 포트 리 (Talisker Port Ruighe),사진 없음,,,,,
-seed-jura-10,쥬라 10년 (Jura 10 Year Old),사진은 맞지만 품질 낮음,"185×450, 411×1000","Look Sharp!, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Jura_Single_Malt_Whisky_10_years_old.jpg,병 일부 잘림 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-jura-10,쥬라 10년 (Jura 10 Year Old),사진은 맞지만 품질 낮음,"185×450, 411×1000","Look Sharp!, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Jura_Single_Malt_Whisky_10_years_old.jpg,병 일부 잘림
 seed-jura-12,쥬라 12년 (Jura 12 Year Old),다른 제품이라 내림,,,,,위스키가 아닌 사진: File:Monument_morts_Poligny_Jura_12.jpg (2026-12-25 내림)
 seed-jura-seven-wood,쥬라 세븐 우드 (Jura Seven Wood),사진 없음,,,,,
 seed-ledaig-10,레칙 10년 (Ledaig 10 Year Old),사진 없음,,,,,
@@ -189,29 +189,29 @@ seed-lagavulin-distillers-edition,라가불린 디스틸러스 에디션 (Lagavu
 seed-lagavulin-12-cs,라가불린 12년 캐스크 스트렝스 (Lagavulin 12 Year Old Cask Strength),사진 없음,,,,,
 seed-ardbeg-corryvreckan,아드벡 코리브레칸 (Ardbeg Corryvreckan),사진은 맞지만 품질 낮음,369×400,Open Food Facts 기여자,CC BY-SA 3.0,https://world.openfoodfacts.org/product/5010494296280,바코드만 나옴 / 원래 배경 유지 / 원본이 작음(높이 400px)
 seed-ardbeg-wee-beastie,아드벡 위 비스티 (Ardbeg Wee Beastie),정상,"139×450, 309×1000","TarnishedPath, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:20261125_Ardbeg_5_year_old_image_2.jpg,
-seed-bowmore-15,보모어 15년 (Bowmore 15 Year Old),사진은 맞지만 품질 낮음,"108×450, 241×1000","Keeezawa, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Bowmore_15yo.jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-bowmore-15,보모어 15년 (Bowmore 15 Year Old),사진은 맞지만 품질 낮음,"108×450, 241×1000","Keeezawa, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Bowmore_15yo.jpg,반사광 있음
 seed-bowmore-18,보모어 18년 (Bowmore 18 Year Old),사진 없음,,,,,
 seed-bowmore-no1,보모어 넘버원 (Bowmore No.1),사진 없음,,,,,
 seed-caol-ila-distillers-edition,쿨일라 디스틸러스 에디션 (Caol Ila Distillers Edition),사진 없음,,,,,
 seed-bunnahabhain-toiteach-a-dha,부나하벤 토이티어크 어 가 (Bunnahabhain Toiteach a Dhà),사진 없음,,,,,
 seed-bunnahabhain-18,부나하벤 18년 (Bunnahabhain 18 Year Old),사진 없음,,,,,
 seed-bunnahabhain-stiuireadair,부나하벤 스티우라데어 (Bunnahabhain Stiùireadair),사진 없음,,,,,
-seed-kilchoman-sanaig,킬호만 사나이그 (Kilchoman Sanaig),사진은 맞지만 품질 낮음,"193×450, 428×1000","HReuter, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Kilchoman_Sanaig_0061.jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-kilchoman-sanaig,킬호만 사나이그 (Kilchoman Sanaig),사진은 맞지만 품질 낮음,"193×450, 428×1000","HReuter, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Kilchoman_Sanaig_0061.jpg,반사광 있음
 seed-kilchoman-loch-gorm,킬호만 로크 고름 (Kilchoman Loch Gorm),정상,"182×450, 403×999","Michael Kramer, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Kilchoman_Loch_Gorm.jpg,
-seed-bruichladdich-islay-barley,브룩라디 아일라 발리 (Bruichladdich Islay Barley),사진은 맞지만 품질 낮음,"321×450, 714×1000","Bruichladdich Distillery, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Bruichladdich_Islay_Barley_2007_Single_Malt_Scotch_Whisky.jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-bruichladdich-islay-barley,브룩라디 아일라 발리 (Bruichladdich Islay Barley),사진은 맞지만 품질 낮음,"321×450, 714×1000","Bruichladdich Distillery, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Bruichladdich_Islay_Barley_2007_Single_Malt_Scotch_Whisky.jpg,반사광 있음
 seed-port-charlotte-islay-barley,포트 샬롯 아일라 발리 (Port Charlotte Islay Barley),사진 없음,,,,,
 seed-octomore,옥토모어 (Octomore (Annual Release)),사용권 불명,100×344,사용자 제공 이미지,"사용권 불명 (출처·라이선스 미확인, 2026-11-14 사용자 결정으로 사용)",사용자 제공 캡처(2026-11-14),"사용자 제공 캡처, 출처·라이선스 미확인"
 seed-auchentoshan-three-wood,오켄토션 쓰리우드 (Auchentoshan Three Wood),사진 없음,,,,,
-seed-auchentoshan-12,오켄토션 12년 (Auchentoshan 12 Year Old),사진은 맞지만 품질 낮음,"127×450, 283×1000","Nebydlogop, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Auchentoshan_12.jpg,병 일부 잘림 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-auchentoshan-12,오켄토션 12년 (Auchentoshan 12 Year Old),사진은 맞지만 품질 낮음,"127×450, 283×1000","Nebydlogop, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Auchentoshan_12.jpg,병 일부 잘림
 seed-bladnoch-10,블래드녹 10년 (Bladnoch 10 Year Old),사진 없음,,,,,
 seed-kingsbarns-dream-to-dram,킹스반스 드림 투 드램 (Kingsbarns Dream to Dram),사진 없음,,,,,
-seed-johnnie-walker-green-15,조니워커 그린 라벨 15년 (Johnnie Walker Green Label 15),사진은 맞지만 품질 낮음,"108×450, 239×1000","Keeezawa, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Greenlabel15yo.jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-johnnie-walker-green-15,조니워커 그린 라벨 15년 (Johnnie Walker Green Label 15),사진은 맞지만 품질 낮음,"108×450, 239×1000","Keeezawa, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Greenlabel15yo.jpg,반사광 있음
 seed-johnnie-walker-18,조니워커 18년 (Johnnie Walker Aged 18 Years),사진 없음,,,,,
 seed-chivas-regal-18,시바스 리갈 18년 (Chivas Regal 18 Gold Signature),사진 없음,,,,,
 seed-chivas-regal-25,시바스 리갈 25년 (Chivas Regal 25),사진 없음,,,,,
 seed-chivas-regal-mizunara,시바스 리갈 미즈나라 (Chivas Regal Mizunara),사진 없음,,,,,
 seed-chivas-regal-xv,시바스 리갈 15년 XV (Chivas Regal XV),사진 없음,,,,,
-seed-royal-salute-21,로얄 살루트 21년 (Royal Salute 21 Year Old Signature Blend),사진은 맞지만 품질 낮음,"215×450, 478×1000","Amitbalani, 위키미디어 공용, 배경 제거",CC0,https://commons.wikimedia.org/wiki/File:Royal_Salute_scotch_whiskey.jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-royal-salute-21,로얄 살루트 21년 (Royal Salute 21 Year Old Signature Blend),사진은 맞지만 품질 낮음,"215×450, 478×1000","Amitbalani, 위키미디어 공용, 배경 제거",CC0,https://commons.wikimedia.org/wiki/File:Royal_Salute_scotch_whiskey.jpg,반사광 있음
 seed-ballantines-12,발렌타인 12년 (Ballantine's 12 Year Old),사진 없음,,,,,
 seed-ballantines-21,발렌타인 21년 (Ballantine's 21 Year Old),사진 없음,,,,,
 seed-ballantines-30,발렌타인 30년 (Ballantine's 30 Year Old),사진 없음,,,,,
@@ -239,7 +239,7 @@ seed-passport,패스포트 (Passport Scotch),사진 없음,,,,,
 seed-william-lawsons,윌리엄 로슨스 (William Lawson's),사진은 맞지만 품질 낮음,"124×450, 276×1000","Amitbalani, 위키미디어 공용, 배경 제거",CC0,https://commons.wikimedia.org/wiki/File:William_Lawson%27s_blended_Scotch_Whisky.jpg,상자만 나옴
 seed-haig-club,헤이그 클럽 (Haig Club Clubman),사진 없음,,,,,
 seed-jameson-black-barrel,제임슨 블랙 배럴 (Jameson Black Barrel),사진 없음,,,,,
-seed-jameson-caskmates-stout,제임슨 캐스크메이트 스타우트 (Jameson Caskmates Stout Edition),사진은 맞지만 품질 낮음,"117×450, 261×1000","Datenralfi, 위키미디어 공용, 배경 제거",CC BY-SA 3.0 de,https://commons.wikimedia.org/wiki/File:Jameson_Cascmates_Stout_edition_-_aged_in_craft_beer_barrels_-Irish_Whisky.jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-jameson-caskmates-stout,제임슨 캐스크메이트 스타우트 (Jameson Caskmates Stout Edition),사진은 맞지만 품질 낮음,"117×450, 261×1000","Datenralfi, 위키미디어 공용, 배경 제거",CC BY-SA 3.0 de,https://commons.wikimedia.org/wiki/File:Jameson_Cascmates_Stout_edition_-_aged_in_craft_beer_barrels_-Irish_Whisky.jpg,반사광 있음
 seed-jameson-18,제임슨 18년 (Jameson 18 Year Old),사진 없음,,,,,
 seed-redbreast-15,레드브레스트 15년 (Redbreast 15 Year Old),사진 없음,,,,,
 seed-redbreast-lustau,레드브레스트 루스타우 (Redbreast Lustau Edition),사진 없음,,,,,
@@ -247,8 +247,8 @@ seed-green-spot,그린 스팟 (Green Spot),사진 없음,,,,,
 seed-yellow-spot,옐로 스팟 12년 (Yellow Spot 12 Year Old),사진 없음,,,,,
 seed-powers-gold-label,파워스 골드 라벨 (Powers Gold Label),사진 없음,,,,,
 seed-bushmills-black-bush,부쉬밀 블랙 부쉬 (Bushmills Black Bush),사진 없음,,,,,
-seed-bushmills-10,부쉬밀 10년 싱글몰트 (Bushmills 10 Year Old Single Malt),사진은 맞지만 품질 낮음,"139×450, 309×1000","Datenralfi, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Bushmills_10_Years_Old_Single_Malt.JPG,여러 병 / 원래 배경 유지
-seed-bushmills-16,부쉬밀 16년 싱글몰트 (Bushmills 16 Year Old Single Malt),사진은 맞지만 품질 낮음,"216×450, 480×1000","Pastorius, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Bushmills_16.jpg,병 일부 잘림 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-bushmills-10,부쉬밀 10년 싱글몰트 (Bushmills 10 Year Old Single Malt),사진은 맞지만 품질 낮음,"139×450, 309×1000","Datenralfi, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Bushmills_10_Years_Old_Single_Malt.JPG,여러 병
+seed-bushmills-16,부쉬밀 16년 싱글몰트 (Bushmills 16 Year Old Single Malt),사진은 맞지만 품질 낮음,"216×450, 480×1000","Pastorius, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Bushmills_16.jpg,병 일부 잘림
 seed-tullamore-dew,툴라모어 듀 (Tullamore D.E.W. Original),사진 없음,,,,,
 seed-tullamore-dew-12,툴라모어 듀 12년 (Tullamore D.E.W. 12 Year Old Special Reserve),사진 없음,,,,,
 seed-teeling-single-malt,틸링 싱글몰트 (Teeling Single Malt),사진 없음,,,,,
@@ -257,18 +257,18 @@ seed-writers-tears,라이터스 티어스 코퍼 팟 (Writers' Tears Copper Pot)
 seed-connemara,코네마라 피티드 (Connemara Peated Single Malt),사진 없음,,,,,
 seed-roe-and-co,로앤코 (Roe & Co),사진 없음,,,,,
 seed-midleton-very-rare,미들턴 베리 레어 (Midleton Very Rare),사진 없음,,,,,
-seed-kilbeggan,킬베건 (Kilbeggan Traditional Irish Whiskey),사진은 맞지만 품질 낮음,"119×450, 264×1000","Blackrock78 at English Wikipedia, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Kilbeggan%27s_whiskey_bottle.jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-kilbeggan,킬베건 (Kilbeggan Traditional Irish Whiskey),사진은 맞지만 품질 낮음,"119×450, 264×1000","Blackrock78 at English Wikipedia, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Kilbeggan%27s_whiskey_bottle.jpg,반사광 있음
 seed-slane,슬레인 (Slane Irish Whiskey),사진 없음,,,,,
 seed-makers-mark-46,메이커스 마크 46 (Maker's Mark 46),사진 없음,,,,,
 seed-makers-mark-cask-strength,메이커스 마크 캐스크 스트렝스 (Maker's Mark Cask Strength),사진 없음,,,,,
-seed-jim-beam-black,짐빔 블랙 (Jim Beam Black Extra-Aged),사진은 맞지만 품질 낮음,"140×450, 311×1000","Methem (Mikko J. Putkonen), 위키미디어 공용, 배경 제거",Public domain,https://commons.wikimedia.org/wiki/File:Bottle_of_Jim_Beam_Black_in_Oulu_Jan2009.jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-jim-beam-black,짐빔 블랙 (Jim Beam Black Extra-Aged),사진은 맞지만 품질 낮음,"140×450, 311×1000","Methem (Mikko J. Putkonen), 위키미디어 공용, 배경 제거",Public domain,https://commons.wikimedia.org/wiki/File:Bottle_of_Jim_Beam_Black_in_Oulu_Jan2009.jpg,반사광 있음
 seed-jim-beam-devils-cut,짐빔 데빌스 컷 (Jim Beam Devil's Cut),사진 없음,,,,,
-seed-knob-creek-rye,놉 크릭 라이 (Knob Creek Rye),사진은 맞지만 품질 낮음,"201×450, 447×1000","David, 위키미디어 공용, 배경 제거",CC BY 2.0,https://commons.wikimedia.org/wiki/File:Knob_Creek_Rye_Whiskey_(51916405398).jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-knob-creek-rye,놉 크릭 라이 (Knob Creek Rye),사진은 맞지만 품질 낮음,"201×450, 447×1000","David, 위키미디어 공용, 배경 제거",CC BY 2.0,https://commons.wikimedia.org/wiki/File:Knob_Creek_Rye_Whiskey_(51916405398).jpg,반사광 있음
 seed-basil-hayden,베이질 헤이든 (Basil Hayden),사진 없음,,,,,
-seed-bookers,부커스 (Booker's),사진은 맞지만 품질 낮음,"230×450, 512×1000","Craiglduncan, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Bookers.JPG,병 일부 잘림 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-bookers,부커스 (Booker's),사진은 맞지만 품질 낮음,"230×450, 512×1000","Craiglduncan, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Bookers.JPG,병 일부 잘림
 seed-bakers-7,베이커스 7년 (Baker's 7 Year Single Barrel),사진 없음,,,,,
 seed-wild-turkey-81,와일드 터키 81 (Wild Turkey 81),사진 없음,,,,,
-seed-wild-turkey-rare-breed,와일드 터키 레어 브리드 (Wild Turkey Rare Breed),사진은 맞지만 품질 낮음,"173×450, 385×1000","Craiglduncan at English Wikipedia, 위키미디어 공용, 배경 제거",CC0,https://commons.wikimedia.org/wiki/File:Wild_Turkey_Rare_Breed.jpg,여러 병 / 원래 배경 유지
+seed-wild-turkey-rare-breed,와일드 터키 레어 브리드 (Wild Turkey Rare Breed),사진은 맞지만 품질 낮음,"173×450, 385×1000","Craiglduncan at English Wikipedia, 위키미디어 공용, 배경 제거",CC0,https://commons.wikimedia.org/wiki/File:Wild_Turkey_Rare_Breed.jpg,여러 병
 seed-wild-turkey-kentucky-spirit,와일드 터키 켄터키 스피릿 (Wild Turkey Kentucky Spirit),사진 없음,,,,,
 seed-wild-turkey-longbranch,와일드 터키 롱브랜치 (Wild Turkey Longbranch),사진 없음,,,,,
 seed-russells-reserve-10,러셀스 리저브 10년 (Russell's Reserve 10 Year),사진 없음,,,,,
@@ -278,9 +278,9 @@ seed-eh-taylor-small-batch,E.H. 테일러 스몰 배치 (Colonel E.H. Taylor Sma
 seed-weller-special-reserve,웰러 스페셜 리저브 (W.L. Weller Special Reserve),사진 없음,,,,,
 seed-weller-12,웰러 12년 (W.L. Weller 12 Year),사진 없음,,,,,
 seed-sazerac-rye,사제락 라이 (Sazerac Rye),사진 없음,,,,,
-seed-elijah-craig-small-batch,일라이자 크레이그 스몰 배치 (Elijah Craig Small Batch),사진은 맞지만 품질 낮음,"182×450, 405×1000","David, 위키미디어 공용, 배경 제거",CC BY 2.0,https://commons.wikimedia.org/wiki/File:Elijah_Craig_Small_Batch_Kentucky_Straight_Bourbon_Whiskey_(52089679615).jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-elijah-craig-small-batch,일라이자 크레이그 스몰 배치 (Elijah Craig Small Batch),사진은 맞지만 품질 낮음,"182×450, 405×1000","David, 위키미디어 공용, 배경 제거",CC BY 2.0,https://commons.wikimedia.org/wiki/File:Elijah_Craig_Small_Batch_Kentucky_Straight_Bourbon_Whiskey_(52089679615).jpg,반사광 있음
 seed-elijah-craig-barrel-proof,일라이자 크레이그 배럴 프루프 (Elijah Craig Barrel Proof),사진 없음,,,,,
-seed-evan-williams-black,에반 윌리엄스 블랙 (Evan Williams Black Label),사진은 맞지만 품질 낮음,"237×450, 527×1000","Craiglduncan, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Evan_Williams.JPG,병 일부 잘림 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-evan-williams-black,에반 윌리엄스 블랙 (Evan Williams Black Label),사진은 맞지만 품질 낮음,"237×450, 527×1000","Craiglduncan, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Evan_Williams.JPG,병 일부 잘림
 seed-larceny,라세니 스몰 배치 (Larceny Small Batch),사진 없음,,,,,
 seed-old-forester-86,올드 포레스터 86 (Old Forester 86 Proof),사진 없음,,,,,
 seed-old-forester-1920,올드 포레스터 1920 (Old Forester 1920 Prohibition Style),사진 없음,,,,,
@@ -305,7 +305,7 @@ seed-whistlepig-piggyback,휘슬피그 피기백 6년 (WhistlePig PiggyBack 6 Ye
 seed-high-west-double-rye,하이 웨스트 더블 라이 (High West Double Rye!),사진 없음,,,,,
 seed-high-west-american-prairie,하이 웨스트 아메리칸 프레리 (High West American Prairie Bourbon),사진 없음,,,,,
 seed-pikesville-rye,파익스빌 라이 (Pikesville Straight Rye),사진 없음,,,,,
-seed-old-overholt,올드 오버홀트 (Old Overholt Straight Rye),사진은 맞지만 품질 낮음,"128×450, 285×1000","User:kzirkel, 위키미디어 공용, 배경 제거",CC0,https://commons.wikimedia.org/wiki/File:A_bottle_of_Old_Overholt_Straight_Rye_Whiskey.jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-old-overholt,올드 오버홀트 (Old Overholt Straight Rye),사진은 맞지만 품질 낮음,"128×450, 285×1000","User:kzirkel, 위키미디어 공용, 배경 제거",CC0,https://commons.wikimedia.org/wiki/File:A_bottle_of_Old_Overholt_Straight_Rye_Whiskey.jpg,반사광 있음
 seed-balcones-baby-blue,발콘스 베이비 블루 (Balcones Baby Blue Corn Whisky),사진 없음,,,,,
 seed-westland-american-single-malt,웨스트랜드 아메리칸 싱글몰트 (Westland American Single Malt),사진 없음,,,,,
 seed-widow-jane-10,위도우 제인 10년 (Widow Jane 10 Year),사진 없음,,,,,
@@ -333,15 +333,15 @@ seed-kavalan-distillery-select,카발란 디스틸러리 셀렉트 (Kavalan Dist
 seed-kavalan-podium,카발란 포디움 (Kavalan Podium),사진 없음,,,,,
 seed-amrut-indian-single-malt,암룻 인디언 싱글몰트 (Amrut Indian Single Malt),사진 없음,,,,,
 seed-amrut-peated,암룻 피티드 (Amrut Peated Indian Single Malt),사진 없음,,,,,
-seed-paul-john-brilliance,폴 존 브릴리언스 (Paul John Brilliance),사진은 맞지만 품질 낮음,"210×450, 466×1000","John Distilleries, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Paul_John_Brilliance.png,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
-seed-paul-john-bold,폴 존 볼드 (Paul John Bold),사진은 맞지만 품질 낮음,"243×450, 540×1000","John Distilleries, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Bold_Single_Malt_Whisky_from_Paul_John.png,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-paul-john-brilliance,폴 존 브릴리언스 (Paul John Brilliance),사진은 맞지만 품질 낮음,"210×450, 466×1000","John Distilleries, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Paul_John_Brilliance.png,반사광 있음
+seed-paul-john-bold,폴 존 볼드 (Paul John Bold),사진은 맞지만 품질 낮음,"243×450, 540×1000","John Distilleries, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Bold_Single_Malt_Whisky_from_Paul_John.png,반사광 있음
 seed-indri-trini,인드리 트리니 (Indri Trini The Three Wood),사진 없음,,,,,
 seed-starward-two-fold,스타워드 투폴드 (Starward Two-Fold),사진 없음,,,,,
 seed-penderyn-madeira,펜데린 마데이라 (Penderyn Madeira Finish),사진 없음,,,,,
 seed-mackmyra-svensk-ek,맥미라 스벤스크 에크 (Mackmyra Svensk Ek),사진 없음,,,,,
 seed-milk-and-honey-classic,밀크 앤 허니 클래식 (Milk & Honey Classic Single Malt),사진 없음,,,,,
 seed-bains-cape-mountain,베인스 케이프 마운틴 (Bain's Cape Mountain Whisky),사진 없음,,,,,
-seed-crown-royal-northern-harvest,크라운 로얄 노던 하베스트 라이 (Crown Royal Northern Harvest Rye),사진은 맞지만 품질 낮음,"294×450, 653×1000","David, 위키미디어 공용, 배경 제거",CC BY 2.0,https://commons.wikimedia.org/wiki/File:Crown_Royal_Northern_Harvest_Rye_(23997149539).jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-crown-royal-northern-harvest,크라운 로얄 노던 하베스트 라이 (Crown Royal Northern Harvest Rye),사진은 맞지만 품질 낮음,"294×450, 653×1000","David, 위키미디어 공용, 배경 제거",CC BY 2.0,https://commons.wikimedia.org/wiki/File:Crown_Royal_Northern_Harvest_Rye_(23997149539).jpg,반사광 있음
 seed-canadian-club-1858,캐나디언 클럽 1858 (Canadian Club 1858),사진 없음,,,,,
 seed-lot-no-40,랏 넘버 40 (Lot No. 40 Rye),사진 없음,,,,,
 seed-macallan-m-decanter,맥캘란 M 디캔터 (The Macallan M Decanter),사용권 불명,212×308,사용자 제공 이미지,"사용권 불명 (출처·라이선스 미확인, 2026-11-14 사용자 결정으로 사용)",사용자 제공 캡처(2026-11-14),"사용자 제공 캡처, 출처·라이선스 미확인"
@@ -442,7 +442,7 @@ seed-singleton-dufftown-15,싱글톤 더프타운 15년 (The Singleton of Duffto
 seed-glenrothes-whisky-makers-cut,글렌로티스 위스키 메이커스 컷 (The Glenrothes Whisky Maker's Cut),사진 없음,,,,,
 seed-glenrothes-10,글렌로티스 10년 (The Glenrothes 10 Year Old),사진 없음,,,,,
 seed-glen-elgin-12,글렌 엘긴 12년 (Glen Elgin 12 Year Old),사진 없음,,,,,
-seed-cragganmore-distillers-edition,크래건모어 디스틸러스 에디션 (Cragganmore Distillers Edition),사진은 맞지만 품질 낮음,"259×450, 576×1000","Blueye, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Cragganmore_bootle.JPG,"병 일부 잘림 / 원래 배경 유지(병이 사진 밖으로 잘림, 배경이 거의 남음)"
+seed-cragganmore-distillers-edition,크래건모어 디스틸러스 에디션 (Cragganmore Distillers Edition),사진은 맞지만 품질 낮음,"259×450, 576×1000","Blueye, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Cragganmore_bootle.JPG,병 일부 잘림
 seed-glenmorangie-19,글렌모렌지 19년 (Glenmorangie 19 Year Old),사진 없음,,,,,
 seed-glenmorangie-x,엑스 바이 글렌모렌지 (X by Glenmorangie),사진 없음,,,,,
 seed-glengoyne-15,글렌고인 15년 (Glengoyne 15 Year Old),사진 없음,,,,,
@@ -455,7 +455,7 @@ seed-aberfeldy-16,애버펠디 16년 (Aberfeldy 16 Year Old),사진 없음,,,,,
 seed-aberfeldy-21,애버펠디 21년 (Aberfeldy 21 Year Old),사진 없음,,,,,
 seed-deanston-18,딘스턴 18년 (Deanston 18 Year Old),사진 없음,,,,,
 seed-deanston-virgin-oak,딘스턴 버진 오크 (Deanston Virgin Oak),사진 없음,,,,,
-seed-tomatin-14-port,토마틴 14년 포트 우드 (Tomatin 14 Year Old Port Wood),사진은 맞지만 품질 낮음,"157×450, 349×1000","Thomon, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Tomatin_14.jpg,병 일부 잘림 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-tomatin-14-port,토마틴 14년 포트 우드 (Tomatin 14 Year Old Port Wood),사진은 맞지만 품질 낮음,"157×450, 349×1000","Thomon, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Tomatin_14.jpg,병 일부 잘림
 seed-tomatin-legacy,토마틴 레거시 (Tomatin Legacy),사진 없음,,,,,
 seed-glen-garioch-founders-reserve,글렌 기어리 파운더스 리저브 (Glen Garioch Founder's Reserve),사진 없음,,,,,
 seed-loch-lomond-18,로크 로몬드 18년 (Loch Lomond 18 Year Old),사진 없음,,,,,
@@ -511,7 +511,7 @@ seed-bells-original,벨즈 오리지널 (Bell's Original),사진 없음,,,,,
 seed-whyte-mackay-triple-matured,화이트 앤 맥케이 트리플 매추어드 (Whyte & Mackay Triple Matured),사진 없음,,,,,
 seed-label-5,라벨 5 (Label 5 Classic Black),사진 없음,,,,,
 seed-clan-campbell,클랜 캠벨 (Clan Campbell),사진 없음,,,,,
-seed-black-and-white,블랙 앤 화이트 (Black & White),사진은 맞지만 품질 낮음,"219×450, 486×1000","Pinakpani, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Black_%26_White_(whisky)_bottle_01.jpg,"반사광 있음 / 원래 배경 유지(덩어리 2개, 채움 0.416, 비율 1.078)"
+seed-black-and-white,블랙 앤 화이트 (Black & White),사진은 맞지만 품질 낮음,"219×450, 486×1000","Pinakpani, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Black_%26_White_(whisky)_bottle_01.jpg,반사광 있음
 seed-haig-gold-label,헤이그 골드 라벨 (Haig Gold Label),사진 없음,,,,,
 seed-vat-69,배트 69 (VAT 69),사진 없음,,,,,
 seed-old-parr-18,올드 파 18년 (Old Parr 18 Year Old),사진 없음,,,,,
@@ -670,7 +670,7 @@ seed-omar-bourbon-cask,오마르 버번 캐스크 (Omar Bourbon Cask),사진 없
 seed-omar-sherry-cask,오마르 셰리 캐스크 (Omar Sherry Cask),사진 없음,,,,,
 seed-amrut-kadhambam,암룻 카담밤 (Amrut Kadhambam),사진 없음,,,,,
 seed-paul-john-nirvana,폴 존 니르바나 (Paul John Nirvana),사진 없음,,,,,
-seed-paul-john-edited,폴 존 에디티드 (Paul John Edited),사진은 맞지만 품질 낮음,"211×450, 468×1000","John Distilleries, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Edited_Single_Malt_Whisky_from_Paul_John.png,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-paul-john-edited,폴 존 에디티드 (Paul John Edited),사진은 맞지만 품질 낮음,"211×450, 468×1000","John Distilleries, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:Edited_Single_Malt_Whisky_from_Paul_John.png,반사광 있음
 seed-rampur-double-cask,람푸르 더블 캐스크 (Rampur Double Cask),사진 없음,,,,,
 seed-rampur-asava,람푸르 아사바 (Rampur Asava),사진 없음,,,,,
 seed-lark-classic-cask,라크 클래식 캐스크 (Lark Classic Cask),사진 없음,,,,,
@@ -721,9 +721,9 @@ seed-highland-park-21,하이랜드 파크 21년 (Highland Park 21 Year Old),사�
 seed-highland-park-25,하이랜드 파크 25년 (Highland Park 25 Year Old),사진 없음,,,,,
 seed-talisker-25,탈리스커 25년 (Talisker 25 Year Old),사진 없음,,,,,
 seed-lagavulin-10,라가불린 10년 (Lagavulin 10 Year Old),사진 없음,,,,,
-seed-laphroaig-triple-wood,라프로익 트리플 우드 (Laphroaig Triple Wood),사진은 맞지만 품질 낮음,"216×450, 481×1000","Lord van Tasm, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Laphroaig_Triple_Wood.jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-laphroaig-triple-wood,라프로익 트리플 우드 (Laphroaig Triple Wood),사진은 맞지만 품질 낮음,"216×450, 481×1000","Lord van Tasm, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Laphroaig_Triple_Wood.jpg,반사광 있음
 seed-bowmore-25,보모어 25년 (Bowmore 25 Year Old),사진 없음,,,,,
-seed-bruichladdich-bere-barley,브룩라디 베어 발리 (Bruichladdich Bere Barley),사진은 맞지만 품질 낮음,"199×450, 442×1000","Bruichladdich Distillery, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Bruichladdich_Bere_Barley_2006_Islay_Single_Malt_Scotch_Whisky.jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-bruichladdich-bere-barley,브룩라디 베어 발리 (Bruichladdich Bere Barley),사진은 맞지만 품질 낮음,"199×450, 442×1000","Bruichladdich Distillery, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Bruichladdich_Bere_Barley_2006_Islay_Single_Malt_Scotch_Whisky.jpg,반사광 있음
 seed-port-charlotte-olc,포트 샬롯 OLC (Port Charlotte OLC),사진 없음,,,,,
 seed-arran-21,아란 21년 (Arran 21 Year Old),사진 없음,,,,,
 seed-arran-barrel-reserve,아란 배럴 리저브 (Arran Barrel Reserve),정상,"145×450, 323×1000","Toxophilus, 위키미디어 공용, 배경 제거",CC BY-SA 4.0,"https://commons.wikimedia.org/wiki/File:The_Arran,_whisky.jpg",
@@ -755,7 +755,7 @@ seed-very-old-barton,베리 올드 바턴 (Very Old Barton Bottled in Bond),사�
 seed-barton-1792-full-proof,1792 풀 프루프 (1792 Full Proof),사진 없음,,,,,
 seed-barton-1792-bib,1792 보틀드 인 본드 (1792 Bottled in Bond),사진 없음,,,,,
 seed-benchmark-old-no8,벤치마크 올드 넘버 8 (Benchmark Old No. 8),사진 없음,,,,,
-seed-ancient-age,에인션트 에이지 (Ancient Age),사진은 맞지만 품질 낮음,"271×450, 603×1000","Craiglduncan, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Ancient_Age.JPG,병 일부 잘림 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-ancient-age,에인션트 에이지 (Ancient Age),사진은 맞지만 품질 낮음,"271×450, 603×1000","Craiglduncan, 위키미디어 공용, 배경 제거",CC BY-SA 3.0,https://commons.wikimedia.org/wiki/File:Ancient_Age.JPG,병 일부 잘림
 seed-old-crow,올드 크로우 (Old Crow),사진 없음,,,,,
 seed-early-times,얼리 타임즈 (Early Times),사진 없음,,,,,
 seed-rebel-100,레벨 100 (Rebel 100),사진 없음,,,,,
@@ -792,8 +792,8 @@ seed-jameson-caskmates-ipa,제임슨 캐스크메이트 IPA (Jameson Caskmates I
 seed-blantons-black,블랜튼 블랙 (Blanton's Black Label),사진 없음,,,,,
 seed-basil-hayden-dark-rye,베이질 헤이든 다크 라이 (Basil Hayden Dark Rye),사진 없음,,,,,
 seed-old-forester-1910,올드 포레스터 1910 (Old Forester 1910 Old Fine Whisky),사진 없음,,,,,
-seed-elijah-craig-rye,일라이자 크레이그 라이 (Elijah Craig Straight Rye),사진은 맞지만 품질 낮음,"181×450, 403×1000","David, 위키미디어 공용, 배경 제거",CC BY 2.0,https://commons.wikimedia.org/wiki/File:Elijah_Craig_Straight_Rye_Whiskey_(51993102285).jpg,반사광 있음 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-elijah-craig-rye,일라이자 크레이그 라이 (Elijah Craig Straight Rye),사진은 맞지만 품질 낮음,"181×450, 403×1000","David, 위키미디어 공용, 배경 제거",CC BY 2.0,https://commons.wikimedia.org/wiki/File:Elijah_Craig_Straight_Rye_Whiskey_(51993102285).jpg,반사광 있음
 seed-crown-royal-reserve,크라운 로얄 리저브 (Crown Royal Reserve),사진 없음,,,,,
 seed-canadian-mist,캐나디언 미스트 (Canadian Mist),사진 없음,,,,,
-seed-black-velvet,블랙 벨벳 (Black Velvet),사진은 맞지만 품질 낮음,"201×450, 447×1000","Craiglduncan at English Wikipedia, 위키미디어 공용, 배경 제거",CC BY 3.0,https://commons.wikimedia.org/wiki/File:Black_Velvet_Canadian_Whisky.jpg,병 일부 잘림 / 원래 배경 유지(병이 사진 밖으로 잘림)
+seed-black-velvet,블랙 벨벳 (Black Velvet),사진은 맞지만 품질 낮음,"201×450, 447×1000","Craiglduncan at English Wikipedia, 위키미디어 공용, 배경 제거",CC BY 3.0,https://commons.wikimedia.org/wiki/File:Black_Velvet_Canadian_Whisky.jpg,병 일부 잘림
 seed-alberta-premium,앨버타 프리미엄 (Alberta Premium),사진 없음,,,,,

@@ -39,7 +39,8 @@ for (const [id, im] of Object.entries(db.images)) {
   const src = `public/${im.file}`;
   if (!existsSync(src)) { report.push({ id, ok: false, why: '원본 파일 없음' }); continue; }
   const out = sizedFiles(id);
-  const mode = im.hq ? 'trim' : NO_CUTOUT.has(im.note) ? 'plain' : 'cutout';
+  // 이미 배경을 지운 사진(고화질·라벨 확인 누끼)은 다시 지우지 않고 여백만 자른다. 다시 지우면 꼭 맞게 자른 병이 '사진 밖으로 잘림'으로 잘못 걸린다.
+  const mode = im.hq || im.cutout ? 'trim' : NO_CUTOUT.has(im.note) ? 'plain' : 'cutout';
   const res = await py.run({ src, out: { 450: `public/${out[450]}`, 1000: `public/${out[1000]}` }, mode });
   if (!res.ok) { report.push({ id, ok: false, mode, why: res.why }); continue; }
   const sizes = [450, 1000]
