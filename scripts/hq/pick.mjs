@@ -107,7 +107,7 @@ async function main() {
       replaces: db.images[p.id]?.file,
       source: page.ov || page.off ? ii.url : hqDownloadUrl(ii),
       product: ii.descriptionurl,
-      credit: `${stripHtml(meta.Artist?.value) || '작성자 미상'}, ${page.ov ? sourceName(page.ov) : page.off ? 'Open Food Facts' : '위키미디어 공용'}, 배경 제거`,
+      credit: page.off ? 'Open Food Facts 기여자, 배경 제거' : `${stripHtml(meta.Artist?.value) || '작성자 미상'}, ${page.ov ? sourceName(page.ov) : '위키미디어 공용'}, 배경 제거`,
       license: meta.LicenseShortName?.value ?? '',
       cutout: true,
       hq: q.ok,
