@@ -90,7 +90,7 @@
    "title": "File:Tamnavulin Double.jpg",
    "by": "Claude (라벨 확인)",
    "at": "2026-12-26",
-   "result": "검수 대기(품질 낮음: 덩어리 2개)"
+   "result": "배경 제거 실패(상자만 남음) — 사진은 맞지만 다른 사진이 필요"
   },
   {
    "id": "seed-aberfeldy-12",
@@ -125,14 +125,14 @@
    "title": "File:Arran quarter cask.jpg",
    "by": "Claude (라벨 확인)",
    "at": "2026-12-26",
-   "result": "검수 대기(품질 낮음: 덩어리 2개)"
+   "result": "배경 제거 실패(상자(원통)만 남음) — 사진은 맞지만 다른 사진이 필요"
   },
   {
    "id": "seed-lagavulin-distillers-edition",
    "title": "File:Lagavulin Islay Single Malt Scotch Whisky The Distillers edition.jpg",
    "by": "Claude (라벨 확인)",
    "at": "2026-12-26",
-   "result": "검수 대기(품질 낮음: 덩어리 2개, 반사 얼룩 1.49%)"
+   "result": "배경 제거 실패(상자만 남음) — 사진은 맞지만 다른 사진이 필요"
   },
   {
    "id": "seed-bowmore-15",
@@ -146,7 +146,7 @@
    "title": "File:Bowmore Islay Single Malt 18.jpg",
    "by": "Claude (라벨 확인)",
    "at": "2026-12-26",
-   "result": "검수 대기(품질 낮음: 덩어리 2개, 날아간 부분 8.9%, 반사 얼룩 35.84%)"
+   "result": "배경 제거 실패(상자(원통)만 남음) — 사진은 맞지만 다른 사진이 필요"
   },
   {
    "id": "seed-kilchoman-sanaig",
@@ -195,7 +195,7 @@
    "title": "File:Midleton Very Rare.jpg",
    "by": "Claude (라벨 확인)",
    "at": "2026-12-26",
-   "result": "검수 대기(품질 낮음: 덩어리 2개)"
+   "result": "배경 제거 실패(나무 상자만 남음) — 사진은 맞지만 다른 사진이 필요"
   },
   {
    "id": "seed-kilbeggan",
@@ -293,14 +293,14 @@
    "title": "File:The Two Of Us Canadian Club (56186530).jpeg",
    "by": "Claude (라벨 확인)",
    "at": "2026-12-26",
-   "result": "검수 대기(품질 낮음: 날아간 부분 4.51%, 반사 얼룩 7.88%, 비율 0.634, 가장자리에서 잘림)"
+   "result": "배경 제거 실패(병 모양이 깨짐) — 사진은 맞지만 다른 사진이 필요"
   },
   {
    "id": "seed-glen-elgin-12",
    "title": "File:Glen Elgin 12yrs Whisky Bottle.jpg",
    "by": "Claude (라벨 확인)",
    "at": "2026-12-26",
-   "result": "검수 대기(품질 낮음: 덩어리 2개, 반사 얼룩 10.84%)"
+   "result": "배경 제거 실패(상자만 남음) — 사진은 맞지만 다른 사진이 필요"
   },
   {
    "id": "seed-cragganmore-distillers-edition",
@@ -328,7 +328,7 @@
    "title": "File:Jura -18 years old - Scotch Whisky.jpg",
    "by": "Claude (라벨 확인)",
    "at": "2026-12-26",
-   "result": "검수 대기(품질 낮음: 덩어리 2개, 날아간 부분 1.13%, 반사 얼룩 15.7%)"
+   "result": "배경 제거 실패(상자만 남음) — 사진은 맞지만 다른 사진이 필요"
   },
   {
    "id": "seed-black-and-white",
