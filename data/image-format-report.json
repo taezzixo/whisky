@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T07:06:07.996Z",
+ "at": "2026-12-27T09:55:03.524Z",
  "items": [
   {
    "id": "seed-aberfeldy-12",
@@ -90,6 +90,26 @@
     {
      "file": "img/w/aberlour-16-1000.webp",
      "w": 347,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-aberlour-abunadh",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "glare",
+   "sizes": [
+    {
+     "file": "img/w/aberlour-abunadh-450.webp",
+     "w": 166,
+     "h": 450
+    },
+    {
+     "file": "img/w/aberlour-abunadh-1000.webp",
+     "w": 370,
      "h": 1000
     }
    ],
@@ -713,18 +733,18 @@
   {
    "id": "seed-bushmills-10",
    "ok": true,
-   "mode": "plain",
+   "mode": "trim",
    "why": "",
-   "note": "multi",
+   "note": "glare",
    "sizes": [
     {
      "file": "img/w/bushmills-10-450.webp",
-     "w": 139,
+     "w": 123,
      "h": 450
     },
     {
      "file": "img/w/bushmills-10-1000.webp",
-     "w": 309,
+     "w": 273,
      "h": 1000
     }
    ],
@@ -756,6 +776,26 @@
     "coverage": 0.401,
     "srcH": 928
    }
+  },
+  {
+   "id": "seed-bushmills-21",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "glare",
+   "sizes": [
+    {
+     "file": "img/w/bushmills-21-450.webp",
+     "w": 129,
+     "h": 450
+    },
+    {
+     "file": "img/w/bushmills-21-1000.webp",
+     "w": 287,
+     "h": 1000
+    }
+   ],
+   "metrics": null
   },
   {
    "id": "seed-bushmills-original",
@@ -1132,29 +1172,22 @@
   {
    "id": "seed-four-roses-bourbon",
    "ok": true,
-   "mode": "cutout",
+   "mode": "trim",
    "why": "",
    "note": "glare",
    "sizes": [
     {
      "file": "img/w/four-roses-bourbon-450.webp",
-     "w": 184,
+     "w": 131,
      "h": 450
     },
     {
      "file": "img/w/four-roses-bourbon-1000.webp",
-     "w": 281,
-     "h": 686
+     "w": 291,
+     "h": 1000
     }
    ],
-   "metrics": {
-    "objects": 1,
-    "edges": 1,
-    "ratio": 0.412,
-    "fill": 0.734,
-    "coverage": 0.481,
-    "srcH": 680
-   }
+   "metrics": null
   },
   {
    "id": "seed-gentleman-jack",
@@ -1472,29 +1505,22 @@
   {
    "id": "seed-highland-park-12",
    "ok": true,
-   "mode": "cutout",
+   "mode": "trim",
    "why": "",
-   "note": "",
+   "note": "cut",
    "sizes": [
     {
      "file": "img/w/highland-park-12-450.webp",
-     "w": 152,
+     "w": 171,
      "h": 450
     },
     {
      "file": "img/w/highland-park-12-1000.webp",
-     "w": 338,
+     "w": 381,
      "h": 1000
     }
    ],
-   "metrics": {
-    "objects": 1,
-    "edges": 1,
-    "ratio": 0.334,
-    "fill": 0.745,
-    "coverage": 0.647,
-    "srcH": 1696
-   }
+   "metrics": null
   },
   {
    "id": "seed-hundred-pipers",
@@ -1531,6 +1557,26 @@
     {
      "file": "img/w/jack-daniels-old-no7-1000.webp",
      "w": 664,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-jack-daniels-single-barrel",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "glare",
+   "sizes": [
+    {
+     "file": "img/w/jack-daniels-single-barrel-450.webp",
+     "w": 212,
+     "h": 450
+    },
+    {
+     "file": "img/w/jack-daniels-single-barrel-1000.webp",
+     "w": 471,
      "h": 1000
     }
    ],
@@ -2234,29 +2280,22 @@
   {
    "id": "seed-oban-14",
    "ok": true,
-   "mode": "cutout",
+   "mode": "trim",
    "why": "",
    "note": "",
    "sizes": [
     {
      "file": "img/w/oban-14-450.webp",
-     "w": 129,
+     "w": 109,
      "h": 450
     },
     {
      "file": "img/w/oban-14-1000.webp",
-     "w": 287,
+     "w": 242,
      "h": 1000
     }
    ],
-   "metrics": {
-    "objects": 1,
-    "edges": 1,
-    "ratio": 0.283,
-    "fill": 0.718,
-    "coverage": 0.463,
-    "srcH": 1792
-   }
+   "metrics": null
   },
   {
    "id": "seed-old-overholt",
@@ -2764,26 +2803,44 @@
    }
   },
   {
+   "id": "seed-vat-69",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "cut",
+   "sizes": [
+    {
+     "file": "img/w/vat-69-450.webp",
+     "w": 151,
+     "h": 450
+    },
+    {
+     "file": "img/w/vat-69-1000.webp",
+     "w": 335,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
    "id": "seed-wild-turkey-101",
    "ok": true,
-   "mode": "cutout",
+   "mode": "trim",
    "why": "",
-   "note": "",
+   "note": "cut",
    "sizes": [
     {
      "file": "img/w/wild-turkey-101-450.webp",
-     "w": 125,
-     "h": 386
+     "w": 131,
+     "h": 450
+    },
+    {
+     "file": "img/w/wild-turkey-101-1000.webp",
+     "w": 210,
+     "h": 720
     }
    ],
-   "metrics": {
-    "objects": 1,
-    "edges": 1,
-    "ratio": 0.312,
-    "fill": 0.686,
-    "coverage": 0.513,
-    "srcH": 382
-   }
+   "metrics": null
   },
   {
    "id": "seed-wild-turkey-rare-breed",
@@ -2810,16 +2867,16 @@
    "ok": true,
    "mode": "trim",
    "why": "",
-   "note": "box",
+   "note": "cut",
    "sizes": [
     {
      "file": "img/w/william-lawsons-450.webp",
-     "w": 124,
+     "w": 111,
      "h": 450
     },
     {
      "file": "img/w/william-lawsons-1000.webp",
-     "w": 276,
+     "w": 246,
      "h": 1000
     }
    ],
@@ -2851,6 +2908,26 @@
     "coverage": 0.566,
     "srcH": 2094
    }
+  },
+  {
+   "id": "seed-yamazaki-18",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "cut",
+   "sizes": [
+    {
+     "file": "img/w/yamazaki-18-450.webp",
+     "w": 158,
+     "h": 450
+    },
+    {
+     "file": "img/w/yamazaki-18-1000.webp",
+     "w": 352,
+     "h": 1000
+    }
+   ],
+   "metrics": null
   },
   {
    "id": "seed-yamazaki-dr",

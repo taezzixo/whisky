@@ -253,15 +253,32 @@
    "rights": "unknown"
   },
   "seed-bushmills-21": {
-   "file": "img/w/bushmills-21.webp",
-   "source": "사용자 제공 캡처(2026-11-14)",
-   "credit": "사용자 제공 이미지",
-   "license": "사용권 불명 (출처·라이선스 미확인, 2026-11-14 사용자 결정으로 사용)",
+   "file": "img/w/bushmills-21-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Bushmills_21_Years_Old_Single_Malt.JPG/1280px-Bushmills_21_Years_Old_Single_Malt.JPG",
+   "product": "https://commons.wikimedia.org/wiki/File:Bushmills_21_Years_Old_Single_Malt.JPG",
+   "credit": "Datenralfi, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
    "cutout": true,
-   "w": 140,
-   "h": 344,
-   "at": "2026-11-14",
-   "rights": "unknown"
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-27",
+   "w": 287,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/bushmills-21-450.webp",
+     "w": 129,
+     "h": 450
+    },
+    {
+     "file": "img/w/bushmills-21-1000.webp",
+     "w": 287,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-27"
   },
   "seed-lagavulin-16": {
    "file": "img/w/lagavulin-16-1000.webp",
@@ -366,15 +383,32 @@
    "rights": "unknown"
   },
   "seed-aberlour-abunadh": {
-   "file": "img/w/aberlour-abunadh.webp",
-   "source": "사용자 제공 캡처(2026-11-14)",
-   "credit": "사용자 제공 이미지",
-   "license": "사용권 불명 (출처·라이선스 미확인, 2026-11-14 사용자 결정으로 사용)",
+   "file": "img/w/aberlour-abunadh-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Aberlour_A%27bunadh_Batch_59.jpg/1280px-Aberlour_A%27bunadh_Batch_59.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Aberlour_A%27bunadh_Batch_59.jpg",
+   "credit": "Paweł Mazurek KRK, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
    "cutout": true,
-   "w": 132,
-   "h": 312,
-   "at": "2026-11-14",
-   "rights": "unknown"
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-27",
+   "w": 370,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/aberlour-abunadh-450.webp",
+     "w": 166,
+     "h": 450
+    },
+    {
+     "file": "img/w/aberlour-abunadh-1000.webp",
+     "w": 370,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-27"
   },
   "seed-bruichladdich-black-art-6-1": {
    "file": "img/w/bruichladdich-black-art-6-1.webp",
@@ -443,26 +477,60 @@
    "rights": "unknown"
   },
   "seed-jack-daniels-single-barrel": {
-   "file": "img/w/jack-daniels-single-barrel.webp",
-   "source": "사용자 제공 캡처(2026-11-14)",
-   "credit": "사용자 제공 이미지",
-   "license": "사용권 불명 (출처·라이선스 미확인, 2026-11-14 사용자 결정으로 사용)",
+   "file": "img/w/jack-daniels-single-barrel-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/W2417-JackDaniels_SingleBarrelSelect2_70_4249.JPG/1280px-W2417-JackDaniels_SingleBarrelSelect2_70_4249.JPG",
+   "product": "https://commons.wikimedia.org/wiki/File:W2417-JackDaniels_SingleBarrelSelect2_70_4249.JPG",
+   "credit": "Llann Wé², 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 4.0",
    "cutout": true,
-   "w": 172,
-   "h": 340,
-   "at": "2026-11-14",
-   "rights": "unknown"
+   "hq": false,
+   "note": "glare",
+   "labelChecked": "2026-12-27",
+   "w": 471,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/jack-daniels-single-barrel-450.webp",
+     "w": 212,
+     "h": 450
+    },
+    {
+     "file": "img/w/jack-daniels-single-barrel-1000.webp",
+     "w": 471,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-27"
   },
   "seed-yamazaki-18": {
-   "file": "img/w/yamazaki-18.webp",
-   "source": "사용자 제공 캡처(2026-11-14)",
-   "credit": "사용자 제공 이미지",
-   "license": "사용권 불명 (출처·라이선스 미확인, 2026-11-14 사용자 결정으로 사용)",
+   "file": "img/w/yamazaki-18-1000.webp",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Yamazaki_Single_Malt_Whisky.JPG/1280px-Yamazaki_Single_Malt_Whisky.JPG",
+   "product": "https://commons.wikimedia.org/wiki/File:Yamazaki_Single_Malt_Whisky.JPG",
+   "credit": "4028mdk09, 위키미디어 공용, 배경 제거",
+   "license": "CC BY-SA 3.0",
    "cutout": true,
-   "w": 132,
-   "h": 340,
-   "at": "2026-11-14",
-   "rights": "unknown"
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-27",
+   "w": 352,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/yamazaki-18-450.webp",
+     "w": 158,
+     "h": 450
+    },
+    {
+     "file": "img/w/yamazaki-18-1000.webp",
+     "w": 352,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-27"
   },
   "seed-glenlivet-25": {
    "file": "img/w/glenlivet-25.webp",
@@ -644,27 +712,30 @@
   },
   "seed-oban-14": {
    "file": "img/w/oban-14-1000.webp",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Oban_Single_malt_Whisky_14_years_old.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:Oban_Single_malt_Whisky_14_years_old.jpg",
-   "credit": "Look Sharp! at Dutch Wikipedia (Original text: P. Brundel), 위키미디어 공용",
-   "license": "CC BY-SA 3.0",
-   "at": "2026-11-16",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/9/98/Oban_14yo.jpg",
+   "product": "https://commons.wikimedia.org/wiki/File:Oban_14yo.jpg",
+   "credit": "Björn Rath, 위키미디어 공용, 배경 제거",
+   "license": "Public domain",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-27",
+   "w": 242,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
    "sizes": [
     {
      "file": "img/w/oban-14-450.webp",
-     "w": 129,
+     "w": 109,
      "h": 450
     },
     {
      "file": "img/w/oban-14-1000.webp",
-     "w": 287,
+     "w": 242,
      "h": 1000
     }
    ],
-   "w": 287,
-   "h": 1000,
-   "cutout": true,
-   "formatted": "2026-12-25"
+   "formatted": "2026-12-27"
   },
   "seed-clynelish-14": {
    "file": "img/w/clynelish-14-1000.webp",
@@ -693,27 +764,31 @@
   },
   "seed-highland-park-12": {
    "file": "img/w/highland-park-12-1000.webp",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/3/35/Highland_Park_Single_Malt_Whisky_12_years_old.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "product": "https://commons.wikimedia.org/wiki/File:Highland_Park_Single_Malt_Whisky_12_years_old.jpg",
-   "credit": "Pbrundel, 위키미디어 공용",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Highland_Park_12_Years_Old_Single_Malt.JPG/1280px-Highland_Park_12_Years_Old_Single_Malt.JPG",
+   "product": "https://commons.wikimedia.org/wiki/File:Highland_Park_12_Years_Old_Single_Malt.JPG",
+   "credit": "Datenralfi, 위키미디어 공용, 배경 제거",
    "license": "CC BY-SA 3.0",
-   "at": "2026-11-16",
+   "cutout": true,
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-27",
+   "w": 381,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
    "sizes": [
     {
      "file": "img/w/highland-park-12-450.webp",
-     "w": 152,
+     "w": 171,
      "h": 450
     },
     {
      "file": "img/w/highland-park-12-1000.webp",
-     "w": 338,
+     "w": 381,
      "h": 1000
     }
    ],
-   "w": 338,
-   "h": 1000,
-   "cutout": true,
-   "formatted": "2026-12-25"
+   "formatted": "2026-12-27"
   },
   "seed-talisker-10": {
    "file": "img/w/talisker-10-1000.webp",
@@ -990,23 +1065,32 @@
    "formatted": "2026-12-25"
   },
   "seed-wild-turkey-101": {
-   "file": "img/w/wild-turkey-101-450.webp",
-   "source": "https://images.openfoodfacts.org/images/products/072/105/989/7501/front_en.6.400.jpg",
-   "product": "https://world.openfoodfacts.org/product/0721059897501",
-   "credit": "Open Food Facts 기여자",
+   "file": "img/w/wild-turkey-101-1000.webp",
+   "source": "https://images.openfoodfacts.org/images/products/800/004/050/0081/front_es.5.full.jpg",
+   "product": "https://world.openfoodfacts.org/product/8000040500081",
+   "credit": "Open Food Facts 기여자, 배경 제거",
    "license": "CC BY-SA 3.0",
-   "at": "2026-11-16",
+   "cutout": true,
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-27",
+   "w": 210,
+   "h": 720,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
    "sizes": [
     {
      "file": "img/w/wild-turkey-101-450.webp",
-     "w": 125,
-     "h": 386
+     "w": 131,
+     "h": 450
+    },
+    {
+     "file": "img/w/wild-turkey-101-1000.webp",
+     "w": 210,
+     "h": 720
     }
    ],
-   "w": 125,
-   "h": 386,
-   "cutout": true,
-   "formatted": "2026-12-25"
+   "formatted": "2026-12-27"
   },
   "seed-buffalo-trace": {
    "file": "img/w/buffalo-trace-450.webp",
@@ -1381,29 +1465,31 @@
   },
   "seed-william-lawsons": {
    "file": "img/w/william-lawsons-1000.webp",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/2/24/William_Lawson%27s_blended_Scotch_Whisky.jpg",
-   "product": "https://commons.wikimedia.org/wiki/File:William_Lawson%27s_blended_Scotch_Whisky.jpg",
-   "credit": "Amitbalani, 위키미디어 공용, 배경 제거",
-   "license": "CC0",
+   "source": "https://images.openfoodfacts.org/images/products/501/075/200/0307/front_fr.7.full.jpg",
+   "product": "https://world.openfoodfacts.org/product/5010752000307",
+   "credit": "Open Food Facts 기여자, 배경 제거",
+   "license": "CC BY-SA 3.0",
    "cutout": true,
-   "hq": true,
-   "w": 276,
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-27",
+   "w": 246,
    "h": 1000,
-   "at": "2026-11-29",
-   "note": "box",
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
    "sizes": [
     {
      "file": "img/w/william-lawsons-450.webp",
-     "w": 124,
+     "w": 111,
      "h": 450
     },
     {
      "file": "img/w/william-lawsons-1000.webp",
-     "w": 276,
+     "w": 246,
      "h": 1000
     }
    ],
-   "formatted": "2026-12-25"
+   "formatted": "2026-12-27"
   },
   "seed-bowmore-12": {
    "file": "img/w/bowmore-12-1000.webp",
@@ -2508,27 +2594,27 @@
    "product": "https://commons.wikimedia.org/wiki/File:Bushmills_10_Years_Old_Single_Malt.JPG",
    "credit": "Datenralfi, 위키미디어 공용, 배경 제거",
    "license": "CC BY-SA 3.0",
+   "cutout": true,
    "hq": false,
-   "note": "multi",
-   "labelChecked": "2026-12-26",
-   "w": 309,
+   "note": "glare",
+   "labelChecked": "2026-12-27",
+   "w": 273,
    "h": 1000,
-   "at": "2026-12-26",
-   "reviewed": "2026-12-26",
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
    "sizes": [
     {
      "file": "img/w/bushmills-10-450.webp",
-     "w": 139,
+     "w": 123,
      "h": 450
     },
     {
      "file": "img/w/bushmills-10-1000.webp",
-     "w": 309,
+     "w": 273,
      "h": 1000
     }
    ],
-   "formatted": "2026-12-26",
-   "cutout": true
+   "formatted": "2026-12-27"
   },
   "seed-bushmills-16": {
    "file": "img/w/bushmills-16-1000.webp",
@@ -2763,24 +2849,24 @@
    "cutout": true,
    "hq": false,
    "note": "glare",
-   "labelChecked": "2026-12-26",
-   "w": 281,
-   "h": 686,
-   "at": "2026-12-26",
-   "reviewed": "2026-12-26",
+   "labelChecked": "2026-12-27",
+   "w": 291,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
    "sizes": [
     {
      "file": "img/w/four-roses-bourbon-450.webp",
-     "w": 184,
+     "w": 131,
      "h": 450
     },
     {
      "file": "img/w/four-roses-bourbon-1000.webp",
-     "w": 281,
-     "h": 686
+     "w": 291,
+     "h": 1000
     }
    ],
-   "formatted": "2026-12-26"
+   "formatted": "2026-12-27"
   },
   "seed-old-overholt": {
    "file": "img/w/old-overholt-1000.webp",
@@ -3657,6 +3743,34 @@
      "file": "img/w/alberta-premium-1000.webp",
      "w": 145,
      "h": 476
+    }
+   ],
+   "formatted": "2026-12-27"
+  },
+  "seed-vat-69": {
+   "file": "img/w/vat-69-1000.webp",
+   "source": "https://images.openfoodfacts.org/images/products/500/029/226/1115/3.jpg",
+   "product": "https://world.openfoodfacts.org/product/5000292261115",
+   "credit": "Open Food Facts 기여자, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-27",
+   "w": 335,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/vat-69-450.webp",
+     "w": 151,
+     "h": 450
+    },
+    {
+     "file": "img/w/vat-69-1000.webp",
+     "w": 335,
+     "h": 1000
     }
    ],
    "formatted": "2026-12-27"
@@ -4649,6 +4763,134 @@
   {
    "id": "seed-black-and-white",
    "key": "https://commons.wikimedia.org/wiki/File:%22Black_%26_White%22_scotch_whisky_%22James_Buchanan_%26_Co.,_Ltd.%22_1908_ad_from_the_United_States_-_The_World_almanac_and_encyclopedia_(IA_worldalmanacency1908newy)_(page_1004_crop).jpg"
+  },
+  {
+   "id": "seed-glenmorangie-lasanta",
+   "key": "OFF 5010494917840"
+  },
+  {
+   "id": "seed-glenmorangie-lasanta",
+   "key": "https://world.openfoodfacts.org/product/5010494917840"
+  },
+  {
+   "id": "seed-chivas-regal-xv",
+   "key": "OFF 5000299622162"
+  },
+  {
+   "id": "seed-chivas-regal-xv",
+   "key": "https://world.openfoodfacts.org/product/5000299622162"
+  },
+  {
+   "id": "seed-lagavulin-8",
+   "key": "OFF 5000281050546"
+  },
+  {
+   "id": "seed-lagavulin-8",
+   "key": "https://world.openfoodfacts.org/product/5000281050546"
+  },
+  {
+   "id": "seed-glenfiddich-14-bourbon-barrel",
+   "key": "OFF 5010327324333"
+  },
+  {
+   "id": "seed-glenfiddich-14-bourbon-barrel",
+   "key": "https://world.openfoodfacts.org/product/5010327324333"
+  },
+  {
+   "id": "seed-compass-box-peat-monster",
+   "key": "OFF 5065000482190"
+  },
+  {
+   "id": "seed-compass-box-peat-monster",
+   "key": "https://world.openfoodfacts.org/product/5065000482190"
+  },
+  {
+   "id": "seed-sazerac-rye",
+   "key": "OFF 0088004139940"
+  },
+  {
+   "id": "seed-sazerac-rye",
+   "key": "https://world.openfoodfacts.org/product/0088004139940"
+  },
+  {
+   "id": "seed-four-roses-single-barrel",
+   "key": "OFF 5000299603017"
+  },
+  {
+   "id": "seed-four-roses-single-barrel",
+   "key": "https://world.openfoodfacts.org/product/5000299603017"
+  },
+  {
+   "id": "seed-jack-daniels-rye",
+   "key": "OFF 5099873011737"
+  },
+  {
+   "id": "seed-jack-daniels-rye",
+   "key": "https://world.openfoodfacts.org/product/5099873011737"
+  },
+  {
+   "id": "seed-nikka-taketsuru",
+   "key": "OFF 4904230034971"
+  },
+  {
+   "id": "seed-nikka-taketsuru",
+   "key": "https://world.openfoodfacts.org/product/4904230034971"
+  },
+  {
+   "id": "seed-clan-campbell",
+   "key": "OFF 3163937630102"
+  },
+  {
+   "id": "seed-clan-campbell",
+   "key": "https://world.openfoodfacts.org/product/3163937630102"
+  },
+  {
+   "id": "seed-loch-lomond-single-grain",
+   "key": "OFF 5016840050216"
+  },
+  {
+   "id": "seed-loch-lomond-single-grain",
+   "key": "https://world.openfoodfacts.org/product/5016840050216"
+  },
+  {
+   "id": "seed-jack-daniels-triple-mash",
+   "key": "OFF 0082184005965"
+  },
+  {
+   "id": "seed-jack-daniels-triple-mash",
+   "key": "https://world.openfoodfacts.org/product/0082184005965"
+  },
+  {
+   "id": "seed-bulleit-barrel-strength",
+   "key": "OFF 0082000778516"
+  },
+  {
+   "id": "seed-bulleit-barrel-strength",
+   "key": "https://world.openfoodfacts.org/product/0082000778516"
+  },
+  {
+   "id": "seed-paddy",
+   "key": "OFF 1210000100771"
+  },
+  {
+   "id": "seed-paddy",
+   "key": "https://world.openfoodfacts.org/product/1210000100771"
+  },
+  {
+   "id": "seed-crown-royal-black",
+   "key": "OFF 0082000750437"
+  },
+  {
+   "id": "seed-crown-royal-black",
+   "key": "https://world.openfoodfacts.org/product/0082000750437"
+  },
+  {
+   "id": "seed-glenfiddich-15-distillery-edition",
+   "key": "OFF 5010327325224"
+  },
+  {
+   "id": "seed-glenfiddich-15-distillery-edition",
+   "key": "https://world.openfoodfacts.org/product/5010327325224"
   }
  ],
  "noteKinds": {
