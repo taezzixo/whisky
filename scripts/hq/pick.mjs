@@ -14,7 +14,7 @@ import { hqDownloadUrl, hqQuality, qualityNote } from '../lib/hq.mjs';
 import { addPending, emptyReview, REVIEW_DIR, reviewFile } from '../lib/review.mjs';
 import { getBuffer, getJson, getMediaWiki, UA } from '../sources/http.mjs';
 import { ovLicense } from './scan-openverse.mjs';
-import { offFullUrl } from './scan-off.mjs';
+import { offFullUrl, offImageDir } from './scan-off.mjs';
 
 const PYTHON = process.env.HQ_PYTHON ?? 'python3';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -73,9 +73,10 @@ async function main() {
   // Open Food Facts 사진(CC BY-SA 3.0): 앞면 사진의 큰 원본
   for (const p of todo.filter((x) => x.off)) {
     try {
-      const r = await getJson(`https://world.openfoodfacts.org/api/v2/product/${p.off}?fields=code,product_name,brands,image_front_url,selected_images`, { tries: 3, baseDelayMs: 5000, headers: { 'User-Agent': UA } });
+      const r = await getJson(`https://world.openfoodfacts.org/api/v2/product/${p.off}?fields=code,product_name,brands,image_front_url,selected_images,images`, { tries: 3, baseDelayMs: 5000, headers: { 'User-Agent': UA } });
       const img = r?.product && frontImageUrl(r.product);
-      if (img) pages.set(p.title, { off: r.product, imageinfo: [{ url: offFullUrl(img), descriptionurl: `https://world.openfoodfacts.org/product/${p.off}`, extmetadata: { LicenseShortName: { value: IMAGE_LICENSE }, Artist: { value: 'Open Food Facts 기여자' } } }] });
+      const raw = /^\d+$/.test(String(p.img ?? '')) && offImageDir(img); // 원본 사진(자르기 전)을 고른 경우
+      if (img) pages.set(p.title, { off: r.product, imageinfo: [{ url: raw ? `${raw}/${p.img}.jpg` : offFullUrl(img), descriptionurl: `https://world.openfoodfacts.org/product/${p.off}`, extmetadata: { LicenseShortName: { value: IMAGE_LICENSE }, Artist: { value: 'Open Food Facts 기여자' } } }] });
     } catch (e) { console.error(`[pick] OFF ${p.off}: ${e.message.slice(0, 60)}`); }
     await sleep(800);
   }

@@ -13,8 +13,12 @@ import { emptyReview } from '../lib/review.mjs';
 import { getBuffer, getJson, UA } from '../sources/http.mjs';
 
 const DEADLINE = Date.now() + Number(process.env.HQ_MINUTES ?? 120) * 60_000;
-const PER = Number(process.env.HQ_PER ?? 4);
-const FIELDS = 'code,product_name,brands,image_front_url,image_front_small_url,selected_images';
+const PER = Number(process.env.HQ_PER ?? (process.env.OFF_RAW !== '0' ? 14 : 4));
+const FIELDS = 'code,product_name,brands,image_front_url,image_front_small_url,selected_images,images';
+// 2026-12-27 사용자 요청("잘린 사진은 조건에 맞는 품질로 대체"): 앞면 사진은 올린 사람이 라벨 쪽으로 자른 것이 많아
+// 병 뚜껑·바닥이 잘린다. 같은 제품에 올라온 원본 사진(자르기 전, images 의 숫자 키)도 후보로 모은다.
+const RAW = process.env.OFF_RAW !== '0';
+const RAW_MAX = Number(process.env.OFF_RAW_MAX ?? 6);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const readJson = async (p, d) => (existsSync(p) ? JSON.parse(await readFile(p, 'utf8')) : d);
 const NEG = /\b(gift|coffret|set|miniature|mini|5cl|50ml|tube|box|etui)\b/i;
@@ -32,6 +36,15 @@ export function offLoose(w, p) {
   const toks = productTokens(w);
   return !toks.length || toks.some((t) => name.includes(t));
 }
+
+/** 제품 사진 폴더 (…/images/products/505/580/741/6948/front_de.4.400.jpg → …/images/products/505/580/741/6948) */
+export function offImageDir(url) {
+  const m = String(url ?? '').match(/^(https:\/\/images\.openfoodfacts\.org\/images\/products\/[0-9/]+?)\/[^/]+\.jpg$/);
+  return m ? m[1] : null;
+}
+
+/** 올라온 원본 사진 번호들(자르기 전) — 최근 것부터 */
+export const offRawIds = (p) => Object.keys(p?.images ?? {}).filter((k) => /^\d+$/.test(k)).sort((a, b) => Number(b) - Number(a));
 
 /** 앞면 사진의 큰 원본 주소 (…/front_en.12.400.jpg → …/front_en.12.full.jpg) */
 export const offFullUrl = (url) => String(url ?? '').replace(/\.(\d+)\.(?:100|200|400)\.jpg$/, '.$1.full.jpg');
@@ -71,8 +84,16 @@ async function main() {
       const page = `https://world.openfoodfacts.org/product/${p.code}`;
       if (inRejectList(reject, page)) continue;
       const key = `off-${p.code}`;
-      out.files[key] ??= { off: p.code, title: `${p.brands ?? ''} ${p.product_name ?? ''}`.trim(), license: IMAGE_LICENSE, artist: 'Open Food Facts 기여자', page, url: offFullUrl(img), thumb: p.image_front_small_url || img };
+      const title = `${p.brands ?? ''} ${p.product_name ?? ''}`.trim();
+      out.files[key] ??= { off: p.code, title, license: IMAGE_LICENSE, artist: 'Open Food Facts 기여자', page, url: offFullUrl(img), thumb: p.image_front_small_url || img };
       top.push(key);
+      if (RAW) for (const n of offRawIds(p).slice(0, RAW_MAX)) {
+        const base = offImageDir(img);
+        if (!base) break;
+        const rk = `off-${p.code}-${n}`;
+        out.files[rk] ??= { off: p.code, img: n, title, license: IMAGE_LICENSE, artist: 'Open Food Facts 기여자', page, url: `${base}/${n}.jpg`, thumb: `${base}/${n}.400.jpg` };
+        top.push(rk);
+      }
       if (top.length >= PER) break;
     }
     out.whiskies.push({ id: w.id, name: w.name, brand: w.brand, age: w.age ?? null, pool: seen.size, cands: top.map((key) => ({ key })) });
@@ -80,7 +101,7 @@ async function main() {
   }
   let got = 0;
   for (const [key, f] of Object.entries(out.files)) {
-    try { await writeFile(`scan/img/${key}.jpg`, await getBuffer(f.url.replace('.full.jpg', '.400.jpg'), { tries: 2, baseDelayMs: 3000, timeoutMs: 30000, headers: { 'User-Agent': UA } })); got++; } catch {
+    try { await writeFile(`scan/img/${key}.jpg`, await getBuffer(f.img ? f.thumb : f.url.replace('.full.jpg', '.400.jpg'), { tries: 2, baseDelayMs: 3000, timeoutMs: 30000, headers: { 'User-Agent': UA } })); got++; } catch {
       try { await writeFile(`scan/img/${key}.jpg`, await getBuffer(f.thumb, { tries: 2, timeoutMs: 30000, headers: { 'User-Agent': UA } })); got++; } catch { f.missing = true; }
     }
     await sleep(300);
