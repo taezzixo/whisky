@@ -3334,6 +3334,141 @@
     }
    ],
    "formatted": "2026-12-26"
+  },
+  "seed-glenlivet-founders-reserve": {
+   "file": "img/w/glenlivet-founders-reserve-1000.webp",
+   "source": "https://images.openfoodfacts.org/images/products/008/043/210/9755/front_en.3.full.jpg",
+   "product": "https://world.openfoodfacts.org/product/0080432109755",
+   "credit": "Open Food Facts 기여자, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-27",
+   "w": 270,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/glenlivet-founders-reserve-450.webp",
+     "w": 122,
+     "h": 450
+    },
+    {
+     "file": "img/w/glenlivet-founders-reserve-1000.webp",
+     "w": 270,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-27"
+  },
+  "seed-bulleit-rye": {
+   "file": "img/w/bulleit-rye-1000.webp",
+   "source": "https://images.openfoodfacts.org/images/products/008/200/078/9628/front_de.4.full.jpg",
+   "product": "https://world.openfoodfacts.org/product/0082000789628",
+   "credit": "Open Food Facts 기여자, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-27",
+   "w": 397,
+   "h": 976,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/bulleit-rye-450.webp",
+     "w": 183,
+     "h": 450
+    },
+    {
+     "file": "img/w/bulleit-rye-1000.webp",
+     "w": 397,
+     "h": 976
+    }
+   ],
+   "formatted": "2026-12-27"
+  },
+  "seed-aberlour-16": {
+   "file": "img/w/aberlour-16-1000.webp",
+   "source": "https://images.openfoodfacts.org/images/products/500/029/929/8022/front_fr.3.full.jpg",
+   "product": "https://world.openfoodfacts.org/product/5000299298022",
+   "credit": "Open Food Facts 기여자, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-27",
+   "w": 347,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/aberlour-16-450.webp",
+     "w": 156,
+     "h": 450
+    },
+    {
+     "file": "img/w/aberlour-16-1000.webp",
+     "w": 347,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-27"
+  },
+  "seed-grants-triple-wood": {
+   "file": "img/w/grants-triple-wood-1000.webp",
+   "source": "https://images.openfoodfacts.org/images/products/501/032/720/2204/front_fr.3.full.jpg",
+   "product": "https://world.openfoodfacts.org/product/5010327202204",
+   "credit": "Open Food Facts 기여자, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-27",
+   "w": 278,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/grants-triple-wood-450.webp",
+     "w": 125,
+     "h": 450
+    },
+    {
+     "file": "img/w/grants-triple-wood-1000.webp",
+     "w": 278,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-27"
+  },
+  "seed-jameson-caskmates-ipa": {
+   "file": "img/w/jameson-caskmates-ipa-1000.webp",
+   "source": "https://images.openfoodfacts.org/images/products/501/100/702/5960/front_fr.3.full.jpg",
+   "product": "https://world.openfoodfacts.org/product/5011007025960",
+   "credit": "Open Food Facts 기여자, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": true,
+   "labelChecked": "2026-12-27",
+   "w": 238,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/jameson-caskmates-ipa-450.webp",
+     "w": 107,
+     "h": 450
+    },
+    {
+     "file": "img/w/jameson-caskmates-ipa-1000.webp",
+     "w": 238,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-27"
   }
  },
  "misses": {
@@ -3371,7 +3506,6 @@
   "seed-balvenie-14-week-of-peat": "2026-12-07",
   "seed-balvenie-17-doublewood": "2026-12-07",
   "seed-balvenie-21-portwood": "2026-12-07",
-  "seed-aberlour-16": "2026-12-07",
   "seed-mortlach-12": "2026-12-07",
   "seed-cardhu-12": "2026-12-07",
   "seed-cragganmore-12": "2026-12-07",

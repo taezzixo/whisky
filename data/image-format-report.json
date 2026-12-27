@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T10:16:43.958Z",
+ "at": "2026-12-27T03:42:19.669Z",
  "items": [
   {
    "id": "seed-aberfeldy-12",
@@ -74,6 +74,26 @@
     "coverage": 0.425,
     "srcH": 2606
    }
+  },
+  {
+   "id": "seed-aberlour-16",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/aberlour-16-450.webp",
+     "w": 156,
+     "h": 450
+    },
+    {
+     "file": "img/w/aberlour-16-1000.webp",
+     "w": 347,
+     "h": 1000
+    }
+   ],
+   "metrics": null
   },
   {
    "id": "seed-ancient-age",
@@ -569,6 +589,26 @@
      "file": "img/w/buffalo-trace-450.webp",
      "w": 184,
      "h": 400
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-bulleit-rye",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/bulleit-rye-450.webp",
+     "w": 183,
+     "h": 450
+    },
+    {
+     "file": "img/w/bulleit-rye-1000.webp",
+     "w": 397,
+     "h": 976
     }
    ],
    "metrics": null
@@ -1253,6 +1293,26 @@
    }
   },
   {
+   "id": "seed-glenlivet-founders-reserve",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/glenlivet-founders-reserve-450.webp",
+     "w": 122,
+     "h": 450
+    },
+    {
+     "file": "img/w/glenlivet-founders-reserve-1000.webp",
+     "w": 270,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
    "id": "seed-glenmorangie-original",
    "ok": true,
    "mode": "plain",
@@ -1294,6 +1354,26 @@
     {
      "file": "img/w/grants-family-reserve-1000.webp",
      "w": 260,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-grants-triple-wood",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/grants-triple-wood-450.webp",
+     "w": 125,
+     "h": 450
+    },
+    {
+     "file": "img/w/grants-triple-wood-1000.webp",
+     "w": 278,
      "h": 1000
     }
    ],
@@ -1376,6 +1456,26 @@
     {
      "file": "img/w/jameson-1000.webp",
      "w": 236,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-jameson-caskmates-ipa",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "",
+   "sizes": [
+    {
+     "file": "img/w/jameson-caskmates-ipa-450.webp",
+     "w": 107,
+     "h": 450
+    },
+    {
+     "file": "img/w/jameson-caskmates-ipa-1000.webp",
+     "w": 238,
      "h": 1000
     }
    ],
