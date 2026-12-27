@@ -3,14 +3,13 @@
 > 2026-12-27 `node scripts/report-images.mjs`로 만든 목록입니다. 사진이 없거나 사용권이 불명인 위스키 중 국내 판매·면세 제품을 앞에 두고(국내가+면세가 → 국내가 → 면세가), 허락을 요청할 회사별로 묶었습니다.
 > 소유 회사·국내 수입사는 Claude가 알고 있던 정보로 적은 **추정**입니다. 연락 전에 수입사 홈페이지나 병 뒷면 수입사 표기로 확인해 주세요.
 
-전체 798종 상태: 정상 42, 사진은 맞지만 품질 낮음 77, 사용권 불명 41, 다른 제품이라 내림 19, 사진 없음 619 (표: `docs/IMAGE_STATUS.csv`)
+전체 798종 상태: 정상 41, 사진은 맞지만 품질 낮음 90, 사용권 불명 37, 다른 제품이라 내림 19, 사진 없음 611 (표: `docs/IMAGE_STATUS.csv`)
 
-## 페르노리카 — 국내: 페르노리카코리아 (12종)
+## 페르노리카 — 국내: 페르노리카코리아 (11종)
 
 | ID | 제품명 | 지금 상태 | 판매처 |
 |---|---|---|---|
 | `seed-ballantines-12` | 발렌타인 12년 (Ballantine's 12 Year Old) | 사진 없음 | 국내·면세 |
-| `seed-ballantines-10` | 발렌타인 10년 (Ballantine's 10 Years Old) | 사진 없음 | 국내 |
 | `seed-ballantines-17` | 발렌타인 17년 (Ballantine's 17 Year Old) | 사진 없음 | 면세 |
 | `seed-glenlivet-18` | 글렌리벳 18년 (The Glenlivet 18 Year Old) | 사진 없음 | 면세 |
 | `seed-chivas-regal-18` | 시바스 리갈 18년 (Chivas Regal 18 Gold Signature) | 사진 없음 | 면세 |
@@ -60,11 +59,19 @@
 
 | ID | 제품명 | 지금 상태 | 판매처 |
 |---|---|---|---|
-| `seed-aberlour-abunadh` | 아벨라워 아부나흐 (Aberlour A'bunadh) | 사용권 불명 | 가격 정보만 |
 | `seed-glenallachie-12` | 글렌알라키 12년 (GlenAllachie 12 Year Old) | 사진 없음 | 가격 정보만 |
 | `seed-glenfarclas-12` | 글렌파클라스 12년 (Glenfarclas 12 Year Old) | 사진 없음 | 가격 정보만 |
 | `seed-tamdhu-12` | 탐듀 12년 (Tamdhu 12 Year Old) | 사진 없음 | 가격 정보만 |
 | `seed-lagavulin-8` | 라가불린 8년 (Lagavulin 8 Year Old) | 사진 없음 | 가격 정보만 |
+| `seed-port-charlotte-10` | 포트 샬롯 10년 (Port Charlotte 10) | 사진 없음 | 가격 정보만 |
+
+## LVMH 모엣헤네시 — 국내: 모엣헤네시코리아 (3종)
+
+| ID | 제품명 | 지금 상태 | 판매처 |
+|---|---|---|---|
+| `seed-glenmorangie-lasanta` | 글렌모렌지 라산타 12년 (Glenmorangie The Lasanta 12) | 사진 없음 | 면세 |
+| `seed-ardbeg-uigeadail` | 아드벡 우거다일 (Ardbeg Uigeadail) | 사용권 불명 | 가격 정보만 |
+| `seed-ardbeg-an-oa` | 아드벡 안 오 (Ardbeg An Oa) | 다른 제품이라 내림 | 가격 정보만 |
 
 ## 산토리 글로벌 스피리츠 — 국내: 빔산토리코리아(산토리 글로벌 스피리츠 코리아) (3종)
 
@@ -87,13 +94,6 @@
 |---|---|---|---|
 | `seed-windsor-17` | 윈저 17년 (Windsor 17 Years Old) | 사진 없음 | 국내 |
 | `seed-windsor-21` | 윈저 21년 (Windsor 21 Years Old) | 사진 없음 | 국내 |
-
-## LVMH 모엣헤네시 — 국내: 모엣헤네시코리아 (2종)
-
-| ID | 제품명 | 지금 상태 | 판매처 |
-|---|---|---|---|
-| `seed-glenmorangie-lasanta` | 글렌모렌지 라산타 12년 (Glenmorangie The Lasanta 12) | 사진 없음 | 면세 |
-| `seed-ardbeg-uigeadail` | 아드벡 우거다일 (Ardbeg Uigeadail) | 사용권 불명 | 가격 정보만 |
 
 ## 브라운포맨 — 국내: 확인 필요 (2종)
 
