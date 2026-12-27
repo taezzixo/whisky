@@ -1,10 +1,115 @@
 {
- "at": "2026-12-26T20:59:12.045Z",
+ "at": "2026-12-27T22:10:33.019Z",
  "target": "daily",
- "queued": 0,
- "looked": 0,
+ "queued": 13,
+ "looked": 13,
  "added": [],
- "skipped": [],
- "failures": 0,
+ "skipped": [
+  {
+   "id": "seed-blue-spot-7",
+   "hits": 40,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 19,
+    "사진 파일 아님": 21
+   },
+   "why": [
+    "검색 결과 40장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-caol-ila-12",
+   "hits": 29,
+   "reasons": {
+    "자유 라이선스 아님": 1,
+    "기타": 1,
+    "제품이 맞는지 확인 안 됨": 10,
+    "해상도 낮음·가로 사진": 2,
+    "사진 파일 아님": 15
+   },
+   "why": [
+    "File:Caol Ila Islay Single Malt Whisky aged 12 years.jpg: 가장자리에서 잘림"
+   ]
+  },
+  {
+   "id": "seed-bunnahabhain-12",
+   "hits": 20,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 20
+   },
+   "why": [
+    "검색 결과 20장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-kilchoman-machir-bay",
+   "hits": 20,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 20
+   },
+   "why": [
+    "검색 결과 20장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-johnnie-walker-black-12",
+   "hits": 40,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 22,
+    "사진 파일 아님": 18
+   },
+   "why": [
+    "검색 결과 40장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-johnnie-walker-double-black",
+   "hits": 20,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 2,
+    "사진 파일 아님": 17,
+    "해상도 낮음·가로 사진": 1
+   },
+   "why": [
+    "검색 결과 20장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-chivas-regal-12",
+   "hits": 20,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 10,
+    "사진 파일 아님": 9,
+    "해상도 낮음·가로 사진": 1
+   },
+   "why": [
+    "검색 결과 20장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-ballantines-finest",
+   "hits": 20,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 6,
+    "사진 파일 아님": 11,
+    "해상도 낮음·가로 사진": 3
+   },
+   "why": [
+    "검색 결과 20장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-dewars-white-label",
+   "hits": 20,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 17,
+    "사진 파일 아님": 2,
+    "기타": 1
+   },
+   "why": [
+    "File:Dewar's White Label Scotch Whisky.jpg: 덩어리 4개, 가장자리에서 잘림"
+   ]
+  }
+ ],
+ "failures": 4,
  "notReached": []
 }
