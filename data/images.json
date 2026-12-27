@@ -3469,6 +3469,197 @@
     }
    ],
    "formatted": "2026-12-27"
+  },
+  "seed-ballantines-10": {
+   "file": "img/w/ballantines-10-1000.webp",
+   "source": "https://images.openfoodfacts.org/images/products/500/029/962/8713/front_pt.8.full.jpg",
+   "product": "https://world.openfoodfacts.org/product/5000299628713",
+   "credit": "Open Food Facts 기여자, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-27",
+   "w": 372,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/ballantines-10-450.webp",
+     "w": 167,
+     "h": 450
+    },
+    {
+     "file": "img/w/ballantines-10-1000.webp",
+     "w": 372,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-27"
+  },
+  "seed-makers-mark-46": {
+   "file": "img/w/makers-mark-46-1000.webp",
+   "source": "https://images.openfoodfacts.org/images/products/506/004/558/6209/front_en.10.full.jpg",
+   "product": "https://world.openfoodfacts.org/product/5060045586209",
+   "credit": "Open Food Facts 기여자, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-27",
+   "w": 347,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/makers-mark-46-450.webp",
+     "w": 156,
+     "h": 450
+    },
+    {
+     "file": "img/w/makers-mark-46-1000.webp",
+     "w": 347,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-27"
+  },
+  "seed-bulleit-bourbon": {
+   "file": "img/w/bulleit-bourbon-1000.webp",
+   "source": "https://images.openfoodfacts.org/images/products/008/700/000/5525/front_en.4.full.jpg",
+   "product": "https://world.openfoodfacts.org/product/0087000005525",
+   "credit": "Open Food Facts 기여자, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-27",
+   "w": 435,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/bulleit-bourbon-450.webp",
+     "w": 196,
+     "h": 450
+    },
+    {
+     "file": "img/w/bulleit-bourbon-1000.webp",
+     "w": 435,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-27"
+  },
+  "seed-bulleit-10": {
+   "file": "img/w/bulleit-10-450.webp",
+   "source": "https://images.openfoodfacts.org/images/products/500/028/104/8406/front_fr.3.full.jpg",
+   "product": "https://world.openfoodfacts.org/product/5000281048406",
+   "credit": "Open Food Facts 기여자, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-27",
+   "w": 170,
+   "h": 421,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/bulleit-10-450.webp",
+     "w": 170,
+     "h": 421
+    }
+   ],
+   "formatted": "2026-12-27"
+  },
+  "seed-suntory-toki": {
+   "file": "img/w/suntory-toki-1000.webp",
+   "source": "https://images.openfoodfacts.org/images/products/490/177/730/3553/front_fr.4.full.jpg",
+   "product": "https://world.openfoodfacts.org/product/4901777303553",
+   "credit": "Open Food Facts 기여자, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-27",
+   "w": 396,
+   "h": 1000,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/suntory-toki-450.webp",
+     "w": 178,
+     "h": 450
+    },
+    {
+     "file": "img/w/suntory-toki-1000.webp",
+     "w": 396,
+     "h": 1000
+    }
+   ],
+   "formatted": "2026-12-27"
+  },
+  "seed-hundred-pipers": {
+   "file": "img/w/hundred-pipers-1000.webp",
+   "source": "https://images.openfoodfacts.org/images/products/500/029/920/2203/front_es.8.full.jpg",
+   "product": "https://world.openfoodfacts.org/product/5000299202203",
+   "credit": "Open Food Facts 기여자, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-27",
+   "w": 163,
+   "h": 600,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/hundred-pipers-450.webp",
+     "w": 122,
+     "h": 450
+    },
+    {
+     "file": "img/w/hundred-pipers-1000.webp",
+     "w": 163,
+     "h": 600
+    }
+   ],
+   "formatted": "2026-12-27"
+  },
+  "seed-alberta-premium": {
+   "file": "img/w/alberta-premium-1000.webp",
+   "source": "https://images.openfoodfacts.org/images/products/077/768/000/1916/front_en.5.full.jpg",
+   "product": "https://world.openfoodfacts.org/product/0777680001916",
+   "credit": "Open Food Facts 기여자, 배경 제거",
+   "license": "CC BY-SA 3.0",
+   "cutout": true,
+   "hq": false,
+   "note": "cut",
+   "labelChecked": "2026-12-27",
+   "w": 145,
+   "h": 476,
+   "at": "2026-12-27",
+   "reviewed": "2026-12-27",
+   "sizes": [
+    {
+     "file": "img/w/alberta-premium-450.webp",
+     "w": 137,
+     "h": 450
+    },
+    {
+     "file": "img/w/alberta-premium-1000.webp",
+     "w": 145,
+     "h": 476
+    }
+   ],
+   "formatted": "2026-12-27"
   }
  },
  "misses": {

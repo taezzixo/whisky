@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T03:42:19.669Z",
+ "at": "2026-12-27T07:06:07.996Z",
  "items": [
   {
    "id": "seed-aberfeldy-12",
@@ -91,6 +91,26 @@
      "file": "img/w/aberlour-16-1000.webp",
      "w": 347,
      "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-alberta-premium",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "cut",
+   "sizes": [
+    {
+     "file": "img/w/alberta-premium-450.webp",
+     "w": 137,
+     "h": 450
+    },
+    {
+     "file": "img/w/alberta-premium-1000.webp",
+     "w": 145,
+     "h": 476
     }
    ],
    "metrics": null
@@ -266,6 +286,26 @@
     {
      "file": "img/w/auchroisk-10-1000.webp",
      "w": 247,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-ballantines-10",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "cut",
+   "sizes": [
+    {
+     "file": "img/w/ballantines-10-450.webp",
+     "w": 167,
+     "h": 450
+    },
+    {
+     "file": "img/w/ballantines-10-1000.webp",
+     "w": 372,
      "h": 1000
     }
    ],
@@ -589,6 +629,41 @@
      "file": "img/w/buffalo-trace-450.webp",
      "w": 184,
      "h": 400
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-bulleit-10",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "cut",
+   "sizes": [
+    {
+     "file": "img/w/bulleit-10-450.webp",
+     "w": 170,
+     "h": 421
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-bulleit-bourbon",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "cut",
+   "sizes": [
+    {
+     "file": "img/w/bulleit-bourbon-450.webp",
+     "w": 196,
+     "h": 450
+    },
+    {
+     "file": "img/w/bulleit-bourbon-1000.webp",
+     "w": 435,
+     "h": 1000
     }
    ],
    "metrics": null
@@ -1422,6 +1497,26 @@
    }
   },
   {
+   "id": "seed-hundred-pipers",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "cut",
+   "sizes": [
+    {
+     "file": "img/w/hundred-pipers-450.webp",
+     "w": 122,
+     "h": 450
+    },
+    {
+     "file": "img/w/hundred-pipers-1000.webp",
+     "w": 163,
+     "h": 600
+    }
+   ],
+   "metrics": null
+  },
+  {
    "id": "seed-jack-daniels-old-no7",
    "ok": true,
    "mode": "plain",
@@ -2022,6 +2117,26 @@
    }
   },
   {
+   "id": "seed-makers-mark-46",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "cut",
+   "sizes": [
+    {
+     "file": "img/w/makers-mark-46-450.webp",
+     "w": 156,
+     "h": 450
+    },
+    {
+     "file": "img/w/makers-mark-46-1000.webp",
+     "w": 347,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
    "id": "seed-monkey-shoulder",
    "ok": true,
    "mode": "trim",
@@ -2456,6 +2571,26 @@
     {
      "file": "img/w/suntory-royal-1000.webp",
      "w": 578,
+     "h": 1000
+    }
+   ],
+   "metrics": null
+  },
+  {
+   "id": "seed-suntory-toki",
+   "ok": true,
+   "mode": "trim",
+   "why": "",
+   "note": "cut",
+   "sizes": [
+    {
+     "file": "img/w/suntory-toki-450.webp",
+     "w": 178,
+     "h": 450
+    },
+    {
+     "file": "img/w/suntory-toki-1000.webp",
+     "w": 396,
      "h": 1000
     }
    ],

@@ -1,21 +1,5 @@
 {
  "pending": {
-  "seed-ballantines-10": {
-   "file": "data/review-img/ballantines-10.webp",
-   "kind": "hq",
-   "title": "OFF 5000299628713",
-   "source": "https://images.openfoodfacts.org/images/products/500/029/962/8713/front_pt.8.full.jpg",
-   "product": "https://world.openfoodfacts.org/product/5000299628713",
-   "credit": "Open Food Facts 기여자, 배경 제거",
-   "license": "CC BY-SA 3.0",
-   "cutout": true,
-   "hq": false,
-   "note": "cut",
-   "labelChecked": "2026-12-27",
-   "w": 372,
-   "h": 1000,
-   "at": "2026-12-26"
-  },
   "seed-glenmorangie-lasanta": {
    "file": "data/review-img/glenmorangie-lasanta.webp",
    "kind": "hq",
@@ -96,22 +80,6 @@
    "h": 1000,
    "at": "2026-12-26"
   },
-  "seed-makers-mark-46": {
-   "file": "data/review-img/makers-mark-46.webp",
-   "kind": "hq",
-   "title": "OFF 5060045586209",
-   "source": "https://images.openfoodfacts.org/images/products/506/004/558/6209/front_en.10.full.jpg",
-   "product": "https://world.openfoodfacts.org/product/5060045586209",
-   "credit": "Open Food Facts 기여자, 배경 제거",
-   "license": "CC BY-SA 3.0",
-   "cutout": true,
-   "hq": false,
-   "note": "cut",
-   "labelChecked": "2026-12-27",
-   "w": 347,
-   "h": 1000,
-   "at": "2026-12-26"
-  },
   "seed-sazerac-rye": {
    "file": "data/review-img/sazerac-rye.webp",
    "kind": "hq",
@@ -144,38 +112,6 @@
    "h": 1000,
    "at": "2026-12-26"
   },
-  "seed-bulleit-bourbon": {
-   "file": "data/review-img/bulleit-bourbon.webp",
-   "kind": "hq",
-   "title": "OFF 0087000005525",
-   "source": "https://images.openfoodfacts.org/images/products/008/700/000/5525/front_en.4.full.jpg",
-   "product": "https://world.openfoodfacts.org/product/0087000005525",
-   "credit": "Open Food Facts 기여자, 배경 제거",
-   "license": "CC BY-SA 3.0",
-   "cutout": true,
-   "hq": false,
-   "note": "cut",
-   "labelChecked": "2026-12-27",
-   "w": 435,
-   "h": 1000,
-   "at": "2026-12-26"
-  },
-  "seed-bulleit-10": {
-   "file": "data/review-img/bulleit-10.webp",
-   "kind": "hq",
-   "title": "OFF 5000281048406",
-   "source": "https://images.openfoodfacts.org/images/products/500/028/104/8406/front_fr.3.full.jpg",
-   "product": "https://world.openfoodfacts.org/product/5000281048406",
-   "credit": "Open Food Facts 기여자, 배경 제거",
-   "license": "CC BY-SA 3.0",
-   "cutout": true,
-   "hq": false,
-   "note": "cut",
-   "labelChecked": "2026-12-27",
-   "w": 170,
-   "h": 421,
-   "at": "2026-12-26"
-  },
   "seed-jack-daniels-rye": {
    "file": "data/review-img/jack-daniels-rye.webp",
    "kind": "hq",
@@ -189,22 +125,6 @@
    "note": "cut",
    "labelChecked": "2026-12-27",
    "w": 366,
-   "h": 1000,
-   "at": "2026-12-26"
-  },
-  "seed-suntory-toki": {
-   "file": "data/review-img/suntory-toki.webp",
-   "kind": "hq",
-   "title": "OFF 4901777303553",
-   "source": "https://images.openfoodfacts.org/images/products/490/177/730/3553/front_fr.4.full.jpg",
-   "product": "https://world.openfoodfacts.org/product/4901777303553",
-   "credit": "Open Food Facts 기여자, 배경 제거",
-   "license": "CC BY-SA 3.0",
-   "cutout": true,
-   "hq": false,
-   "note": "cut",
-   "labelChecked": "2026-12-27",
-   "w": 396,
    "h": 1000,
    "at": "2026-12-26"
   },
@@ -255,22 +175,6 @@
    "w": 335,
    "h": 1000,
    "at": "2026-12-27"
-  },
-  "seed-hundred-pipers": {
-   "file": "data/review-img/hundred-pipers.webp",
-   "kind": "hq",
-   "title": "OFF 5000299202203",
-   "source": "https://images.openfoodfacts.org/images/products/500/029/920/2203/front_es.8.full.jpg",
-   "product": "https://world.openfoodfacts.org/product/5000299202203",
-   "credit": "Open Food Facts 기여자, 배경 제거",
-   "license": "CC BY-SA 3.0",
-   "cutout": true,
-   "hq": false,
-   "note": "cut",
-   "labelChecked": "2026-12-27",
-   "w": 163,
-   "h": 600,
-   "at": "2026-12-26"
   },
   "seed-loch-lomond-single-grain": {
    "file": "data/review-img/loch-lomond-single-grain.webp",
@@ -366,22 +270,6 @@
    "labelChecked": "2026-12-27",
    "w": 254,
    "h": 1000,
-   "at": "2026-12-26"
-  },
-  "seed-alberta-premium": {
-   "file": "data/review-img/alberta-premium.webp",
-   "kind": "hq",
-   "title": "OFF 0777680001916",
-   "source": "https://images.openfoodfacts.org/images/products/077/768/000/1916/front_en.5.full.jpg",
-   "product": "https://world.openfoodfacts.org/product/0777680001916",
-   "credit": "Open Food Facts 기여자, 배경 제거",
-   "license": "CC BY-SA 3.0",
-   "cutout": true,
-   "hq": false,
-   "note": "cut",
-   "labelChecked": "2026-12-27",
-   "w": 145,
-   "h": 476,
    "at": "2026-12-26"
   },
   "seed-bushmills-21": {
@@ -929,6 +817,48 @@
    "id": "seed-jameson-caskmates-ipa",
    "decision": "approved",
    "title": "OFF 5011007025960",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-ballantines-10",
+   "decision": "approved",
+   "title": "OFF 5000299628713",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-makers-mark-46",
+   "decision": "approved",
+   "title": "OFF 5060045586209",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-bulleit-bourbon",
+   "decision": "approved",
+   "title": "OFF 0087000005525",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-bulleit-10",
+   "decision": "approved",
+   "title": "OFF 5000281048406",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-suntory-toki",
+   "decision": "approved",
+   "title": "OFF 4901777303553",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-hundred-pipers",
+   "decision": "approved",
+   "title": "OFF 5000299202203",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-alberta-premium",
+   "decision": "approved",
+   "title": "OFF 0777680001916",
    "at": "2026-12-27"
   }
  ]
