@@ -29,7 +29,7 @@ function startCutter() {
   lines.on('line', (l) => { if (l.startsWith('{')) waiting.shift()?.(JSON.parse(l)); });
   py.on('exit', (code) => { while (waiting.length) waiting.shift()({ ok: false, error: `파이썬 종료 ${code}` }); });
   return {
-    cut: (src, out) => new Promise((res) => { waiting.push(res); py.stdin.write(`${JSON.stringify({ src, out })}\n`); }),
+    cut: (src, out, crop) => new Promise((res) => { waiting.push(res); py.stdin.write(`${JSON.stringify({ src, out, ...(Array.isArray(crop) ? { crop } : {}) })}\n`); }),
     close: () => py.stdin.end(),
   };
 }
@@ -95,7 +95,7 @@ async function main() {
     const src = join(tmp, `${p.id}.img`);
     const out = join(tmp, `${p.id}.webp`);
     await writeFile(src, buf);
-    const m = await cutter.cut(src, out);
+    const m = await cutter.cut(src, out, p.crop); // p.crop: 병만 남길 영역 비율 [x0, y0, x1, y1]
     if (!m.ok || m.coverage > 0.85) { p.result = `배경 제거 실패(${m.error ?? '배경이 통째로 남음'})`; lines.push(`- ${p.id}: ${p.result}`); continue; }
     const q = hqQuality(m);
     const note = q.ok ? undefined : qualityNote(q.why);

@@ -692,6 +692,111 @@
    "by": "Claude 라벨 확인 (Open Food Facts)",
    "at": "2026-12-27",
    "result": "검수 대기(품질 낮음: 병 높이 472px, 가장자리에서 잘림)"
+  },
+  {
+   "id": "seed-bushmills-21",
+   "title": "File:Bushmills 21 Years Old Single Malt.JPG",
+   "label": "Bushmills 21 Rare",
+   "crop": [
+    0.07,
+    0.15,
+    0.405,
+    0.95
+   ],
+   "by": "Claude 라벨·뚜껑~바닥 확인 (대체 사진)",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-aberlour-abunadh",
+   "title": "File:Aberlour A'bunadh Batch 59.jpg",
+   "label": "Aberlour A'bunadh",
+   "by": "Claude 라벨·뚜껑~바닥 확인 (대체 사진)",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-jack-daniels-single-barrel",
+   "title": "File:W2417-JackDaniels SingleBarrelSelect2 70 4249.JPG",
+   "label": "Jack Daniel's Single Barrel Select",
+   "by": "Claude 라벨·뚜껑~바닥 확인 (대체 사진)",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-yamazaki-18",
+   "title": "File:Yamazaki Single Malt Whisky.JPG",
+   "label": "The Yamazaki 18",
+   "crop": [
+    0.5,
+    0.15,
+    0.98,
+    0.95
+   ],
+   "by": "Claude 라벨·뚜껑~바닥 확인 (대체 사진)",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-highland-park-12",
+   "title": "File:Highland Park 12 Years Old Single Malt.JPG",
+   "label": "Highland Park 12 Viking Honour",
+   "crop": [
+    0.04,
+    0.15,
+    0.476,
+    0.95
+   ],
+   "by": "Claude 라벨·뚜껑~바닥 확인 (대체 사진)",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-bushmills-10",
+   "title": "File:Bushmills 10 Years Old Single Malt.JPG",
+   "label": "Bushmills 10 Single Malt",
+   "crop": [
+    0.535,
+    0.1,
+    0.92,
+    0.98
+   ],
+   "by": "Claude 라벨·뚜껑~바닥 확인 (대체 사진)",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-four-roses-bourbon",
+   "title": "File:Four Roses Bourbon.jpg",
+   "label": "Four Roses Bourbon",
+   "by": "Claude 라벨·뚜껑~바닥 확인 (대체 사진)",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-oban-14",
+   "title": "File:Oban 14yo.jpg",
+   "label": "Oban 14",
+   "by": "Claude 라벨·뚜껑~바닥 확인 (대체 사진)",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-wild-turkey-101",
+   "off": "8000040500081",
+   "title": "OFF 8000040500081",
+   "label": "Wild Turkey 101",
+   "by": "Claude 라벨·뚜껑~바닥 확인 (대체 사진)",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-william-lawsons",
+   "off": "5010752000307",
+   "title": "OFF 5010752000307",
+   "label": "William Lawson's Blended Scotch",
+   "by": "Claude 라벨·뚜껑~바닥 확인 (대체 사진)",
+   "at": "2026-12-27"
+  },
+  {
+   "id": "seed-vat-69",
+   "off": "5000292261115",
+   "img": "3",
+   "title": "OFF 5000292261115 #3",
+   "label": "VAT 69",
+   "by": "Claude 라벨·뚜껑~바닥 확인 (대체 사진)",
+   "at": "2026-12-27"
   }
  ]
 }

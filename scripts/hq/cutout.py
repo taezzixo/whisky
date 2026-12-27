@@ -19,8 +19,14 @@ HEIGHT = 1000  # 저장 높이(px)
 session = new_session("isnet-general-use")
 
 
-def cut(src: str, out: str) -> dict:
+def cut(src: str, out: str, crop=None) -> dict:
     im = Image.open(src).convert("RGB")
+    # crop: [x0, y0, x1, y1] 비율(0~1). 병 옆에 상자·잔이 함께 찍힌 사진에서 병만 남길 때 (2026-12-27)
+    if crop and len(crop) == 4:
+        w, h = im.size
+        x0, y0, x1, y1 = (max(0.0, min(1.0, float(v))) for v in crop)
+        if x1 > x0 and y1 > y0:
+            im = im.crop((int(x0 * w), int(y0 * h), int(x1 * w), int(y1 * h)))
     rgba = remove(
         im,
         session=session,
@@ -82,7 +88,7 @@ for line in sys.stdin:
     try:
         job = json.loads(line)
         with contextlib.redirect_stdout(sys.stderr):  # 라이브러리 경고가 결과 줄을 깨지 않게
-            res = cut(job["src"], job["out"])
+            res = cut(job["src"], job["out"], job.get("crop"))
     except Exception as e:  # 한 장 실패가 전체를 멈추지 않게
         res = {"ok": False, "error": str(e)[:200]}
     print(json.dumps(res), file=out, flush=True)
