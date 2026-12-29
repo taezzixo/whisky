@@ -1,35 +1,93 @@
 {
- "at": "2026-12-29T01:41:48.143Z",
+ "at": "2026-12-29T23:01:28.181Z",
  "target": "daily",
- "queued": 20,
- "looked": 14,
+ "queued": 12,
+ "looked": 12,
  "added": [],
  "skipped": [
   {
-   "id": "seed-laphroaig-10",
-   "hits": 22,
+   "id": "seed-glenlivet-15",
+   "hits": 25,
    "reasons": {
-    "제품이 맞는지 확인 안 됨": 16,
-    "해상도 낮음·가로 사진": 4,
-    "사진 파일 아님": 2
+    "제품이 맞는지 확인 안 됨": 18,
+    "기타": 2,
+    "사진 파일 아님": 5
    },
    "why": [
-    "검색 결과 22장 모두 조건 미달"
+    "File:Glenlivet Single Malt Scotch Whisky French Oak Reserve 15 years old.jpg: 날아간 부분 1.57%, 반사 얼룩 2.61%",
+    "File:The Glenlivet Single Malt Scotch Whisky 15 years old.jpg: 반사 얼룩 1.92%, 가장자리에서 잘림"
    ]
   },
   {
-   "id": "seed-laphroaig-quarter-cask",
-   "hits": 6,
+   "id": "seed-hibiki-harmony",
+   "hits": 2,
    "reasons": {
-    "제품이 맞는지 확인 안 됨": 5,
+    "제품이 맞는지 확인 안 됨": 1,
+    "사진 파일 아님": 1
+   },
+   "why": [
+    "검색 결과 2장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-glenfiddich-21-gran-reserva",
+   "hits": 20,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 13,
+    "사진 파일 아님": 7
+   },
+   "why": [
+    "검색 결과 20장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-dalmore-port-wood",
+   "hits": 5,
+   "reasons": {
+    "사진 파일 아님": 5
+   },
+   "why": [
+    "검색 결과 5장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-old-pulteney-12",
+   "hits": 40,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 13,
+    "기타": 2,
+    "사진 파일 아님": 25
+   },
+   "why": [
+    "File:Bottle of Old Pulteney 12.jpg: 덩어리 2개, 반사 얼룩 2.89%"
+   ]
+  },
+  {
+   "id": "seed-edradour-10",
+   "hits": 24,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 17,
+    "사진 파일 아님": 6,
     "기타": 1
    },
    "why": [
-    "File:Laphroaig Quarter Cask.jpg: 반사 얼룩 8.32%"
+    "File:Edradour 10 Years Old Single Malt.JPG: 덩어리 2개, 날아간 부분 1.32%, 반사 얼룩 32.38%"
    ]
   },
   {
-   "id": "seed-bruichladdich-classic-laddie",
+   "id": "seed-royal-lochnagar-12",
+   "hits": 40,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 19,
+    "기타": 1,
+    "사진 파일 아님": 20
+   },
+   "why": [
+    "File:Royal Lochnagar 12yrs. Whisky Bottle.jpg: 덩어리 2개, 반사 얼룩 15.07%"
+   ]
+  },
+  {
+   "id": "seed-scapa-skiren",
    "hits": 0,
    "reasons": {},
    "why": [
@@ -37,70 +95,27 @@
    ]
   },
   {
-   "id": "seed-buffalo-trace",
+   "id": "seed-talisker-storm",
    "hits": 20,
    "reasons": {
-    "제품이 맞는지 확인 안 됨": 20
+    "사진 파일 아님": 18,
+    "제품이 맞는지 확인 안 됨": 2
    },
    "why": [
     "검색 결과 20장 모두 조건 미달"
    ]
   },
   {
-   "id": "seed-jack-daniels-old-no7",
-   "hits": 20,
+   "id": "seed-ardbeg-corryvreckan",
+   "hits": 1,
    "reasons": {
-    "제품이 맞는지 확인 안 됨": 8,
-    "기타": 1,
-    "사진 파일 아님": 10,
     "해상도 낮음·가로 사진": 1
    },
    "why": [
-    "File:Jack Daniel's Old No. 7 1,14l.jpg: 날아간 부분 2.87%, 반사 얼룩 9.31%"
-   ]
-  },
-  {
-   "id": "seed-bushmills-original",
-   "hits": 20,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 20
-   },
-   "why": [
-    "검색 결과 20장 모두 조건 미달"
-   ]
-  },
-  {
-   "id": "seed-teeling-small-batch",
-   "hits": 20,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 2,
-    "사진 파일 아님": 18
-   },
-   "why": [
-    "검색 결과 20장 모두 조건 미달"
-   ]
-  },
-  {
-   "id": "seed-nikka-from-the-barrel",
-   "hits": 6,
-   "reasons": {
-    "기타": 1,
-    "제품이 맞는지 확인 안 됨": 1,
-    "해상도 낮음·가로 사진": 1,
-    "사진 파일 아님": 3
-   },
-   "why": [
-    "File:Nikka Whisky From the Barrel, Japan.jpg: 반사 얼룩 1.63%"
+    "검색 결과 1장 모두 조건 미달"
    ]
   }
  ],
- "failures": 6,
- "notReached": [
-  "seed-edradour-10",
-  "seed-royal-lochnagar-12",
-  "seed-scapa-skiren",
-  "seed-talisker-storm",
-  "seed-talisker-skye",
-  "seed-ardbeg-corryvreckan"
- ]
+ "failures": 2,
+ "notReached": []
 }
