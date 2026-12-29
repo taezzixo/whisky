@@ -1,115 +1,106 @@
 {
- "at": "2026-12-27T22:10:33.019Z",
+ "at": "2026-12-29T01:41:48.143Z",
  "target": "daily",
- "queued": 13,
- "looked": 13,
+ "queued": 20,
+ "looked": 14,
  "added": [],
  "skipped": [
   {
-   "id": "seed-blue-spot-7",
-   "hits": 40,
+   "id": "seed-laphroaig-10",
+   "hits": 22,
    "reasons": {
-    "제품이 맞는지 확인 안 됨": 19,
-    "사진 파일 아님": 21
+    "제품이 맞는지 확인 안 됨": 16,
+    "해상도 낮음·가로 사진": 4,
+    "사진 파일 아님": 2
    },
    "why": [
-    "검색 결과 40장 모두 조건 미달"
+    "검색 결과 22장 모두 조건 미달"
    ]
   },
   {
-   "id": "seed-caol-ila-12",
-   "hits": 29,
+   "id": "seed-laphroaig-quarter-cask",
+   "hits": 6,
    "reasons": {
-    "자유 라이선스 아님": 1,
-    "기타": 1,
-    "제품이 맞는지 확인 안 됨": 10,
-    "해상도 낮음·가로 사진": 2,
-    "사진 파일 아님": 15
-   },
-   "why": [
-    "File:Caol Ila Islay Single Malt Whisky aged 12 years.jpg: 가장자리에서 잘림"
-   ]
-  },
-  {
-   "id": "seed-bunnahabhain-12",
-   "hits": 20,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 20
-   },
-   "why": [
-    "검색 결과 20장 모두 조건 미달"
-   ]
-  },
-  {
-   "id": "seed-kilchoman-machir-bay",
-   "hits": 20,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 20
-   },
-   "why": [
-    "검색 결과 20장 모두 조건 미달"
-   ]
-  },
-  {
-   "id": "seed-johnnie-walker-black-12",
-   "hits": 40,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 22,
-    "사진 파일 아님": 18
-   },
-   "why": [
-    "검색 결과 40장 모두 조건 미달"
-   ]
-  },
-  {
-   "id": "seed-johnnie-walker-double-black",
-   "hits": 20,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 2,
-    "사진 파일 아님": 17,
-    "해상도 낮음·가로 사진": 1
-   },
-   "why": [
-    "검색 결과 20장 모두 조건 미달"
-   ]
-  },
-  {
-   "id": "seed-chivas-regal-12",
-   "hits": 20,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 10,
-    "사진 파일 아님": 9,
-    "해상도 낮음·가로 사진": 1
-   },
-   "why": [
-    "검색 결과 20장 모두 조건 미달"
-   ]
-  },
-  {
-   "id": "seed-ballantines-finest",
-   "hits": 20,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 6,
-    "사진 파일 아님": 11,
-    "해상도 낮음·가로 사진": 3
-   },
-   "why": [
-    "검색 결과 20장 모두 조건 미달"
-   ]
-  },
-  {
-   "id": "seed-dewars-white-label",
-   "hits": 20,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 17,
-    "사진 파일 아님": 2,
+    "제품이 맞는지 확인 안 됨": 5,
     "기타": 1
    },
    "why": [
-    "File:Dewar's White Label Scotch Whisky.jpg: 덩어리 4개, 가장자리에서 잘림"
+    "File:Laphroaig Quarter Cask.jpg: 반사 얼룩 8.32%"
+   ]
+  },
+  {
+   "id": "seed-bruichladdich-classic-laddie",
+   "hits": 0,
+   "reasons": {},
+   "why": [
+    "검색 결과 없음"
+   ]
+  },
+  {
+   "id": "seed-buffalo-trace",
+   "hits": 20,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 20
+   },
+   "why": [
+    "검색 결과 20장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-jack-daniels-old-no7",
+   "hits": 20,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 8,
+    "기타": 1,
+    "사진 파일 아님": 10,
+    "해상도 낮음·가로 사진": 1
+   },
+   "why": [
+    "File:Jack Daniel's Old No. 7 1,14l.jpg: 날아간 부분 2.87%, 반사 얼룩 9.31%"
+   ]
+  },
+  {
+   "id": "seed-bushmills-original",
+   "hits": 20,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 20
+   },
+   "why": [
+    "검색 결과 20장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-teeling-small-batch",
+   "hits": 20,
+   "reasons": {
+    "제품이 맞는지 확인 안 됨": 2,
+    "사진 파일 아님": 18
+   },
+   "why": [
+    "검색 결과 20장 모두 조건 미달"
+   ]
+  },
+  {
+   "id": "seed-nikka-from-the-barrel",
+   "hits": 6,
+   "reasons": {
+    "기타": 1,
+    "제품이 맞는지 확인 안 됨": 1,
+    "해상도 낮음·가로 사진": 1,
+    "사진 파일 아님": 3
+   },
+   "why": [
+    "File:Nikka Whisky From the Barrel, Japan.jpg: 반사 얼룩 1.63%"
    ]
   }
  ],
- "failures": 4,
- "notReached": []
+ "failures": 6,
+ "notReached": [
+  "seed-edradour-10",
+  "seed-royal-lochnagar-12",
+  "seed-scapa-skiren",
+  "seed-talisker-storm",
+  "seed-talisker-skye",
+  "seed-ardbeg-corryvreckan"
+ ]
 }
