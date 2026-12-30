@@ -1,121 +1,35 @@
 {
- "at": "2026-12-29T23:01:28.181Z",
+ "at": "2026-12-30T22:50:55.503Z",
  "target": "daily",
- "queued": 12,
- "looked": 12,
+ "queued": 2,
+ "looked": 2,
  "added": [],
  "skipped": [
   {
-   "id": "seed-glenlivet-15",
-   "hits": 25,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 18,
-    "기타": 2,
-    "사진 파일 아님": 5
-   },
-   "why": [
-    "File:Glenlivet Single Malt Scotch Whisky French Oak Reserve 15 years old.jpg: 날아간 부분 1.57%, 반사 얼룩 2.61%",
-    "File:The Glenlivet Single Malt Scotch Whisky 15 years old.jpg: 반사 얼룩 1.92%, 가장자리에서 잘림"
-   ]
-  },
-  {
-   "id": "seed-hibiki-harmony",
-   "hits": 2,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 1,
-    "사진 파일 아님": 1
-   },
-   "why": [
-    "검색 결과 2장 모두 조건 미달"
-   ]
-  },
-  {
-   "id": "seed-glenfiddich-21-gran-reserva",
-   "hits": 20,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 13,
-    "사진 파일 아님": 7
-   },
-   "why": [
-    "검색 결과 20장 모두 조건 미달"
-   ]
-  },
-  {
-   "id": "seed-dalmore-port-wood",
-   "hits": 5,
-   "reasons": {
-    "사진 파일 아님": 5
-   },
-   "why": [
-    "검색 결과 5장 모두 조건 미달"
-   ]
-  },
-  {
-   "id": "seed-old-pulteney-12",
-   "hits": 40,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 13,
-    "기타": 2,
-    "사진 파일 아님": 25
-   },
-   "why": [
-    "File:Bottle of Old Pulteney 12.jpg: 덩어리 2개, 반사 얼룩 2.89%"
-   ]
-  },
-  {
-   "id": "seed-edradour-10",
-   "hits": 24,
+   "id": "seed-bowmore-12",
+   "hits": 39,
    "reasons": {
     "제품이 맞는지 확인 안 됨": 17,
-    "사진 파일 아님": 6,
-    "기타": 1
+    "기타": 2,
+    "해상도 낮음·가로 사진": 1,
+    "사진 파일 아님": 19
    },
    "why": [
-    "File:Edradour 10 Years Old Single Malt.JPG: 덩어리 2개, 날아간 부분 1.32%, 반사 얼룩 32.38%"
+    "File:12 yrs Bowmore islay single malt scotch whisky 350ml.JPG: 덩어리 2개, 날아간 부분 4.33%, 반사 얼룩 44.2%",
+    "File:Bowmore Single Malt Scotch Whisky 12 years old.jpg: 덩어리 2개, 반사 얼룩 2.33%"
    ]
   },
   {
-   "id": "seed-royal-lochnagar-12",
-   "hits": 40,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 19,
-    "기타": 1,
-    "사진 파일 아님": 20
-   },
-   "why": [
-    "File:Royal Lochnagar 12yrs. Whisky Bottle.jpg: 덩어리 2개, 반사 얼룩 15.07%"
-   ]
-  },
-  {
-   "id": "seed-scapa-skiren",
-   "hits": 0,
-   "reasons": {},
-   "why": [
-    "검색 결과 없음"
-   ]
-  },
-  {
-   "id": "seed-talisker-storm",
+   "id": "seed-talisker-skye",
    "hits": 20,
    "reasons": {
-    "사진 파일 아님": 18,
-    "제품이 맞는지 확인 안 됨": 2
+    "제품이 맞는지 확인 안 됨": 20
    },
    "why": [
     "검색 결과 20장 모두 조건 미달"
-   ]
-  },
-  {
-   "id": "seed-ardbeg-corryvreckan",
-   "hits": 1,
-   "reasons": {
-    "해상도 낮음·가로 사진": 1
-   },
-   "why": [
-    "검색 결과 1장 모두 조건 미달"
    ]
   }
  ],
- "failures": 2,
+ "failures": 0,
  "notReached": []
 }
