@@ -1,35 +1,10 @@
 {
- "at": "2026-12-30T22:50:55.503Z",
+ "at": "2026-12-31T22:43:17.399Z",
  "target": "daily",
- "queued": 2,
- "looked": 2,
+ "queued": 0,
+ "looked": 0,
  "added": [],
- "skipped": [
-  {
-   "id": "seed-bowmore-12",
-   "hits": 39,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 17,
-    "기타": 2,
-    "해상도 낮음·가로 사진": 1,
-    "사진 파일 아님": 19
-   },
-   "why": [
-    "File:12 yrs Bowmore islay single malt scotch whisky 350ml.JPG: 덩어리 2개, 날아간 부분 4.33%, 반사 얼룩 44.2%",
-    "File:Bowmore Single Malt Scotch Whisky 12 years old.jpg: 덩어리 2개, 반사 얼룩 2.33%"
-   ]
-  },
-  {
-   "id": "seed-talisker-skye",
-   "hits": 20,
-   "reasons": {
-    "제품이 맞는지 확인 안 됨": 20
-   },
-   "why": [
-    "검색 결과 20장 모두 조건 미달"
-   ]
-  }
- ],
+ "skipped": [],
  "failures": 0,
  "notReached": []
 }
